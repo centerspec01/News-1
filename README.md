@@ -33,3 +33,13 @@ notícias locais (Google News, coletadas a cada 30 min pelo workflow
 - Cidades: edite `docs/globo/cities.json`.
 - Coleta manual: `node scripts/fetch-globo-news.mjs`.
 - Publicado via GitHub Pages em `/globo/`.
+
+## Evangelhos Lado a Lado (`evangelhos/`)
+
+App de estudo dos quatro Evangelhos em arquivo único
+([`evangelhos/index.html`](./evangelhos/index.html), sem build): pensamento
+central e pontos principais de cada um, tabela de paralelos, divergências com
+a leitura tradicional e a histórico-crítica, cruzamento de temas, dúvidas em
+aberto e evangelhos apócrifos. Publicado no GitHub Pages em `/evangelhos/`.
+
+Para atualizar o Pages depois de editar: `cp evangelhos/index.html docs/evangelhos/index.html`.

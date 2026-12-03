@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evangelhos Lado a Lado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sereno, de estudo; respeitoso com a fé e honesto com a crítica.
+   IDEA: um códice iluminado de mesa de estudo — uma sinopse com rubricas.
+   PICTURE: o diagrama das fontes (Marcos, Q, M, L → Mateus e Lucas; João à parte), clicável.
+   COLOUR+TYPE: púrpura de pórfiro no alto; cada evangelista com sua tinta; Alegreya + Alegreya Sans.
+   LAYOUT: faixa de abertura com o diagrama; navegação por abas (hash); listas filtráveis abaixo. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141113);--ink:light-dark(#1d1719,#efe7e9);--soft:light-dark(#5d5357,#b7abb0);
+--line:light-dark(#e6dfe2,#2f282c);--card:light-dark(#faf7f8,#1c181b);--hero:#3d1226;--hero2:#561a35;--gold:#e2b74a;
+--mt:light-dark(#b0381f,#ef7a5f);--mc:light-dark(#9a6a00,#e8b445);--lc:light-dark(#1f6b5c,#5cc7ad);--jo:light-dark(#3a4bb0,#8f9cf0);
+--acc:light-dark(#8a1f4a,#f08ab6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:21px}
+a{color:var(--acc)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.hero{background:radial-gradient(120% 90% at 80% 0%,var(--hero2),var(--hero));color:#f6ecef}
+.hero p.lead{max-width:62ch;color:#e6d3da;font-size:18px;margin:0 0 18px}
+.fig{position:relative;min-height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font-family:"Alegreya Sans",sans-serif}
+.node{cursor:pointer}.node:focus{outline:none}.node:focus rect,.node:hover rect{stroke:#fff;stroke-width:2.5}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;color:#e6d3da;font-size:15px;margin-top:10px}
+.legend b{color:var(--gold);font-weight:700}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto;display:flex;gap:4px;padding:6px max(5vw,16px);scrollbar-width:thin}
+.scroll a{flex:none;text-decoration:none;color:var(--soft);padding:10px 14px;border-radius:999px;font-weight:500;min-height:44px;display:flex;align-items:center}
+.scroll a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.scroll a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+html{scroll-padding-top:72px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card .ini{width:52px;height:52px;border-radius:10px;display:grid;place-items:center;color:#fff;font:800 26px Alegreya,serif;flex:none}
+.card header{display:flex;gap:14px;align-items:center}.card header h3{margin:0}
+.meta{color:var(--soft);font-size:15px}
+.tese{font-family:Alegreya,serif;font-size:19px;line-height:1.35}
+.btn{appearance:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;font:500 16px "Alegreya Sans",sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bars{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.bar .tr{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--line)}
+.bar .tr span{display:block;height:100%;color:#fff;font-size:12px;line-height:22px;padding-left:6px;white-space:nowrap;overflow:hidden}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 20px}
+.toolbar input,.toolbar select{font:16px "Alegreya Sans",sans-serif;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);min-height:44px}
+.toolbar input{flex:1 1 220px}
+.dv{border-top:1px solid var(--line);padding:18px 0}
+.dv summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.dv summary::-webkit-details-marker{display:none}
+.dv summary h3{margin:0;flex:1 1 300px}
+.dv summary::before{content:"+";font:700 22px Alegreya,serif;color:var(--acc);width:16px}
+.dv[open] summary::before{content:"–"}
+.tag{font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);color:var(--soft);white-space:nowrap}
+.peso{display:inline-flex;gap:3px;vertical-align:middle}.peso i{width:8px;height:8px;border-radius:50%;background:var(--line)}.peso i.on{background:var(--acc)}
+.vers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:14px 0}
+.ver{border-left:4px solid;padding:6px 12px;background:var(--card);border-radius:0 8px 8px 0;font-size:16px}
+.ver b{display:block;font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.two div{font-size:16px}.two h4{margin:0 0 4px;font-size:14px;color:var(--soft);font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--soft);font-size:14px}
+td.r{white-space:nowrap}td.no{color:var(--soft)}
+.dot{display:inline-block;border-radius:50%;vertical-align:middle}
+.mx td{text-align:center}.mx td:first-child,.mx th:first-child{text-align:left}
+.mx tr{cursor:pointer}.mx tr.sel{background:var(--card)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:14px}
+.det{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+.det ul{padding-left:1.1em;margin:.3em 0 1em}.det li{margin:.25em 0}
+.kv{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 12px;font-size:16px;margin:0}
+.kv dt{color:var(--soft)}.kv dd{margin:0}
+blockquote{margin:0 0 16px;padding:14px 18px;border-left:4px solid;font:500 20px/1.4 Alegreya,serif;background:var(--card);border-radius:0 10px 10px 0}
+blockquote cite{display:block;font:14px "Alegreya Sans",sans-serif;color:var(--soft);margin-top:6px;font-style:normal}
+.empty{color:var(--soft);padding:30px 0}
+.small{font-size:14px;color:var(--soft)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:860px){.det{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}}
+@media(prefers-reduced-motion:no-preference){#view{animation:f .35s ease}}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <h1>Os quatro Evangelhos, lado a lado</h1>
+    <p class="lead">Pensamento central de cada um, pontos principais, paralelos, contradições aparentes, dúvidas em aberto — e os evangelhos que ficaram fora do cânon. Mostra a leitura tradicional e a leitura histórico-crítica, sem escolher por você.</p>
+    <div class="fig" id="srcfig" aria-label="Diagrama das fontes dos Evangelhos"><svg id="src" role="img"></svg></div>
+    <div class="legend"><span><b>Hipótese das duas fontes</b> — a explicação mais aceita para as semelhanças entre Mateus, Marcos e Lucas.</span><span>Q = coleção de ditos perdida · M e L = material próprio. Toque num evangelho para abri-lo.</span></div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Seções"><div class="scroll" id="tabs"></div></nav>
+<main class="band"><div class="wrap" id="view"></div></main>
+<footer class="band"><div class="wrap">Referências bíblicas no formato livro capítulo:versículo. Datas e porcentagens são estimativas acadêmicas aproximadas e variam entre autores. Citações bíblicas em tradução livre.</div></footer>
+<script>
+{
+const ORD=['mt','mc','lc','jo'];
+const G={
+mt:{n:'Mateus',ini:'Mt',sym:'Homem alado',data:'c. 80–90 d.C.',autor:'Tradição: o apóstolo Mateus (Levi), cobrador de impostos. O texto é anônimo; a atribuição vem de Papias e Irineu (séc. II).',local:'Provavelmente Antioquia da Síria',publico:'Comunidade de judeus que creram em Jesus, em conflito com a sinagoga',ext:'28 capítulos · 1.071 versículos · ~18.300 palavras gregas',
+tese:'Jesus é o Messias prometido a Israel, o novo Moisés que cumpre a Lei e os Profetas — e “Deus conosco” até o fim dos tempos.',
+chave:['Mt 5:17','Não penseis que vim abolir a Lei ou os Profetas; não vim abolir, mas cumprir.'],
+pontos:['Fórmulas de cumprimento: “para que se cumprisse o que foi dito pelo profeta” (cerca de dez vezes; ex. 1:22; 2:15; 4:14).','Cinco grandes discursos (5–7; 10; 13; 18; 24–25), lembrando os cinco livros de Moisés.','“Reino dos Céus” em vez de “Reino de Deus”, por reverência judaica ao nome divino.','Única menção à “Igreja” (ekklesía) nos Evangelhos: 16:18 e 18:17; autoridade de Pedro.','Justiça maior que a dos escribas e fariseus (5:20); críticas duras no cap. 23.','Moldura de “Emanuel, Deus conosco” (1:23) e “estou convosco todos os dias” (28:20).','Abertura final aos gentios: “fazei discípulos de todas as nações” (28:19).'],
+estrutura:['1–2 Genealogia e infância','3–4 Batismo e tentação','5–7 Discurso 1: Sermão do Monte','8–9 Dez milagres','10 Discurso 2: missão','11–12 Oposição crescente','13 Discurso 3: parábolas do Reino','14–17 Formação dos discípulos','18 Discurso 4: vida em comunidade','19–23 Jerusalém e controvérsias','24–25 Discurso 5: fim dos tempos','26–28 Paixão, ressurreição e comissão'],
+exclusivo:['Visita dos magos, fuga ao Egito, massacre dos inocentes (2)','Pedro anda sobre as águas (14:28-31)','Moeda na boca do peixe (17:24-27)','Trabalhadores da vinha (20:1-16); dez virgens (25:1-13)','Juízo das nações: “a mim o fizestes” (25:31-46)','Sonho da mulher de Pilatos; Pilatos lava as mãos (27:19, 24)','Suicídio de Judas (27:3-10)','Ressurreição de santos em Jerusalém (27:52-53)','Guardas no túmulo e o suborno (27:62-66; 28:11-15)'],
+ausente:['Parábolas do bom samaritano e do filho pródigo','Narrativa da ascensão','Aparição em Emaús'],
+questiona:['Atribui a “Jeremias” uma profecia que está em Zacarias 11:12-13 (27:9).','A ressurreição de santos que “apareceram a muitos” (27:52-53) não aparece em nenhuma outra fonte.','“Ele será chamado Nazareno” (2:23) não corresponde a nenhum texto conhecido do Antigo Testamento.','As “três séries de 14 gerações” (1:17): a lista omite reis e a última série tem 13 nomes.','Jesus monta “sobre eles”, jumenta e jumentinho (21:7), leitura literal do paralelismo de Zacarias 9:9.','“O seu sangue caia sobre nós e sobre nossos filhos” (27:25) foi usado por séculos para justificar o antijudaísmo.']},
+mc:{n:'Marcos',ini:'Mc',sym:'Leão',data:'c. 65–73 d.C. (o mais antigo)',autor:'Tradição: João Marcos, “intérprete de Pedro” (Papias, c. 120–130). Texto anônimo.',local:'Roma (tradição) ou Síria',publico:'Cristãos de origem pagã, possivelmente sob perseguição; explica costumes judaicos (7:3-4)',ext:'16 capítulos · 661 versículos até 16:8 · ~11.300 palavras gregas',
+tese:'Jesus é o Filho de Deus que se revela não pelo poder, mas pelo sofrimento: quem quer segui-lo precisa tomar a cruz.',
+chave:['Mc 10:45','O Filho do Homem não veio para ser servido, mas para servir e dar a sua vida em resgate por muitos.'],
+pontos:['Ritmo urgente: “logo”, “imediatamente” (euthýs) aparece cerca de 40 vezes.','“Segredo messiânico”: Jesus manda calar demônios, curados e discípulos (1:34; 1:44; 8:30).','Os discípulos não entendem quase nada (4:13; 6:52; 8:17-21); o primeiro humano a confessar o Filho de Deus é um centurião romano junto à cruz (15:39).','O Reino de Deus “está próximo” (1:15); forte expectativa do fim (cap. 13).','Três anúncios da paixão (8:31; 9:31; 10:33-34), cada um seguido de incompreensão.','Jesus muito humano: se irrita, se espanta, não pode fazer milagres em Nazaré (3:5; 6:5-6).','Final abrupto: as mulheres fogem do túmulo com medo e “nada disseram a ninguém” (16:8).'],
+estrutura:['1:1-13 Prólogo: João, batismo, deserto','1:14–8:21 Galileia: “Quem é este?”','8:22–10:52 O caminho: três anúncios da paixão, entre duas curas de cegos','11–13 Jerusalém: templo e discurso do fim','14–15 Paixão e morte','16:1-8 Túmulo vazio (fim nos manuscritos mais antigos)'],
+exclusivo:['Parábola da semente que cresce sozinha (4:26-29)','Cura do surdo-mudo com saliva (7:31-37)','Cego de Betsaida curado em duas etapas (8:22-26)','A família acha que Jesus “está fora de si” (3:21)','Jovem que foge nu no Getsêmani (14:51-52)'],
+ausente:['Genealogia e narrativas da infância','Sermão do Monte e Pai-Nosso','Aparições do Ressuscitado (no texto mais antigo)','Quase todo o material de ditos (Q)'],
+questiona:['O final: os manuscritos mais antigos terminam em 16:8; os versículos 9-20 parecem acréscimo posterior.','“No tempo do sumo sacerdote Abiatar” (2:26): em 1 Samuel 21 o sacerdote era Aimeleque.','Atribui a “Isaías” uma citação que mistura Malaquias 3:1, Êxodo 23:20 e Isaías 40:3 (1:2-3).','Itinerário de Tiro por Sidom até o mar da Galileia (7:31) é um grande desvio — estranho para quem conhecesse a região.','“Assim declarava puros todos os alimentos” (7:19) é comentário do narrador, ausente no paralelo de Mateus.']},
+lc:{n:'Lucas',ini:'Lc',sym:'Boi',data:'c. 80–90 d.C. (alguns propõem início do séc. II)',autor:'Tradição: Lucas, médico e companheiro de Paulo (Cl 4:14). Mesmo autor de Atos dos Apóstolos.',local:'Incerto (Grécia, Antioquia ou Roma)',publico:'“Excelentíssimo Teófilo” e leitores de cultura grega',ext:'24 capítulos · 1.151 versículos · ~19.500 palavras gregas (o maior)',
+tese:'Jesus é o Salvador de todos — sobretudo dos pobres, pecadores, mulheres e excluídos — e a história da salvação avança de Jerusalém até os confins da Terra.',
+chave:['Lc 19:10','O Filho do Homem veio buscar e salvar o que estava perdido.'],
+pontos:['Prólogo de historiador: investigou “tudo cuidadosamente desde o princípio” (1:1-4), usando relatos anteriores.','Grandes inversões: Magnificat (1:51-53), bem-aventuranças com “ais” para os ricos (6:20-26).','Misericórdia: ovelha, moeda e filho perdidos (15); bom samaritano (10:25-37).','Destaque para mulheres: Isabel, Maria, Ana, as que sustentavam Jesus (8:1-3), Marta e Maria.','Espírito Santo e oração em todos os momentos decisivos (3:21; 6:12; 9:28).','Grande viagem a Jerusalém (9:51–19:27) como espinha dorsal.','“Hoje” da salvação: 2:11; 4:21; 19:9; 23:43.'],
+estrutura:['1:1-4 Prólogo','1:5–2:52 Infâncias paralelas de João e Jesus','3:1–4:13 Preparação','4:14–9:50 Ministério na Galileia','9:51–19:27 A grande viagem','19:28–24:53 Jerusalém: paixão, ressurreição, ascensão'],
+exclusivo:['Anunciação a Zacarias e a Maria; Magnificat; Benedictus','Pastores, Simeão e Ana; Jesus aos 12 anos no templo','Viúva de Naim (7:11-17)','Bom samaritano; Marta e Maria; filho pródigo','Rico e Lázaro (16:19-31); dez leprosos (17:11-19); Zaqueu (19:1-10)','Jesus diante de Herodes Antipas (23:6-12)','O “bom ladrão” (23:39-43)','Discípulos de Emaús (24:13-35); ascensão (24:50-51)'],
+ausente:['Andar sobre as águas e todo o bloco Marcos 6:45–8:26 (“a grande omissão”)','Magos e fuga ao Egito'],
+questiona:['Recenseamento de Quirino (2:2): Josefo o data em 6 d.C., uma década depois da morte de Herodes, sob quem Lucas situa o nascimento (1:5).','Ascensão no mesmo dia da ressurreição (24:51) × após 40 dias em Atos 1:3 — mesmo autor.','O suor “como gotas de sangue” (22:43-44) e “Pai, perdoa-lhes” (23:34) faltam em manuscritos antigos importantes.','Um recenseamento de “todo o mundo” sob Augusto (2:1) não é registrado por fontes romanas.','Fala da purificação “deles” (2:22); a Lei previa purificação apenas da mãe.']},
+jo:{n:'João',ini:'Jo',sym:'Águia',data:'c. 90–110 d.C.',autor:'Tradição: o apóstolo João, identificado com o “discípulo amado”. O próprio texto indica uma comunidade que o editou (21:24).',local:'Éfeso (tradição)',publico:'Comunidade já separada da sinagoga (9:22; 16:2)',ext:'21 capítulos · 879 versículos · ~15.600 palavras gregas',
+tese:'Jesus é o Verbo eterno de Deus feito carne; quem crê nele já tem a vida eterna agora.',
+chave:['Jo 20:31','Estes foram escritos para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome.'],
+pontos:['Prólogo do Logos: “No princípio era o Verbo… e o Verbo se fez carne” (1:1-14).','Sete sinais: Caná, filho do oficial, paralítico de Betesda, pães, andar sobre as águas, cego de nascença, Lázaro.','Sete “Eu sou”: pão da vida, luz do mundo, porta, bom pastor, ressurreição e vida, caminho-verdade-vida, videira.','Longos discursos teológicos no lugar de parábolas curtas.','Escatologia realizada: “quem crê já tem a vida eterna” (5:24).','A cruz como “hora” da glorificação (12:23; 17:1), não como derrota.','O Paráclito (Espírito) prometido nos discursos de despedida (14–16).','Dualismos: luz/trevas, verdade/mentira, de cima/de baixo.'],
+estrutura:['1:1-18 Prólogo','1:19–12:50 Livro dos Sinais','13–17 Despedida: lava-pés e discursos','18–19 Paixão','20 Ressurreição e primeiro final (20:30-31)','21 Epílogo na Galileia'],
+exclusivo:['Água em vinho em Caná (2:1-11)','Nicodemos e o “nascer de novo” (3)','A samaritana no poço (4)','Paralítico de Betesda (5) e cego de nascença (9)','Ressurreição de Lázaro (11)','Lava-pés (13:1-17); oração sacerdotal (17)','Lança no lado: sangue e água (19:34)','Tomé incrédulo (20:24-29); pesca e “apascenta minhas ovelhas” (21)'],
+ausente:['Nascimento, batismo narrado, tentação, transfiguração','Exorcismos e parábolas narrativas','Instituição da Eucaristia e agonia no Getsêmani','“Reino de Deus” como tema central (só 3:3, 5)'],
+questiona:['A crucificação na véspera da Páscoa (18:28; 19:14) contradiz a datação dos sinóticos.','Purificação do templo no início do ministério (2:13-17), não no fim.','Mulher adúltera (7:53–8:11): ausente dos manuscritos mais antigos.','O capítulo 21 parece um acréscimo: 20:30-31 já soa como conclusão.','O anjo que agitava a água de Betesda (5:3b-4) falta nos melhores manuscritos.','Expulsão da sinagoga de quem confessasse Jesus (9:22) parece refletir a realidade de décadas depois.','Quem é o “discípulo amado”? O texto nunca o nomeia.']}
+};
+const COMP={mt:[['Marcos',56],['Q',21],['M (próprio)',23]],mc:[['Fonte',97],['Próprio',3]],lc:[['Marcos',30],['Q',20],['L (próprio)',50]],jo:[['Paralelos',10],['Próprio',90]]};
+
+const PAR=[
+['Genealogia','1:1-17','','3:23-38','','Mt desce de Abraão; Lc sobe até Adão.'],
+['Nascimento e infância','1:18–2:23','','1:5–2:52','','Concordam em Belém, Maria, José e concepção virginal; quase todo o resto difere.'],
+['Pregação de João Batista','3:1-12','1:1-8','3:1-18','1:19-28',''],
+['Batismo de Jesus','3:13-17','1:9-11','3:21-22','1:29-34','João não narra o batismo, só o testemunho do Batista.'],
+['Tentação no deserto','4:1-11','1:12-13','4:1-13','','Mt e Lc invertem a ordem das duas últimas tentações.'],
+['Chamado dos primeiros discípulos','4:18-22','1:16-20','5:1-11','1:35-51','Em João, André era discípulo do Batista.'],
+['Rejeição em Nazaré','13:53-58','6:1-6','4:16-30','4:44','Lc a coloca no início, como discurso-programa.'],
+['Sermão do Monte / da Planície','5–7','','6:20-49','','Mt no monte, Lc numa planície; Lc bem mais curto.'],
+['Pai-Nosso','6:9-13','','11:2-4','','Mt com sete pedidos; Lc com cinco.'],
+['Paralítico descido pelo teto','9:1-8','2:1-12','5:17-26','',''],
+['Endemoninhado(s) de Gerasa','8:28-34','5:1-20','8:26-39','','Mt: dois homens em Gadara.'],
+['Filha de Jairo e a mulher com hemorragia','9:18-26','5:21-43','8:40-56','',''],
+['Multiplicação para 5 mil','14:13-21','6:30-44','9:10-17','6:1-14','O único milagre do ministério narrado nos quatro.'],
+['Jesus anda sobre as águas','14:22-33','6:45-52','','6:16-21',''],
+['Confissão de Pedro','16:13-20','8:27-30','9:18-21','6:66-69','Só Mt traz “tu és Pedro, e sobre esta pedra”.'],
+['Transfiguração','17:1-8','9:2-8','9:28-36','',''],
+['Entrada em Jerusalém','21:1-11','11:1-11','19:28-40','12:12-19','Só João menciona ramos de palmeira.'],
+['Purificação do templo','21:12-13','11:15-17','19:45-46','2:13-17','João a põe no começo do ministério.'],
+['Unção de Jesus','26:6-13','14:3-9','7:36-50','12:1-8','Lc conta uma cena diferente, na Galileia.'],
+['Última Ceia','26:17-30','14:12-26','22:7-23','13:1-30','João: lava-pés, sem pão e vinho.'],
+['Oração no Getsêmani','26:36-46','14:32-42','22:39-46','18:1','João não narra a agonia.'],
+['Prisão','26:47-56','14:43-52','22:47-53','18:1-12',''],
+['Negação de Pedro','26:69-75','14:66-72','22:54-62','18:15-27',''],
+['Julgamento diante de Pilatos','27:11-26','15:1-15','23:1-25','18:28–19:16','Lc inclui Herodes; Jo traz diálogo sobre a verdade.'],
+['Crucificação e morte','27:32-56','15:21-41','23:26-49','19:17-37','Últimas palavras diferentes em cada um.'],
+['Sepultamento','27:57-61','15:42-47','23:50-56','19:38-42','Só João inclui Nicodemos.'],
+['Túmulo vazio','28:1-8','16:1-8','24:1-12','20:1-10',''],
+['Aparições do Ressuscitado','28:9-20','16:9-20*','24:13-53','20:11–21:25','*Marcos 16:9-20 é acréscimo posterior.']
+];
+
+// v: versões; h: harmonização tradicional; c: leitura crítica; p: peso 1-3
+const DIV=[
+{t:'Duas genealogias diferentes',cat:'Contradição aparente',p:3,v:{mt:'De Abraão a Jesus, por Salomão. O pai de José é Jacó (1:16). Organizada em 3 × 14 gerações.',lc:'De Jesus até Adão e Deus, por Natã. O pai de José é Eli (3:23). Entre Davi e Jesus, quase nenhum nome coincide.'},h:'Lucas daria a linhagem de Maria (Eli seria sogro de José), ou houve casamento por levirato (Júlio Africano, séc. III).',c:'Construções teológicas independentes: Mateus mostra Jesus como herdeiro real de Davi e Abraão; Lucas, como filho de Adão — salvador de toda a humanidade.'},
+{t:'Onde a família morava: Belém ou Nazaré?',cat:'Contradição aparente',p:3,v:{mt:'A família parece morar em Belém (os magos vão a uma “casa”, 2:11). Foge ao Egito e só depois se muda para Nazaré, por medo de Arquelau (2:22-23).',lc:'Moram em Nazaré; vão a Belém pelo recenseamento; após 40 dias, voltam direto a Nazaré (2:39). Não há Egito nem magos.'},h:'A fuga ao Egito ocorreu entre a apresentação no templo e o retorno; Lucas resume.',c:'Duas tradições independentes que só concordam no essencial: Belém como local de nascimento, Nazaré como cidade de criação.'},
+{t:'Recenseamento de Quirino × reinado de Herodes',cat:'Questão histórica',p:3,v:{mt:'Jesus nasce “nos dias do rei Herodes” (2:1), que morreu em 4 a.C.',lc:'Nasce sob Herodes (1:5), mas durante o recenseamento de Quirino na Síria (2:2), que Flávio Josefo data em 6 d.C.'},h:'“Primeiro” (prōtē) poderia significar “antes do” recenseamento de Quirino; ou Quirino teria tido um mandato anterior.',c:'Provável imprecisão cronológica de Lucas, que precisava de um motivo para levar a família de Nazaré a Belém.'},
+{t:'Duração do ministério: um ano ou três?',cat:'Cronologia',p:2,v:{mt:'Uma única Páscoa, a da morte.',mc:'Uma única ida a Jerusalém; o ministério parece durar cerca de um ano.',lc:'Uma única Páscoa, no fim da grande viagem.',jo:'Três Páscoas (2:13; 6:4; 11:55) e várias idas a Jerusalém: dois a três anos.'},h:'Os sinóticos não seguem uma cronologia rigorosa; João é mais preciso nesse ponto.',c:'A maioria dos historiadores aceita um ministério de mais de um ano, como em João.'},
+{t:'Quando Jesus purificou o templo',cat:'Cronologia',p:3,v:{mt:'Na última semana (21:12).',mc:'Na última semana, logo após a entrada em Jerusalém; é o gatilho para os sacerdotes quererem matá-lo (11:18).',lc:'Na última semana (19:45).',jo:'No início do ministério (2:13-17). O gatilho da prisão é a ressurreição de Lázaro (11:45-53).'},h:'Houve duas purificações, uma no início e outra no fim.',c:'Um só evento. João o desloca para abrir o livro com um programa: Jesus é o novo templo (2:21).'},
+{t:'Em que dia Jesus morreu?',cat:'Contradição aparente',p:3,v:{mt:'A Última Ceia é a refeição pascal (26:17-19); morre no dia da Páscoa.',mc:'“No primeiro dia dos Ázimos, quando se imolava a Páscoa”, preparam a ceia pascal (14:12). Morre no dia seguinte, 15 de Nisã.',lc:'A ceia é a Páscoa: “Desejei comer esta Páscoa convosco” (22:15).',jo:'Morre na véspera, dia da preparação (19:14, 31); os sacerdotes ainda não tinham comido a Páscoa (18:28). Morre na hora em que se imolavam os cordeiros.'},h:'Calendários diferentes (hipótese de Annie Jaubert: calendário solar de Qumran); ou “preparação” seria da semana pascal.',c:'Uma das tensões mais discutidas. João reforça a imagem de Jesus como Cordeiro de Deus (1:29; 19:36). Muitos historiadores preferem a data joanina.'},
+{t:'A que horas foi crucificado?',cat:'Contradição aparente',p:2,v:{mc:'“Era a hora terceira quando o crucificaram” (15:25) — cerca de 9h.',jo:'Pilatos ainda julgava “por volta da hora sexta” (19:14) — cerca de meio-dia.'},h:'João contaria as horas a partir da meia-noite (6h da manhã); ou ambos dão aproximações em blocos de três horas.',c:'Tensão real. Mateus e Lucas omitem a “hora terceira” de Marcos. A hora sexta em João coincide com o início do abate dos cordeiros.'},
+{t:'Quem carregou a cruz',cat:'Contradição aparente',p:1,v:{mt:'Simão de Cirene foi obrigado a carregá-la (27:32).',mc:'Simão de Cirene, “pai de Alexandre e de Rufo” (15:21).',lc:'Simão, que a levava atrás de Jesus (23:26).',jo:'“Carregando ele mesmo a cruz” (19:17). Simão não aparece.'},h:'Jesus começou o caminho e Simão continuou.',c:'João enfatiza a soberania de Jesus. No séc. II circulava a ideia de que Simão fora crucificado no lugar dele (Basílides, segundo Irineu).'},
+{t:'As últimas palavras na cruz',cat:'Tensão teológica',p:2,v:{mt:'“Eli, Eli, lemá sabactâni? Deus meu, por que me abandonaste?” (27:46), e um grande grito.',mc:'“Eloí, Eloí, lamá sabactâni?” (15:34), e um grande grito (Salmo 22:1).',lc:'“Pai, em tuas mãos entrego o meu espírito” (23:46, Salmo 31:5). Antes: “Pai, perdoa-lhes” e “hoje estarás comigo no paraíso”.',jo:'“Tenho sede” e “Está consumado” (19:28-30). Antes, confia a mãe ao discípulo amado.'},h:'As “sete palavras” somadas: cada evangelista registrou parte do que foi dito.',c:'Três retratos diferentes da morte: abandono e angústia (Mc/Mt), confiança serena (Lc), cumprimento soberano (Jo).'},
+{t:'Os dois ladrões',cat:'Contradição aparente',p:2,v:{mt:'“Os ladrões crucificados com ele o insultavam” (27:44).',mc:'“Também os que foram crucificados com ele o insultavam” (15:32).',lc:'Um insulta; o outro o repreende e pede: “Lembra-te de mim” (23:39-43).'},h:'Ambos insultaram no começo; depois um deles se arrependeu.',c:'Lucas reelabora a cena segundo seu tema central: o perdão chega até o último momento.'},
+{t:'Quem foi ao túmulo e o que viu',cat:'Contradição aparente',p:2,v:{mt:'Duas Marias, de madrugada. Terremoto; um anjo desce, rola a pedra e se senta sobre ela (28:1-2).',mc:'Maria Madalena, Maria de Tiago e Salomé, “ao nascer do sol”. Um jovem sentado dentro do túmulo (16:1-5).',lc:'Maria Madalena, Joana, Maria de Tiago e outras. Dois homens de pé, com vestes brilhantes (24:4, 10).',jo:'Maria Madalena sozinha, “ainda escuro” (20:1). Mais tarde vê dois anjos sentados (20:12).'},h:'Grupos chegaram em momentos diferentes; cada relato destaca parte dos personagens.',c:'Variações típicas da transmissão oral, que concordam no núcleo: mulheres, liderando Maria Madalena, encontram o túmulo vazio no primeiro dia da semana.'},
+{t:'As mulheres contaram ou se calaram?',cat:'Contradição aparente',p:2,v:{mt:'Correram “com temor e grande alegria” para anunciar aos discípulos (28:8).',mc:'Fugiram tremendo e “nada disseram a ninguém, porque tinham medo” (16:8) — e o livro termina aí.',lc:'Voltaram e anunciaram tudo aos onze, que acharam ser delírio (24:9-11).'},h:'Não falaram com ninguém no caminho, mas contaram aos discípulos.',c:'O final de Marcos é deliberadamente aberto e perturbador; Mateus e Lucas o “corrigem”.'},
+{t:'Onde o Ressuscitado aparece: Galileia ou Jerusalém?',cat:'Contradição aparente',p:3,v:{mt:'O anjo e Jesus mandam ir à Galileia (28:7, 10); a única aparição aos onze é num monte da Galileia.',mc:'“Ele vai adiante de vós para a Galileia” (16:7).',lc:'Todas as aparições em Jerusalém e arredores; Jesus manda ficar na cidade até receberem o Espírito (24:49).',jo:'Aparições em Jerusalém (20) e, no epílogo, na Galileia (21).'},h:'Houve aparições nos dois lugares ao longo de 40 dias.',c:'Duas tradições distintas. Lucas concentra tudo em Jerusalém porque é dali que a missão parte em Atos.'},
+{t:'Ascensão: no mesmo dia ou 40 dias depois?',cat:'Cronologia',p:2,v:{lc:'Na tarde do domingo da ressurreição, em Betânia (24:50-51). Atos 1:3, do mesmo autor, fala em 40 dias.',mt:'Sem ascensão: termina com Jesus prometendo estar presente.',jo:'Apenas aludida: “subo para meu Pai” (20:17).'},h:'Lucas 24 resume, sem marcar o intervalo de tempo.',c:'O mesmo autor contou a história de dois modos, com propósitos diferentes no fim do Evangelho e no início de Atos.'},
+{t:'Como morreu Judas',cat:'Contradição aparente',p:3,v:{mt:'Devolveu as 30 moedas, enforcou-se; os sacerdotes compraram o “campo do oleiro” (27:3-10). Atribui a profecia a Jeremias, mas ela está em Zacarias 11:12-13.'},h:'Atos 1:18 diz que ele próprio adquiriu um campo, caiu de cabeça e arrebentou. Harmonização: a corda se rompeu; o campo foi comprado com dinheiro dele.',c:'Duas tradições sobre um lugar chamado “Campo de Sangue”, cada uma explicando o nome de um jeito.'},
+{t:'Um ou dois cegos em Jericó? Entrando ou saindo?',cat:'Contradição aparente',p:1,v:{mt:'Dois cegos, ao saírem de Jericó (20:29-30).',mc:'Um cego, Bartimeu, ao saírem de Jericó (10:46).',lc:'Um cego, quando Jesus se aproximava de Jericó (18:35).'},h:'Havia duas Jericós (a antiga e a herodiana); e Marcos/Lucas citam só o mais conhecido.',c:'Mateus costuma dobrar personagens: dois endemoninhados (8:28), dois animais na entrada (21:7).'},
+{t:'Endemoninhado: um ou dois? Gerasa ou Gadara?',cat:'Contradição aparente',p:1,v:{mt:'Dois homens, na região dos gadarenos (8:28). Gadara fica a ~10 km do lago.',mc:'Um homem, “Legião”, na região dos gerasenos (5:1-2). Gerasa fica a ~50 km do lago — longe demais para os porcos correrem ao mar.',lc:'Um homem, região dos gerasenos (8:26).'},h:'Um deles era mais proeminente; “região” pode ser ampla.',c:'Os próprios copistas tentaram corrigir o nome (Gergesa, Gadara, Gerasa aparecem nos manuscritos).'},
+{t:'A filha de Jairo: morrendo ou já morta?',cat:'Contradição aparente',p:1,v:{mt:'“Minha filha acaba de morrer” (9:18).',mc:'“Minha filhinha está à morte”; depois chegam avisando que morreu (5:23, 35).',lc:'Estava morrendo; depois chega a notícia da morte (8:42, 49).'},h:'Mateus resume e antecipa o desfecho.',c:'Mateus encurta as narrativas de Marcos de forma sistemática.'},
+{t:'O centurião: foi pessoalmente ou mandou outros?',cat:'Contradição aparente',p:1,v:{mt:'O centurião vem pessoalmente e fala com Jesus (8:5-13).',lc:'Envia anciãos judeus e depois amigos; nunca encontra Jesus (7:1-10).',jo:'Cena parecida com um oficial do rei cujo filho estava doente (4:46-54).'},h:'Agir por meio de mensageiros equivale a agir pessoalmente.',c:'Mesma tradição (Q) contada de dois modos.'},
+{t:'A unção de Jesus',cat:'Contradição aparente',p:2,v:{mt:'Em Betânia, casa de Simão, o leproso; mulher anônima unge a cabeça, dois dias antes da Páscoa (26:2-7).',mc:'Igual a Mateus: cabeça, casa de Simão, mulher anônima (14:3).',lc:'Na Galileia, casa de Simão, o fariseu; mulher “pecadora” banha os pés com lágrimas, no meio do ministério (7:36-50).',jo:'Em Betânia, casa de Lázaro; Maria, irmã de Lázaro, unge os pés, seis dias antes da Páscoa (12:1-8).'},h:'Houve duas unções: a de Lucas e a de Betânia.',c:'Uma tradição que se ramificou. A fusão posterior criou a imagem de Maria Madalena como prostituta, que nenhum evangelho afirma.'},
+{t:'O que levar na missão',cat:'Contradição aparente',p:1,v:{mt:'Nem duas túnicas, nem sandálias, nem bastão (10:10).',mc:'Levar apenas um bastão e calçar sandálias (6:8-9).',lc:'Nada para o caminho: nem bastão (9:3).'},h:'Mateus proíbe “adquirir” (ktáomai) um bastão novo, não levar o que já se tem.',c:'A tradição foi adaptada; o sentido (dependência total de Deus) permanece.'},
+{t:'João Batista é Elias?',cat:'Tensão teológica',p:2,v:{mt:'Jesus: “Ele é o Elias que havia de vir” (11:14; 17:12-13).',mc:'Elias já veio e fizeram com ele o que quiseram (9:13).',lc:'Virá “no espírito e no poder de Elias” (1:17).',jo:'O próprio João responde: “Não sou” (1:21).'},h:'João não é Elias em pessoa, mas cumpre a missão de Elias.',c:'Os sinóticos subordinam João a Jesus como precursor; o quarto Evangelho reduz seu papel a mera testemunha.'},
+{t:'Segredo messiânico × identidade proclamada',cat:'Tensão teológica',p:3,v:{mc:'Jesus esconde quem é; proíbe falar (1:34; 8:30); os discípulos só entendem depois da cruz.',mt:'Suaviza o segredo; os discípulos o adoram como Filho de Deus já no barco (14:33).',jo:'Desde o capítulo 1: “Encontramos o Messias” (1:41), “Tu és o Filho de Deus” (1:49). Jesus diz “Eu e o Pai somos um” (10:30) e “Antes que Abraão existisse, Eu Sou” (8:58).'},h:'Jesus revelou-se gradualmente, conforme o público; João registra conversas que os sinóticos não contam.',c:'Dois estágios da reflexão cristã. Para muitos estudiosos, a cristologia explícita de João é desenvolvimento posterior.'},
+{t:'Como Jesus fala: parábolas ou discursos sobre si',cat:'Tensão literária',p:3,v:{mt:'Ditos curtos, parábolas, o Reino de Deus como tema.',mc:'Parábolas e ditos curtos; fala pouco de si mesmo.',lc:'Parábolas longas e memoráveis (pródigo, samaritano).',jo:'Nenhuma parábola narrativa; longos discursos em primeira pessoa (“Eu sou”), no mesmo estilo do narrador e de 1 João.'},h:'Ensinava de modos diferentes a públicos diferentes (multidões na Galileia, círculo íntimo em Jerusalém).',c:'Os discursos joaninos são em grande parte meditação teológica da comunidade, em linguagem própria.'},
+{t:'Última Ceia: Eucaristia ou lava-pés?',cat:'Tensão teológica',p:2,v:{mt:'Instituição do pão e do vinho (26:26-29).',mc:'“Isto é o meu corpo… isto é o meu sangue da aliança” (14:22-24).',lc:'Pão e cálice, com “fazei isto em memória de mim” (22:19-20).',jo:'Nenhuma instituição. Jesus lava os pés dos discípulos (13:1-17). A linguagem eucarística aparece no cap. 6: “quem come a minha carne” (6:54).'},h:'João, escrito depois, pressupõe o relato dos sinóticos e acrescenta o que faltava.',c:'João desloca o sentido eucarístico para o discurso do pão e faz do serviço humilde o gesto central da ceia.'},
+{t:'Getsêmani: angústia ou serenidade?',cat:'Tensão teológica',p:2,v:{mt:'“Minha alma está triste até a morte”; prostra-se três vezes (26:38-44).',mc:'Começa a sentir “pavor e angústia”; “afasta de mim este cálice” (14:33-36).',lc:'Suor como gotas de sangue e um anjo que o conforta (22:43-44, versículos ausentes em manuscritos antigos).',jo:'Sem agonia: “Pai, salva-me desta hora? Mas foi para isto que vim” (12:27); “não beberei o cálice que o Pai me deu?” (18:11).'},h:'Retratos complementares do mesmo momento.',c:'João rejeita deliberadamente a imagem de um Jesus angustiado; ali ele controla a própria morte (10:18).'},
+{t:'Missão só a Israel ou a todas as nações?',cat:'Tensão interna',p:2,v:{mt:'“Não ide aos gentios… ide às ovelhas perdidas de Israel” (10:5-6; 15:24). No fim: “fazei discípulos de todas as nações” (28:19).',mc:'Jesus cura a filha da sirofenícia (7:24-30) e atua na Decápole.',lc:'Desde o nascimento, “luz para os gentios” (2:32).'},h:'Duas fases: primeiro Israel, depois — com a ressurreição — o mundo.',c:'Reflete a história da comunidade de Mateus: missão judaica que se abriu aos pagãos.'},
+{t:'A Lei de Moisés continua valendo?',cat:'Tensão teológica',p:3,v:{mt:'“Nem um i ou um til passará da Lei” (5:18); quem violar o menor mandamento será o menor no Reino.',mc:'Comentário do narrador: “Assim declarava puros todos os alimentos” (7:19).',jo:'“A Lei foi dada por Moisés; a graça e a verdade vieram por Jesus Cristo” (1:17).'},h:'Jesus cumpre a Lei, levando-a à intenção original; as leis rituais apontavam para ele.',c:'Reflete o grande debate do cristianismo primitivo (Atos 15; Gálatas 2): Mateus em ambiente judaico, Marcos em ambiente pagão.'},
+{t:'Divórcio: proibição absoluta ou com exceção?',cat:'Tensão ética',p:2,v:{mt:'Proibido, “exceto em caso de imoralidade sexual (porneía)” (5:32; 19:9).',mc:'Sem exceção; inclui a mulher que repudia o marido (10:11-12), o que era possível no direito romano.',lc:'Sem exceção (16:18).'},h:'A exceção estava implícita; Mateus a explicita.',c:'Mateus adapta a tradição à sua comunidade (como Paulo faz em 1 Coríntios 7:15); Marcos adapta ao contexto romano.'},
+{t:'Pai-Nosso e Bem-aventuranças em duas versões',cat:'Variação de tradição',p:1,v:{mt:'Pai-Nosso com sete pedidos (6:9-13). “Felizes os pobres em espírito”; nove bem-aventuranças, no monte (5:1-12).',lc:'Pai-Nosso com cinco pedidos (11:2-4). “Felizes vós, os pobres”, quatro bem-aventuranças e quatro “ais”, numa planície (6:17-26).'},h:'Jesus repetiu o ensino em ocasiões diferentes.',c:'Ambos vêm de Q. Lucas preserva o tom social e econômico; Mateus espiritualiza e amplia.'},
+{t:'Galo canta uma ou duas vezes',cat:'Contradição aparente',p:1,v:{mt:'Antes que o galo cante, me negarás três vezes (26:34).',mc:'Antes que o galo cante duas vezes (14:30, 72).',lc:'O galo não cantará hoje antes que me negues três vezes (22:34).',jo:'Igual a Lucas (13:38).'},h:'Os outros mencionam só o canto decisivo.',c:'Detalhe próprio de Marcos, talvez vindo do relato de Pedro.'},
+{t:'Inscrição na cruz',cat:'Variação de tradição',p:1,v:{mt:'“Este é Jesus, o Rei dos judeus” (27:37).',mc:'“O Rei dos judeus” (15:26).',lc:'“Este é o Rei dos judeus” (23:38).',jo:'“Jesus Nazareno, o Rei dos judeus”, em hebraico, latim e grego (19:19-20).'},h:'Versões em línguas diferentes e citações parciais.',c:'Todos concordam no essencial: a acusação era política, “Rei dos judeus”.'},
+{t:'Batismo: voz para Jesus ou para todos?',cat:'Tensão teológica',p:2,v:{mt:'João hesita: “Eu é que preciso ser batizado por ti” (3:14). A voz diz “Este é o meu Filho” — pública (3:17).',mc:'A voz diz “Tu és o meu Filho” — dirigida a Jesus (1:11).',lc:'Narra a prisão de João (3:20) antes do batismo, sem dizer quem batizou Jesus.',jo:'O batismo não é narrado; só o testemunho do Batista.'},h:'Cada um registra uma faceta do mesmo episódio.',c:'Desconforto crescente com o fato de Jesus, “sem pecado”, ter recebido um batismo “para perdão dos pecados” (Mc 1:4) — por isso é cada vez mais reduzido.'},
+{t:'Citações bíblicas atribuídas ao profeta errado',cat:'Erro de citação',p:1,v:{mc:'“Como está escrito no profeta Isaías” (1:2), mas a primeira parte é de Malaquias 3:1. Também “Abiatar” no lugar de Aimeleque (2:26).',mt:'Profecia das 30 moedas atribuída a “Jeremias”, mas é de Zacarias (27:9).'},h:'Cita-se o profeta mais importante de uma combinação; Mateus evoca também Jeremias 18–19 e 32.',c:'Lapsos de memória ou uso de coleções de citações. Mateus e Lucas corrigem os textos de Marcos; copistas trocaram “Isaías” por “nos profetas”.'}
+];
+
+const TEM=[
+['Reino de Deus / dos Céus',[3,2,3,1],'Centro da pregação nos sinóticos (Mc 1:15). Mateus usa “Reino dos Céus” 32 vezes. Em João só aparece em 3:3-5; o tema vira “vida eterna”.'],
+['Parábolas',[3,2,3,0],'Mt 13 reúne as do Reino; Lc tem as mais famosas (pródigo, samaritano). João não tem parábolas narrativas, só imagens (pastor, videira).'],
+['Exorcismos',[2,3,2,0],'Marcos começa o ministério com um exorcismo (1:21-28). João não narra nenhum.'],
+['Segredo messiânico',[1,3,1,0],'Marcos esconde a identidade de Jesus até a cruz; João a proclama desde o início.'],
+['Divindade de Jesus explícita',[1,1,1,3],'João 1:1; 8:58; 10:30; 20:28 (“Meu Senhor e meu Deus”). Nos sinóticos, a identidade aparece por gestos e títulos.'],
+['Cumprimento da Escritura',[3,1,2,2],'Mateus com fórmulas de cumprimento; Lucas 24:27, 44; João 19:24, 28, 36.'],
+['Lei de Moisés',[3,1,1,1],'Mt 5:17-48 reinterpreta a Lei; Mc 7:19 relativiza a pureza dos alimentos.'],
+['Pobres e riqueza',[1,1,3,0],'Lucas: Magnificat, “ai de vós, ricos”, o rico e Lázaro, Zaqueu.'],
+['Mulheres',[1,2,3,2],'Lucas 8:1-3 e infância; João: samaritana, Marta, Maria Madalena como primeira testemunha (20:11-18).'],
+['Espírito Santo',[1,1,3,3],'Lucas: oração e Espírito em cada passo; João: o Paráclito (14:16, 26; 16:7).'],
+['Oração de Jesus',[1,1,3,2],'Lucas mostra Jesus orando antes de cada decisão; João 17 traz a longa oração sacerdotal.'],
+['Gentios / missão universal',[2,1,3,2],'Mt 28:19; Lc 2:32 e Atos; Jo 4 (samaritanos), 10:16, 12:20.'],
+['Fim dos tempos iminente',[3,2,2,1],'Mc 13 e Mt 24–25: “esta geração não passará”. João enfatiza a vida eterna já presente (5:24).'],
+['Incompreensão dos discípulos',[1,3,1,1],'Marcos 8:17-21 é duríssimo; Mateus e Lucas suavizam.'],
+['Conflito com líderes judeus',[3,2,1,3],'Mt 23 (“ai de vós, escribas e fariseus”); João fala de “os judeus” como grupo hostil.'],
+['Sofrimento e cruz',[2,3,2,2],'Marcos é “uma narrativa da paixão com longa introdução” (Martin Kähler); em João, a cruz é exaltação.']
+];
+
+const QS=[
+{q:'Quem realmente escreveu os Evangelhos?',ctx:'Os quatro textos são anônimos: nenhum autor se identifica. Os títulos “segundo Mateus” etc. aparecem nos manuscritos do séc. II. As fontes mais antigas são Papias (c. 120–130, citado por Eusébio) e Irineu (c. 180).',pos:[['Tradicional','Os apóstolos Mateus e João, e os discípulos Marcos (de Pedro) e Lucas (de Paulo), escreveram os textos ou estão na origem deles.'],['Crítica','Autores anônimos de segunda ou terceira geração, que usaram tradições orais e escritas; os nomes foram atribuídos depois para dar autoridade.']]},
+{q:'Quando foram escritos?',ctx:'A data depende sobretudo de Marcos 13 e Lucas 21, que falam da destruição do templo, ocorrida em 70 d.C.',pos:[['Datação antiga','Antes de 70: as profecias seriam genuínas, e Atos termina com Paulo vivo em Roma (c. 62), sugerindo Lucas ainda antes.'],['Datação majoritária','Marcos por volta de 70; Mateus e Lucas 80–90; João 90–110. Lucas 21:20 (“Jerusalém cercada por exércitos”) pareceria escrito depois do fato.']]},
+{q:'Quem copiou de quem? (o problema sinótico)',ctx:'Mateus, Marcos e Lucas têm muitas passagens com as mesmas palavras gregas, na mesma ordem. Isso indica dependência literária, não só memória comum.',pos:[['Duas fontes (majoritária)','Marcos foi o primeiro; Mateus e Lucas o usaram, junto com uma coleção de ditos perdida, chamada Q.'],['Farrer–Goulder','Marcos primeiro; Mateus o ampliou; Lucas usou os dois. Dispensa Q.'],['Agostiniana / Griesbach','Mateus foi o primeiro (como afirma a tradição antiga); os outros dependem dele.']]},
+{q:'A fonte Q existiu?',ctx:'Cerca de 230 versículos são comuns a Mateus e Lucas e ausentes em Marcos (Pai-Nosso, bem-aventuranças, tentações). Não existe nenhum manuscrito de Q.',pos:[['A favor','Mateus e Lucas parecem não se conhecer (infâncias e genealogias incompatíveis); o Evangelho de Tomé prova que coleções só de ditos existiam.'],['Contra','Se Lucas leu Mateus, Q é desnecessário; há passagens em que Mateus e Lucas concordam contra Marcos.']]},
+{q:'Como termina Marcos?',ctx:'Os códices Sinaítico e Vaticano (séc. IV) terminam em 16:8, com as mulheres em silêncio. Outros manuscritos trazem um final curto ou o final longo (16:9-20), que inclui pegar serpentes e beber veneno.',pos:[['Maioria dos estudiosos','O texto original terminava em 16:8, de propósito, ou o final se perdeu. Os versículos 9-20 resumem Lucas, João e Atos.'],['Defensores do final longo','Irineu já cita 16:19 por volta de 180; o final seria antigo e aceito pela Igreja.']]},
+{q:'A mulher adúltera faz parte de João?',ctx:'João 7:53–8:11 (“quem não tiver pecado, atire a primeira pedra”) falta nos papiros P66 e P75 e nos grandes códices antigos; em alguns manuscritos aparece depois de Lucas 21:38.',pos:[['Consenso textual','Não é original de João; é uma tradição antiga, provavelmente autêntica em espírito, inserida depois.'],['Uso eclesial','Considerada canônica pelas Igrejas, independentemente do lugar de origem.']]},
+{q:'O Evangelho de João é histórico?',ctx:'João difere muito dos sinóticos em cronologia, estilo e conteúdo. Mas traz detalhes geográficos precisos, como a piscina de Betesda com cinco pórticos e a de Siloé, confirmadas por escavações.',pos:[['Tradicional','Testemunho ocular do discípulo amado, complementar aos sinóticos.'],['Crítica','Releitura teológica tardia, com núcleo histórico em alguns pontos (cronologia, topografia), mas discursos compostos pela comunidade.']]},
+{q:'Concepção virginal',ctx:'Só Mateus e Lucas narram. Marcos e João, e também Paulo, não mencionam. Mateus 1:23 cita Isaías 7:14 na versão grega (parthénos, “virgem”); o hebraico tem ‘almah, “jovem”.',pos:[['Fé tradicional','Dois testemunhos independentes concordam no fato; o silêncio dos outros não é negação.'],['Crítica','Tradição teológica que expressa a origem divina de Jesus, possivelmente desenvolvida a partir da leitura de Isaías.']]},
+{q:'Jesus esperava o fim do mundo para logo?',ctx:'“Esta geração não passará sem que tudo isso aconteça” (Mc 13:30; ver 9:1; Mt 10:23). João 21:23 corrige o boato de que o discípulo amado não morreria.',pos:[['Escatológica','Jesus foi um profeta do fim iminente (Albert Schweitzer); os Evangelhos posteriores adaptaram a expectativa.'],['Preterista','As profecias se referem à destruição de Jerusalém em 70 d.C., que aconteceu naquela geração.'],['Reino presente','O Reino já começou em Jesus e se completa no futuro; os textos misturam os dois tempos.']]},
+{q:'Os santos ressuscitados de Mateus 27',ctx:'Só Mateus diz que, na morte de Jesus, túmulos se abriram e santos ressuscitados “apareceram a muitos” em Jerusalém. Nenhum outro evangelista, Paulo ou historiador menciona.',pos:[['Literal','Evento real, sinal da vitória sobre a morte.'],['Simbólico','Imagem apocalíptica (Ezequiel 37) para dizer que a morte de Jesus inaugura a ressurreição final.']]},
+{q:'Quem eram os “irmãos” de Jesus?',ctx:'Marcos 6:3 cita Tiago, José, Judas, Simão e irmãs. Paulo conhece “Tiago, irmão do Senhor” (Gálatas 1:19).',pos:[['Helvídio / protestantes em geral','Filhos de Maria e José, nascidos depois de Jesus.'],['Epifânio / ortodoxos','Filhos de José de um casamento anterior (como no Protoevangelho de Tiago).'],['Jerônimo / católicos','Primos ou parentes próximos; “irmão” tinha sentido amplo.']]},
+{q:'Filho do Homem: quem é?',ctx:'É o título que Jesus mais usa para si (cerca de 80 vezes nos Evangelhos), quase ausente no resto do Novo Testamento. Remete a Daniel 7:13.',pos:[['Autodesignação','Forma modesta e enigmática de dizer “eu”, carregada de sentido messiânico.'],['Figura apocalíptica','Jesus falaria de outro, um juiz celeste futuro; a Igreja depois o identificou com ele.']]},
+{q:'Os Evangelhos são antijudaicos?',ctx:'João usa “os judeus” como bloco hostil (8:44: “vós tendes por pai o diabo”); Mateus 27:25 põe na boca do povo “seu sangue sobre nós”. Esses textos alimentaram séculos de perseguição.',pos:[['Contexto histórico','São textos de uma disputa interna do judaísmo, escritos por judeus em conflito com a sinagoga (Jo 9:22).'],['Leitura atual','A Declaração Nostra Aetate (1965) rejeitou a culpa coletiva dos judeus; leituras cristãs atuais evitam generalizar esses trechos.']]},
+{q:'Outras passagens com texto incerto',ctx:'Os manuscritos antigos divergem em vários trechos que muitas Bíblias trazem entre colchetes.',pos:[['Exemplos','Mt 6:13b (“pois teu é o reino…”); Mt 17:21; Mc 9:29 (“e jejum”); Lc 22:43-44 (suor de sangue); Lc 23:34a (“Pai, perdoa-lhes”); Jo 5:3b-4 (anjo de Betesda).'],['O que significa','Nenhum desses trechos muda uma doutrina central, mas mostram que o texto foi transmitido à mão e sofreu acréscimos.']]}
+];
+
+const APO=[
+{n:'Evangelho de Tomé',d:'c. 50–140 d.C. · descoberto em Nag Hammadi (Egito), 1945',s:'114 ditos de Jesus, sem narrativa, milagres, morte nem ressurreição. Cerca de metade tem paralelo nos sinóticos.',x:['A salvação vem do conhecimento interior: “o Reino está dentro de vós e fora de vós” (dito 3), não da cruz.','O dito 114 diz que Maria precisa “tornar-se homem” para entrar no Reino.','Alguns estudiosos acham que certos ditos são mais antigos que as versões canônicas.']},
+{n:'Evangelho de Pedro',d:'c. 150 d.C. · fragmento achado em Akhmim (Egito), 1886',s:'Narrativa da paixão e ressurreição. Herodes, e não Pilatos, ordena a execução.',x:['Mostra a saída do túmulo: dois gigantes sustentam Jesus e uma cruz que fala.','Jesus ficou “calado, como quem não sente dor” — leitura que o bispo Serapião (c. 200) achou suspeita de docetismo.','Culpa os judeus ainda mais que os canônicos.']},
+{n:'Evangelho de Maria (Madalena)',d:'séc. II · fragmentos em copta e grego',s:'Maria Madalena transmite aos discípulos uma revelação secreta do Salvador sobre a ascensão da alma.',x:['Pedro duvida que Jesus tenha falado a uma mulher em segredo; Levi a defende.','Mostra disputas antigas sobre liderança e o papel das mulheres.']},
+{n:'Evangelho de Judas',d:'c. 150–180 d.C. · Codex Tchacos, publicado em 2006',s:'Texto gnóstico setiano, já citado por Irineu (c. 180), em que Judas é o único discípulo que entende Jesus.',x:['Judas entrega Jesus por pedido do próprio Jesus, para libertar o espírito do corpo.','Os outros apóstolos são ridicularizados por adorarem um deus inferior.']},
+{n:'Evangelho de Filipe',d:'séc. II–III · Nag Hammadi',s:'Coletânea de reflexões sobre sacramentos, especialmente a “câmara nupcial”.',x:['Chama Maria Madalena de “companheira” de Jesus; uma passagem danificada fala em beijo.','É teologia simbólica, não biografia, apesar do uso sensacionalista moderno.']},
+{n:'Protoevangelho de Tiago',d:'c. 150 d.C.',s:'Narra o nascimento e a infância de Maria, e o nascimento de Jesus numa caverna.',x:['Fonte dos nomes Joaquim e Ana, pais de Maria.','Os irmãos de Jesus seriam filhos de José viúvo; defende a virgindade perpétua de Maria.','Muito influente na arte e na piedade popular.']},
+{n:'Evangelho da Infância de Tomé',d:'séc. II',s:'Milagres de Jesus menino, entre 5 e 12 anos.',x:['Jesus faz pássaros de barro que voam (também no Alcorão, 3:49).','Mata um menino que esbarrou nele e cega críticos — imagem oposta ao Jesus canônico.']},
+{n:'Evangelhos judaico-cristãos',d:'séc. II · só em citações dos Padres da Igreja',s:'Evangelho dos Hebreus, dos Nazarenos e dos Ebionitas, usados por grupos de judeus que seguiam Jesus.',x:['Os ebionitas viam Jesus como filho natural de José, adotado por Deus no batismo.','Os Ebionitas seriam vegetarianos: João Batista come bolos de mel, não gafanhotos.']}
+];
+
+const $=s=>document.querySelector(s);
+const view=$('#view');
+const VIEWS=[['inicio','Início'],['mateus','Mateus'],['marcos','Marcos'],['lucas','Lucas'],['joao','João'],['paralelos','Paralelos'],['divergencias','Divergências'],['temas','Temas'],['questoes','Dúvidas'],['apocrifos','Apócrifos']];
+const SLUG={mt:'mateus',mc:'marcos',lc:'lucas',jo:'joao'};const BYSLUG={mateus:'mt',marcos:'mc',lucas:'lc',joao:'jo'};
+const col=k=>`var(--${k})`;
+const st={g:new Set(),cat:'',q:'',pq:'',pall:false,tema:0};
+try{const s=JSON.parse(localStorage.getItem('ev-st')||'{}');if(s.g)st.g=new Set(s.g);}catch(e){}
+const save=()=>{try{localStorage.setItem('ev-st',JSON.stringify({g:[...st.g]}))}catch(e){}};
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const peso=p=>`<span class="peso" title="Peso ${p} de 3">${[1,2,3].map(i=>`<i class="${i<=p?'on':''}"></i>`).join('')}</span>`;
+
+$('#tabs').innerHTML=VIEWS.map(([h,l])=>`<a href="#${h}" data-h="${h}">${l}</a>`).join('');
+
+function compBars(k){return `<div class="tr">${COMP[k].map(([l,v],i)=>`<span style="width:${v}%;background:${i==0?col(k):i==1?'#8a7f86':'#b5a9ae'}" title="${l}: ~${v}%">${v>12?l+' '+v+'%':''}</span>`).join('')}</div>`}
+
+function vInicio(){
+ view.innerHTML=`<h2>Pensamento central de cada Evangelho</h2>
+ <div class="cards">${ORD.map(k=>{const g=G[k];return `<article class="card"><header><div class="ini" style="background:${col(k)}">${g.ini}</div><div><h3>${g.n}</h3><div class="meta">${g.data} · símbolo: ${g.sym}</div></div></header>
+ <p class="tese">${g.tese}</p><div class="meta">${g.chave[0]} — “${g.chave[1]}”</div>
+ <div style="margin-top:auto;padding-top:8px"><a class="btn" href="#${SLUG[k]}">Abrir ${g.n} →</a></div></article>`}).join('')}</div>
+ <div class="det" style="margin-top:36px"><section><h2>De onde vem cada texto</h2><p class="small">Proporção aproximada de cada Evangelho segundo a hipótese das duas fontes (estimativas; variam entre estudiosos).</p>
+ <div class="bars">${ORD.map(k=>`<div class="bar"><b style="color:${col(k)}">${G[k].n}</b>${compBars(k)}</div>`).join('')}</div>
+ <p class="small" style="margin-top:12px">Cerca de 97% de Marcos reaparece em Mateus ou Lucas. Cerca de 90% de João não tem paralelo nos outros três.</p></section>
+ <section><h2>Por onde começar</h2><ul>
+ <li><a href="#divergencias">Divergências</a>: ${DIV.length} pontos em que os relatos não batem, com a explicação tradicional e a crítica.</li>
+ <li><a href="#paralelos">Paralelos</a>: os mesmos episódios nos quatro, com as referências.</li>
+ <li><a href="#temas">Temas</a>: quanto cada Evangelho enfatiza Reino, Lei, pobres, Espírito…</li>
+ <li><a href="#questoes">Dúvidas</a>: autoria, datas, finais perdidos, passagens acrescentadas.</li>
+ <li><a href="#apocrifos">Apócrifos</a>: Tomé, Pedro, Maria, Judas e outros que ficaram fora da Bíblia.</li></ul></section></div>`;
+}
+
+function vGosp(k){
+ const g=G[k];const rel=DIV.filter(d=>d.v[k]);
+ view.innerHTML=`<div style="display:flex;gap:16px;align-items:center;margin-bottom:14px"><div class="ini" style="width:64px;height:64px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 32px Alegreya,serif;background:${col(k)}">${g.ini}</div><div><h2 style="margin:0">Evangelho segundo ${g.n}</h2><div class="meta">${g.ext}</div></div></div>
+ <blockquote style="border-color:${col(k)}">${g.tese}</blockquote>
+ <div class="det"><section>
+ <h3>Pontos principais</h3><ul>${g.pontos.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h3>Versículo-chave</h3><blockquote style="border-color:${col(k)};font-size:18px">“${g.chave[1]}”<cite>${g.chave[0]}</cite></blockquote>
+ <h3>Só em ${g.n}</h3><ul>${g.exclusivo.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h3>Pontos questionáveis</h3><ul>${g.questiona.map(x=>`<li>${x}</li>`).join('')}</ul>
+ </section><aside>
+ <dl class="kv"><dt>Data provável</dt><dd>${g.data}</dd><dt>Autoria</dt><dd>${g.autor}</dd><dt>Local</dt><dd>${g.local}</dd><dt>Destinatários</dt><dd>${g.publico}</dd><dt>Símbolo</dt><dd>${g.sym}</dd></dl>
+ <h3 style="margin-top:20px">Estrutura</h3><ul>${g.estrutura.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h3>O que não tem</h3><ul>${g.ausente.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h3>Composição</h3><div class="bar" style="grid-template-columns:minmax(0,1fr)">${compBars(k)}</div>
+ </aside></div>
+ <h2 style="margin-top:32px">Divergências que envolvem ${g.n} (${rel.length})</h2>${rel.map(divHTML).join('')}`;
+}
+
+function divHTML(d){
+ return `<details class="dv"><summary><h3>${d.t}</h3><span class="tag">${d.cat}</span>${peso(d.p)}<span>${ORD.filter(k=>d.v[k]).map(k=>`<span class="dot" style="width:10px;height:10px;background:${col(k)};margin-left:3px" title="${G[k].n}"></span>`).join('')}</span></summary>
+ <div class="vers">${ORD.filter(k=>d.v[k]).map(k=>`<div class="ver" style="border-color:${col(k)}"><b style="color:${col(k)}">${G[k].n}</b>${d.v[k]}</div>`).join('')}</div>
+ <div class="two"><div><h4>Harmonização tradicional</h4>${d.h}</div><div><h4>Leitura histórico-crítica</h4>${d.c}</div></div></details>`;
+}
+
+function vDiv(){
+ const cats=[...new Set(DIV.map(d=>d.cat))].sort();
+ view.innerHTML=`<h2>Divergências e pontos antagônicos</h2><p class="small">Selecione dois evangelhos para ver só onde eles se confrontam. O peso (●●●) indica quão difícil é conciliar os relatos.</p>
+ <div class="toolbar">${ORD.map(k=>`<button class="btn" data-g="${k}" aria-pressed="${st.g.has(k)}"><span class="dot" style="width:10px;height:10px;background:${col(k)}"></span>${G[k].n}</button>`).join('')}
+ <select id="cat" aria-label="Categoria"><option value="">Todas as categorias</option>${cats.map(c=>`<option ${c==st.cat?'selected':''}>${c}</option>`).join('')}</select>
+ <input id="q" type="search" placeholder="Buscar: túmulo, Páscoa, Judas…" value="${st.q.replace(/"/g,'&quot;')}" aria-label="Buscar divergências"></div><div id="dl"></div>`;
+ const draw=()=>{const q=norm(st.q);const L=DIV.filter(d=>[...st.g].every(k=>d.v[k])&&(!st.cat||d.cat==st.cat)&&(!q||norm(d.t+' '+Object.values(d.v).join(' ')+d.h+d.c).includes(q))).sort((a,b)=>b.p-a.p);
+  $('#dl').innerHTML=L.length?`<p class="small">${L.length} de ${DIV.length}</p>`+L.map(divHTML).join(''):'<p class="empty">Nenhuma divergência com esses filtros. Tente tirar um evangelho da seleção.</p>'};
+ view.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const k=b.dataset.g;st.g.has(k)?st.g.delete(k):st.g.add(k);b.setAttribute('aria-pressed',st.g.has(k));save();draw()});
+ $('#cat').onchange=e=>{st.cat=e.target.value;draw()};$('#q').oninput=e=>{st.q=e.target.value;draw()};draw();
+}
+
+function vPar(){
+ view.innerHTML=`<h2>Paralelos: o mesmo episódio nos quatro</h2><div class="toolbar"><input id="pq" type="search" placeholder="Filtrar episódios" value="${st.pq.replace(/"/g,'&quot;')}" aria-label="Filtrar episódios"><button class="btn" id="pall" aria-pressed="${st.pall}">Só os que estão nos quatro</button></div>
+ <table class="stack"><thead><tr><th>Episódio</th>${ORD.map(k=>`<th style="color:${col(k)}">${G[k].n}</th>`).join('')}<th>Observação</th></tr></thead><tbody id="pb"></tbody></table>`;
+ const draw=()=>{const q=norm(st.pq);$('#pb').innerHTML=PAR.filter(r=>(!st.pall||r.slice(1,5).every(Boolean))&&(!q||norm(r.join(' ')).includes(q))).map(r=>`<tr><td><b>${r[0]}</b></td>${[1,2,3,4].map(i=>`<td class="r ${r[i]?'':'no'}">${r[i]||'—'}</td>`).join('')}<td>${r[5]}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">Nenhum episódio encontrado.</td></tr>'};
+ $('#pq').oninput=e=>{st.pq=e.target.value;draw()};$('#pall').onclick=e=>{st.pall=!st.pall;e.currentTarget.setAttribute('aria-pressed',st.pall);draw()};draw();
+}
+
+function vTem(){
+ const lv=['ausente','pouco','presente','central'];
+ view.innerHTML=`<h2>Cruzamento de temas</h2><p class="small">Tamanho do círculo = ênfase do tema em cada Evangelho. Toque numa linha para ver as referências.</p>
+ <table class="mx"><thead><tr><th>Tema</th>${ORD.map(k=>`<th style="color:${col(k)};text-align:center">${G[k].n}</th>`).join('')}</tr></thead><tbody>${TEM.map((t,i)=>`<tr data-i="${i}" tabindex="0" class="${i==st.tema?'sel':''}"><td>${t[0]}</td>${t[1].map((v,j)=>`<td title="${lv[v]}"><span class="dot" style="width:${6+v*7}px;height:${6+v*7}px;background:${v?col(ORD[j]):'transparent'};border:${v?0:'1px dashed var(--soft)'}"></span></td>`).join('')}</tr>`).join('')}</tbody></table><div class="note" id="tn"></div>`;
+ const show=i=>{st.tema=i;const t=TEM[i];view.querySelectorAll('.mx tr[data-i]').forEach(r=>r.classList.toggle('sel',+r.dataset.i==i));$('#tn').innerHTML=`<h3>${t[0]}</h3><p style="margin:0 0 8px">${t[2]}</p><div class="small">${ORD.map((k,j)=>`${G[k].n}: ${lv[t[1][j]]}`).join(' · ')}</div>`};
+ view.querySelectorAll('.mx tr[data-i]').forEach(r=>{r.onclick=()=>show(+r.dataset.i);r.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();show(+r.dataset.i)}}});show(st.tema);
+}
+
+function vQ(){
+ view.innerHTML=`<h2>Dúvidas e questões em aberto</h2><p class="small">Perguntas que estudiosos e leitores ainda debatem, com as principais posições.</p>${QS.map(x=>`<details class="dv"><summary><h3>${x.q}</h3></summary><p>${x.ctx}</p><div class="two">${x.pos.map(p=>`<div><h4>${p[0]}</h4>${p[1]}</div>`).join('')}</div></details>`).join('')}`;
+}
+
+function vApo(){
+ view.innerHTML=`<h2>Os evangelhos que ficaram de fora</h2><p class="small">Textos dos séculos II e III, não aceitos no cânon. Ajudam a ver, por contraste, o que os quatro canônicos afirmam.</p>
+ <div class="cards">${APO.map(a=>`<article class="card"><h3>${a.n}</h3><div class="meta">${a.d}</div><p>${a.s}</p><b style="font-size:14px;color:var(--acc)">Pontos antagônicos aos canônicos</b><ul style="margin:0;padding-left:1.1em">${a.x.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('')}</div>
+ <div class="note"><h3>Por que ficaram fora?</h3><p style="margin:0">Os critérios da Igreja antiga eram origem apostólica, antiguidade, uso amplo nas igrejas e coerência com a fé recebida. Irineu (c. 180) já defendia que os Evangelhos são “quatro, nem mais nem menos”. A lista do Novo Testamento com 27 livros aparece pela primeira vez completa na carta pascal de Atanásio, em 367.</p></div>`;
+}
+
+function route(){
+ const h=(location.hash||'#inicio').slice(1);const known=VIEWS.some(v=>v[0]==h)?h:'inicio';
+ document.querySelectorAll('#tabs a').forEach(a=>{a.toggleAttribute('aria-current',false);if(a.dataset.h==known){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}});
+ view.style.animation='none';void view.offsetWidth;view.style.animation='';
+ if(BYSLUG[known])vGosp(BYSLUG[known]);else({inicio:vInicio,paralelos:vPar,divergencias:vDiv,temas:vTem,questoes:vQ,apocrifos:vApo})[known]();
+ if(location.hash&&known!=='inicio'){const nav=document.querySelector('nav.tabs');if(nav.getBoundingClientRect().top>0)nav.scrollIntoView();}
+}
+addEventListener('hashchange',route);route();
+
+// diagrama das fontes
+const svg=$('#src');
+const drawSrc=()=>{
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const n=W<520,bw=Math.min(170,W*(n?.21:.17)),bh=n?46:56,big=Math.min(220,W*(n?.36:.26));
+ const y1=H*.16,y2=H*.52,y3=H*.86;
+ const N={M:{x:W*.11,y:y1,w:bw,l:'M',s:n?'Mt próprio':'material de Mateus',c:'#7a5a63'},mc:{x:W*.37,y:y1,w:bw,l:'Marcos',s:'c. 70',c:'mc',k:'mc'},Q:{x:W*.63,y:y1,w:bw,l:'Q',s:n?'ditos':'coleção de ditos',c:'#7a5a63'},L:{x:W*.89,y:y1,w:bw,l:'L',s:n?'Lc próprio':'material de Lucas',c:'#7a5a63'},
+ mt:{x:W*.3,y:y2,w:big,l:'Mateus',s:'c. 80–90',c:'mt',k:'mt'},lc:{x:W*.7,y:y2,w:big,l:'Lucas',s:'c. 80–90',c:'lc',k:'lc'},jo:{x:W*.5,y:y3,w:big,l:'João',s:n?'tradição própria':'c. 90–110 · tradição independente',c:'jo',k:'jo'}};
+ const C={mt:'#e0684f',mc:'#d79a20',lc:'#3aa58c',jo:'#6d7ce0'};
+ const fill=c=>C[c]||c;
+ const arr=(a,b,dash)=>{const A=N[a],B=N[b];const x1=A.x,y1_=A.y+bh/2,x2=B.x,y2_=B.y-bh/2-4;return `<path d="M${x1},${y1_} C${x1},${(y1_+y2_)/2} ${x2},${(y1_+y2_)/2} ${x2},${y2_}" fill="none" stroke="#f3dbe4" stroke-opacity=".55" stroke-width="${dash?1.5:2.5}" ${dash?'stroke-dasharray="5 6"':''} marker-end="url(#ah)"/>`};
+ let s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#f3dbe4" fill-opacity=".8"/></marker></defs>`;
+ s+=arr('M','mt')+arr('mc','mt')+arr('Q','mt')+arr('mc','lc')+arr('Q','lc')+arr('L','lc');
+ const A=N.mc,J=N.jo;s+=`<path d="M${A.x-bw/2},${A.y+bh*.3} C${W*.01},${y1+bh*1.5} ${W*.06},${J.y} ${J.x-J.w/2-4},${J.y}" fill="none" stroke="#f3dbe4" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="5 6" marker-end="url(#ah)"/><text x="${W*.14}" y="${H*.8}" fill="#e6d3da" font-size="13" text-anchor="middle">${n?'?':'conhecia Marcos?'}</text>`;
+ for(const [id,o] of Object.entries(N)){const w=o.w,h=o.k?bh+6:bh;const tag=o.k?`<g class="node" tabindex="0" role="link" aria-label="Abrir ${o.l}" data-k="${o.k}">`:'<g>';
+  s+=`${tag}<rect x="${o.x-w/2}" y="${o.y-h/2}" width="${w}" height="${h}" rx="10" fill="${fill(o.c)}" ${o.k?'':'fill-opacity=".55"'} stroke="#ffffff" stroke-opacity=".25"/><text x="${o.x}" y="${o.y-2}" text-anchor="middle" fill="#fff" font-size="${o.k?(n?16:19):(n?14:16)}" font-weight="700">${o.l}</text><text x="${o.x}" y="${o.y+15}" text-anchor="middle" fill="#fff" fill-opacity=".85" font-size="${n?11:13}">${o.s}</text></g>`;}
+ svg.innerHTML=s;
+ svg.querySelectorAll('.node').forEach(g=>{const go=()=>{location.hash=SLUG[g.dataset.k]};g.onclick=go;g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}}});
+};
+const ro=new ResizeObserver(drawSrc);ro.observe(svg);
+}
+</script>
+</body>
+</html>
