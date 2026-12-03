@@ -26,7 +26,16 @@ h1{font-size:clamp(34px,5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.4vw,
 a{color:var(--acc)}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
 .hero{background:radial-gradient(120% 90% at 80% 0%,var(--hero2),var(--hero));color:#f6ecef}
-.hero p.lead{max-width:62ch;color:#e6d3da;font-size:18px;margin:0 0 18px}
+.hero p.lead{max-width:52ch;color:#e6d3da;font-size:18px;margin:0}
+.banner{position:relative;border-radius:18px;overflow:hidden;margin-bottom:28px;box-shadow:0 20px 50px -20px #000a;aspect-ratio:21/9;background:#2a0c19}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2a0c19f2 0%,#2a0c19c0 34%,#2a0c1900 62%)}
+.banner .bt{position:absolute;z-index:1;left:clamp(20px,4vw,48px);top:50%;transform:translateY(-50%);max-width:min(46%,560px)}
+@media(max-width:760px){.banner{aspect-ratio:auto;display:flex;flex-direction:column;background:none;box-shadow:none;border-radius:0;overflow:visible}.banner img{position:static;aspect-ratio:21/9;border-radius:14px;order:-1;margin-bottom:18px}.banner::after{display:none}.banner .bt{position:static;transform:none;max-width:none}}
+.vhead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;margin-bottom:10px}
+.vhead figure{margin:0}.vhead img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 18px 40px -22px #0009}
+.vhead figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+@media(max-width:760px){.vhead{grid-template-columns:minmax(0,1fr)}.vhead figure{order:-1}}
 .fig{position:relative;min-height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .fig svg text{font-family:"Alegreya Sans",sans-serif}
 .node{cursor:pointer}.node:focus{outline:none}.node:focus rect,.node:hover rect{stroke:#fff;stroke-width:2.5}
@@ -93,8 +102,9 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 <body>
 <header class="band hero">
   <div class="wrap">
+    <div class="banner"><img src="img/simbolos.webp" alt="Os quatro símbolos dos evangelistas em medalhões dourados: homem alado, leão, boi e águia" width="1680" height="720"><div class="bt">
     <h1>Os quatro Evangelhos, lado a lado</h1>
-    <p class="lead">Pensamento central de cada um, pontos principais, paralelos, contradições aparentes, dúvidas em aberto — e os evangelhos que ficaram fora do cânon. Mostra a leitura tradicional e a leitura histórico-crítica, sem escolher por você.</p>
+    <p class="lead">Pensamento central de cada um, pontos principais, paralelos, contradições aparentes, dúvidas em aberto — e os evangelhos que ficaram fora do cânon. Mostra a leitura tradicional e a leitura histórico-crítica, sem escolher por você.</p></div></div>
     <div class="fig" id="srcfig" aria-label="Diagrama das fontes dos Evangelhos"><svg id="src" role="img"></svg></div>
     <div class="legend"><span><b>Hipótese das duas fontes</b> — a explicação mais aceita para as semelhanças entre Mateus, Marcos e Lucas.</span><span>Q = coleção de ditos perdida · M e L = material próprio. Toque num evangelho para abri-lo.</span></div>
   </div>
@@ -314,7 +324,7 @@ function divHTML(d){
 
 function vDiv(){
  const cats=[...new Set(DIV.map(d=>d.cat))].sort();
- view.innerHTML=`<h2>Divergências e pontos antagônicos</h2><p class="small">Selecione dois evangelhos para ver só onde eles se confrontam. O peso (●●●) indica quão difícil é conciliar os relatos.</p>
+ view.innerHTML=`<div class="vhead"><div><h2>Divergências e pontos antagônicos</h2><p>Onde os quatro relatos não coincidem — em datas, personagens, palavras e teologia. Para cada ponto, a tentativa tradicional de conciliar e a leitura dos historiadores.</p><p class="small">Selecione dois evangelhos para ver só onde eles se confrontam. O peso (●●●) indica quão difícil é conciliar os relatos.</p></div><figure><img src="img/escriba.webp" alt="Escriba à luz de vela comparando quatro códices abertos lado a lado" width="1200" height="900" loading="lazy"><figcaption>Ilustração gerada com IA (OpenArt).</figcaption></figure></div>
  <div class="toolbar">${ORD.map(k=>`<button class="btn" data-g="${k}" aria-pressed="${st.g.has(k)}"><span class="dot" style="width:10px;height:10px;background:${col(k)}"></span>${G[k].n}</button>`).join('')}
  <select id="cat" aria-label="Categoria"><option value="">Todas as categorias</option>${cats.map(c=>`<option ${c==st.cat?'selected':''}>${c}</option>`).join('')}</select>
  <input id="q" type="search" placeholder="Buscar: túmulo, Páscoa, Judas…" value="${st.q.replace(/"/g,'&quot;')}" aria-label="Buscar divergências"></div><div id="dl"></div>`;
@@ -344,7 +354,7 @@ function vQ(){
 }
 
 function vApo(){
- view.innerHTML=`<h2>Os evangelhos que ficaram de fora</h2><p class="small">Textos dos séculos II e III, não aceitos no cânon. Ajudam a ver, por contraste, o que os quatro canônicos afirmam.</p>
+ view.innerHTML=`<div class="vhead"><div><h2>Os evangelhos que ficaram de fora</h2><p>Em 1945, camponeses egípcios acharam perto de Nag Hammadi um jarro de barro com 13 códices de papiro, entre eles o Evangelho de Tomé e o de Filipe.</p><p class="small">Textos dos séculos II e III, não aceitos no cânon. Ajudam a ver, por contraste, o que os quatro canônicos afirmam.</p></div><figure><img src="img/nag-hammadi.webp" alt="Jarro de barro semienterrado no deserto, com códices de papiro saindo dele" width="1200" height="900" loading="lazy"><figcaption>Ilustração gerada com IA (OpenArt); representação imaginada, não fotografia.</figcaption></figure></div>
  <div class="cards">${APO.map(a=>`<article class="card"><h3>${a.n}</h3><div class="meta">${a.d}</div><p>${a.s}</p><b style="font-size:14px;color:var(--acc)">Pontos antagônicos aos canônicos</b><ul style="margin:0;padding-left:1.1em">${a.x.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('')}</div>
  <div class="note"><h3>Por que ficaram fora?</h3><p style="margin:0">Os critérios da Igreja antiga eram origem apostólica, antiguidade, uso amplo nas igrejas e coerência com a fé recebida. Irineu (c. 180) já defendia que os Evangelhos são “quatro, nem mais nem menos”. A lista do Novo Testamento com 27 livros aparece pela primeira vez completa na carta pascal de Atanásio, em 367.</p></div>`;
 }
