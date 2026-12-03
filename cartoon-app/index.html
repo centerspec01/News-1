@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartunizador de Fotos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: brincalhão, estúdio de animação, direto ao ponto
+   IDEA: a mesa de um desenhista de quadrinhos — o quadro grande é a prancha, os estilos são tiras de teste
+   PICTURE: a própria imagem cartunizada, grande, com régua antes/depois
+   COLOUR and TYPE: amarelo gibi, tinta preta, magenta de destaque; Bangers + Nunito
+   LAYOUT: título curto, prancha + painel de ajustes, faixa rolável de estilos */
+:root{color-scheme:light dark;--bg:light-dark(#ffd23f,#1b1726);--ink:light-dark(#17141f,#f4efe6);--panel:light-dark(#fffdf6,#262035);--line:light-dark(#17141f,#0b0910);--acc:#ff3d7f;--muted:light-dark(#5b5466,#b7aec6);--shadow:light-dark(#17141f,#000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(18px,3vw,40px) max(4vw,14px)}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between}
+h1{font:400 clamp(38px,6vw,56px)/1.05 Bangers,Impact,sans-serif;letter-spacing:.02em;margin:0;text-wrap:balance}
+h1 span{color:var(--acc);-webkit-text-stroke:2px var(--line);paint-order:stroke}
+header p{margin:4px 0 0;max-width:60ch;color:var(--muted);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:800 16px Nunito,sans-serif;min-height:44px;padding:10px 18px;border:3px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);cursor:pointer;box-shadow:4px 4px 0 var(--shadow);display:inline-flex;align-items:center;gap:8px;transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--shadow)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--shadow)}
+.btn.pri{background:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.btn[hidden]{display:none}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.stage{position:relative;background:var(--panel);border:3px solid var(--line);border-radius:16px;box-shadow:8px 8px 0 var(--shadow);padding:12px;overflow:hidden}
+.view{position:relative;margin:0 auto;width:fit-content;max-width:100%;line-height:0;touch-action:pan-y}
+.view canvas{display:block;max-width:100%;max-height:68vh;width:auto;height:auto;border-radius:8px}
+#orig{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 50% 0 0)}
+.knob{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1.5px var(--line);pointer-events:none}
+.knob::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;border:3px solid var(--line);font:800 16px/32px Nunito;text-align:center}
+#cmp{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;top:10px;font:400 18px/1 Bangers,sans-serif;letter-spacing:.04em;background:var(--line);color:#fff;padding:6px 10px;border-radius:6px;pointer-events:none}
+.tag.l{left:10px}.tag.r{right:10px;background:var(--acc)}
+.busy{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--panel) 60%,transparent);font:400 30px Bangers,sans-serif;letter-spacing:.05em;opacity:0;pointer-events:none;transition:opacity .15s}
+.busy.on{opacity:1}
+.note{font-size:13px;color:var(--muted);margin:10px 4px 0;line-height:1.4}
+.drop{outline:4px dashed var(--acc);outline-offset:-10px}
+aside{background:var(--panel);border:3px solid var(--line);border-radius:16px;box-shadow:8px 8px 0 var(--shadow);padding:18px}
+aside h2{font:400 26px/1.1 Bangers,sans-serif;letter-spacing:.03em;margin:0 0 4px}
+#desc{margin:0 0 14px;color:var(--muted);font-size:15px}
+.ctl{margin:0 0 14px}
+.ctl label{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.ctl output{font-variant-numeric:tabular-nums;color:var(--muted)}
+.ctl[hidden]{display:none}
+input[type=range]{width:100%;accent-color:var(--acc);height:32px}
+select{width:100%;font:600 16px Nunito;min-height:44px;border:3px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);padding:0 10px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row .btn{flex:1;justify-content:center;font-size:15px;padding:8px 10px}
+#msg{min-height:22px;font-size:14px;font-weight:700;margin:10px 0 0;color:var(--acc)}
+.strip h2{font:400 30px/1.05 Bangers,sans-serif;letter-spacing:.03em;margin:0 0 12px}
+.scroll{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 8px 18px 4px}
+.card{flex:none;width:168px;scroll-snap-align:start;background:var(--panel);border:3px solid var(--line);border-radius:14px;padding:8px;cursor:pointer;box-shadow:4px 4px 0 var(--shadow);text-align:left;color:var(--ink);font:inherit;transition:transform .12s}
+.card:hover{transform:translateY(-3px)}
+.card[aria-pressed=true]{background:var(--acc);color:#fff}
+.card canvas{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#ddd}
+.card b{display:block;font:400 22px/1.1 Bangers,sans-serif;letter-spacing:.03em;margin:8px 2px 0}
+.card small{display:block;font-size:13px;line-height:1.3;margin:2px 2px 4px;opacity:.85}
+.nav{display:flex;gap:8px;justify-content:flex-end;margin-top:-50px;margin-bottom:12px}
+.nav .btn{padding:6px 14px;min-width:44px;justify-content:center}
+footer{font-size:13px;color:var(--muted);text-align:center;padding-bottom:28px}
+@media(max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.nav{display:none}.card{width:140px}.view canvas{max-height:58vh}.acts .btn{flex:1;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div>
+    <h1>Cartunizador de <span>Fotos</span></h1>
+    <p>Transforme qualquer foto em desenho em 9 estilos. Tudo é feito no seu navegador — a foto não é enviada a lugar nenhum.</p>
+  </div>
+  <div class="acts">
+    <label class="btn pri" for="file">Escolher foto</label>
+    <input id="file" type="file" accept="image/*" hidden>
+    <button class="btn" id="dl" type="button">Baixar PNG</button>
+    <button class="btn" id="cp" type="button">Copiar</button>
+  </div>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <section>
+    <div class="stage" id="stage">
+      <div class="view" id="view">
+        <canvas id="out" width="800" height="600" aria-label="Imagem cartunizada"></canvas>
+        <canvas id="orig" width="800" height="600" aria-hidden="true"></canvas>
+        <div class="knob" id="knob"></div>
+        <span class="tag l">Original</span><span class="tag r" id="tagR">Cartoon</span>
+        <input id="cmp" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+      </div>
+      <div class="busy" id="busy">Desenhando…</div>
+    </div>
+    <p class="note" id="note">Imagem de exemplo. Escolha uma foto, arraste-a para cá ou cole com Ctrl+V. Arraste a régua para comparar antes e depois.</p>
+  </section>
+  <aside>
+    <h2 id="sname">Cartoon</h2>
+    <p id="desc"></p>
+    <div class="ctl" data-k="smooth"><label for="smooth">Suavidade <output id="smoothV"></output></label><input id="smooth" type="range" min="1" max="8" step="1"></div>
+    <div class="ctl" data-k="line"><label for="line">Traço <output id="lineV"></output></label><input id="line" type="range" min="0" max="100" step="1"></div>
+    <div class="ctl" data-k="levels"><label for="levels">Cores <output id="levelsV"></output></label><input id="levels" type="range" min="2" max="10" step="1"></div>
+    <div class="ctl" data-k="sat"><label for="sat">Saturação <output id="satV"></output></label><input id="sat" type="range" min="0" max="220" step="5"></div>
+    <div class="ctl"><label for="size">Resolução</label>
+      <select id="size"><option value="700">Rápida (700 px)</option><option value="1100" selected>Normal (1100 px)</option><option value="1600">Alta (1600 px)</option></select></div>
+    <div class="row">
+      <button class="btn" id="reset" type="button">Restaurar ajustes</button>
+      <button class="btn" id="rnd" type="button">Surpreenda-me</button>
+    </div>
+    <p id="msg" role="status"></p>
+  </aside>
+</div></main>
+
+<section class="band strip" style="padding-top:0"><div class="wrap">
+  <h2>Estilos</h2>
+  <div class="nav"><button class="btn" id="prev" type="button" aria-label="Anterior">‹</button><button class="btn" id="next" type="button" aria-label="Próximo">›</button></div>
+  <div class="scroll" id="cards" role="toolbar" aria-label="Estilos"></div>
+</div></section>
+<footer>Processamento local com filtros de imagem (Kuwahara, Sobel, retícula). Funciona offline depois de aberto.</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const STYLES=[
+ {id:'cartoon',n:'Cartoon',d:'Cores chapadas e contorno preto, como desenho animado clássico.',o:{smooth:4,line:55,levels:6,sat:125}},
+ {id:'anime',n:'Anime',d:'Sombreamento em camadas (cel shading), cores vivas e traço fino.',o:{smooth:4,line:45,levels:5,sat:135}},
+ {id:'hq',n:'Quadrinho',d:'Gibi americano: retícula de pontos nas sombras e tinta grossa.',o:{smooth:3,line:60,levels:5,sat:160}},
+ {id:'manga',n:'Mangá',d:'Preto e branco com retícula, hachura e papel creme.',o:{smooth:3,line:55,levels:4,sat:0}},
+ {id:'pop',n:'Pop Art',d:'Quatro quadros em cores berrantes, estilo serigrafia dos anos 60.',o:{smooth:3,line:50,levels:4,sat:100}},
+ {id:'sketch',n:'Lápis',d:'Esboço a grafite; suba a saturação para lápis de cor.',o:{smooth:3,line:50,levels:6,sat:100}},
+ {id:'aquarela',n:'Aquarela',d:'Manchas suaves, bordas que sangram e textura de papel.',o:{smooth:5,line:35,levels:8,sat:115}},
+ {id:'pixel',n:'Pixel Art',d:'Blocos e paleta reduzida, como um jogo de 16 bits.',o:{smooth:4,line:0,levels:5,sat:130}},
+ {id:'neon',n:'Neon',d:'Contornos luminosos sobre fundo escuro.',o:{smooth:2,line:50,levels:6,sat:180}}
+];
+const USES={cartoon:['smooth','line','levels','sat'],anime:['smooth','line','levels','sat'],hq:['smooth','line','levels','sat'],manga:['smooth','line'],pop:['smooth','line'],sketch:['smooth','line','sat'],aquarela:['smooth','line','levels','sat'],pixel:['smooth','levels','sat'],neon:['smooth','line','sat']};
+const KEYS=['smooth','line','levels','sat'];
+let cur='cartoon',opt={},photo=null,isSample=true,timer=0,dlApi=null;
+try{const s=localStorage.getItem('cartoon-style');if(STYLES.some(x=>x.id===s))cur=s}catch(e){}
+
+/* ---------- utilidades de imagem ---------- */
+const lum=(r,g,b)=>.299*r+.587*g+.114*b;
+const q=(v,n)=>{v=v<0?0:v>255?255:v;return Math.round(v/255*(n-1))*255/(n-1)};
+const cl=v=>v<0?0:v>255?255:v;
+const hash=(x,y)=>{const s=Math.sin(x*12.9898+y*78.233)*43758.5453;return s-Math.floor(s)};
+function gray(d,n){const g=new Float32Array(n);for(let i=0,j=0;i<n;i++,j+=4)g[i]=lum(d[j],d[j+1],d[j+2]);return g}
+function box(a,w,h,r){if(r<1)return Float32Array.from(a);const t=new Float32Array(w*h),o=new Float32Array(w*h);
+ for(let y=0;y<h;y++){let s=0;const row=y*w;for(let x=-r;x<=r;x++)s+=a[row+Math.min(w-1,Math.max(0,x))];
+  for(let x=0;x<w;x++){t[row+x]=s/(2*r+1);s+=a[row+Math.min(w-1,x+r+1)]-a[row+Math.max(0,x-r)]}}
+ for(let x=0;x<w;x++){let s=0;for(let y=-r;y<=r;y++)s+=t[Math.min(h-1,Math.max(0,y))*w+x];
+  for(let y=0;y<h;y++){o[y*w+x]=s/(2*r+1);s+=t[Math.min(h-1,y+r+1)*w+x]-t[Math.max(0,y-r)*w+x]}}
+ return o}
+function chans(d,n){const c=[new Float32Array(n),new Float32Array(n),new Float32Array(n)];for(let i=0,j=0;i<n;i++,j+=4){c[0][i]=d[j];c[1][i]=d[j+1];c[2][i]=d[j+2]}return c}
+function sobel(g,w,h){const m=new Float32Array(w*h);
+ for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x;
+  const gx=-g[i-w-1]-2*g[i-1]-g[i+w-1]+g[i-w+1]+2*g[i+1]+g[i+w+1];
+  const gy=-g[i-w-1]-2*g[i-w]-g[i-w+1]+g[i+w-1]+2*g[i+w]+g[i+w+1];
+  m[i]=Math.sqrt(gx*gx+gy*gy)}return m}
+function lines(g,w,h,val,thick){const e=sobel(box(g,w,h,1),w,h),thr=240-val*2.1,m=new Uint8Array(w*h);
+ for(let i=0;i<m.length;i++)m[i]=e[i]>thr?1:0;
+ if(thick>1){const t=Uint8Array.from(m);for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x;if(t[i]){m[i-1]=m[i+1]=m[i-w]=m[i+w]=1}}}
+ return m}
+function kuwahara(d,w,h,r){const W=w+1,N=W*(h+1),R=new Float64Array(N),G=new Float64Array(N),B=new Float64Array(N),L=new Float64Array(N),L2=new Float64Array(N);
+ for(let y=0;y<h;y++){let sr=0,sg=0,sb=0,sl=0,sl2=0;for(let x=0;x<w;x++){const j=(y*w+x)*4,l=lum(d[j],d[j+1],d[j+2]);
+  sr+=d[j];sg+=d[j+1];sb+=d[j+2];sl+=l;sl2+=l*l;const k=(y+1)*W+x+1,u=y*W+x+1;
+  R[k]=R[u]+sr;G[k]=G[u]+sg;B[k]=B[u]+sb;L[k]=L[u]+sl;L2[k]=L2[u]+sl2}}
+ const out=new Uint8ClampedArray(w*h*4);
+ const S=(A,x0,y0,x1,y1)=>A[(y1+1)*W+x1+1]-A[y0*W+x1+1]-A[(y1+1)*W+x0]+A[y0*W+x0];
+ for(let y=0;y<h;y++){const ya=Math.max(0,y-r),yb=Math.min(h-1,y+r);
+  for(let x=0;x<w;x++){const xa=Math.max(0,x-r),xb=Math.min(w-1,x+r);
+   const Q=[[xa,ya,x,y],[x,ya,xb,y],[xa,y,x,yb],[x,y,xb,yb]];let best=1e18,bq=Q[0],bn=1;
+   for(const c of Q){const n=(c[2]-c[0]+1)*(c[3]-c[1]+1),m=S(L,c[0],c[1],c[2],c[3])/n,v=S(L2,c[0],c[1],c[2],c[3])/n-m*m;if(v<best){best=v;bq=c;bn=n}}
+   const j=(y*w+x)*4;out[j]=S(R,...bq)/bn;out[j+1]=S(G,...bq)/bn;out[j+2]=S(B,...bq)/bn;out[j+3]=255}}
+ return out}
+const satC=(r,g,b,k)=>{const l=lum(r,g,b);return[l+(r-l)*k,l+(g-l)*k,l+(b-l)*k]};
+
+/* ---------- estilos ---------- */
+function render(id,src,o){
+ const w=src.width,h=src.height,n=w*h,d=src.getContext('2d',{willReadFrequently:true}).getImageData(0,0,w,h).data;
+ const big=Math.max(w,h),R=s=>Math.max(1,Math.round(s*big/1000)),th=big>650?2:1;
+ const out=new ImageData(w,h),p=out.data,S=o.sat/100;
+ const put=(i,r,g,b)=>{const j=i*4;p[j]=r;p[j+1]=g;p[j+2]=b;p[j+3]=255};
+ if(id==='cartoon'){const k=kuwahara(d,w,h,R(o.smooth)),m=lines(gray(k,n),w,h,o.line,th);
+  for(let i=0;i<n;i++){if(m[i]){put(i,22,20,28);continue}const j=i*4,c=satC(k[j],k[j+1],k[j+2],S);put(i,q(c[0],o.levels),q(c[1],o.levels),q(c[2],o.levels))}}
+ else if(id==='anime'){const k=kuwahara(d,w,h,R(o.smooth)),m=lines(gray(k,n),w,h,o.line*.85,1),bands=Math.max(2,o.levels-1);
+  for(let i=0;i<n;i++){const j=i*4,l=lum(k[j],k[j+1],k[j+2]),lq=Math.min(255,q(l,bands)*.9+28),f=(lq+1)/(l+1);
+   let c=satC(k[j]*f,k[j+1]*f,k[j+2]*f,S*1.1);if(m[i])c=c.map(v=>cl(v)*.28);put(i,cl(c[0]),cl(c[1]),cl(c[2]))}}
+ else if(id==='hq'){const k=kuwahara(d,w,h,R(o.smooth)),m=lines(gray(k,n),w,h,o.line+8,th+1),cell=Math.max(4,Math.round(big/130)),lv=Math.max(2,o.levels-1);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=y*w+x,j=i*4;if(m[i]){put(i,15,12,20);continue}
+   let c=satC(k[j],k[j+1],k[j+2],S).map(v=>q(v,lv));const L=lum(...c)/255;
+   const u=(x+y)*.7071,v=(x-y)*.7071,fu=((u%cell)+cell)%cell-cell/2,fv=((v%cell)+cell)%cell-cell/2;
+   if(L<.7&&Math.hypot(fu,fv)<(1-L)*cell*.62)c=c.map(z=>z*.5);put(i,c[0],c[1],c[2])}}
+ else if(id==='manga'){const k=kuwahara(d,w,h,R(o.smooth)),g=gray(k,n),m=lines(g,w,h,o.line,th),cell=Math.max(3,Math.round(big/220));
+  let lo=255,hi=0;for(let i=0;i<n;i+=7){lo=Math.min(lo,g[i]);hi=Math.max(hi,g[i])}const rg=Math.max(1,hi-lo);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=y*w+x,L=(g[i]-lo)/rg;let ink=m[i]===1;
+   if(!ink){if(L<.22)ink=true;else if(L<.42)ink=((x+y)%(cell+2))<2||((x-y+9999)%(cell*3))<1;
+    else if(L<.7){const fx=x%cell-cell/2+.5,fy=y%cell-cell/2+.5;ink=Math.hypot(fx,fy)<(.7-L)/.28*cell*.55}}
+   ink?put(i,24,22,28):put(i,248,244,232)}}
+ else if(id==='pop'){const hw=w>>1,hh=h>>1,c=document.createElement('canvas');c.width=hw;c.height=hh;c.getContext('2d').drawImage(src,0,0,hw,hh);
+  const hd=c.getContext('2d').getImageData(0,0,hw,hh).data,k=kuwahara(hd,hw,hh,Math.max(1,R(o.smooth)>>1)),g=gray(k,hw*hh),m=lines(g,hw,hh,o.line,1);
+  let lo=255,hi=0;for(let i=0;i<g.length;i+=5){lo=Math.min(lo,g[i]);hi=Math.max(hi,g[i])}const rg=Math.max(1,hi-lo);
+  const PAL=[[[20,16,40],[230,0,126],[255,222,0],[255,250,240]],[[10,30,90],[0,170,230],[255,120,0],[255,236,160]],[[60,0,70],[255,60,40],[120,230,90],[255,255,255]],[[25,25,25],[130,60,220],[255,90,170],[120,240,255]]];
+  for(let t=0;t<4;t++){const ox=(t&1)*hw,oy=(t>>1)*hh,P=PAL[t];
+   for(let y=0;y<hh;y++)for(let x=0;x<hw;x++){const i=y*hw+x,b=m[i]?0:Math.min(3,Math.floor((g[i]-lo)/rg*4)),cc=P[b];put((oy+y)*w+ox+x,cc[0],cc[1],cc[2])}}
+  if(w&1||h&1)for(let i=0;i<n;i++)if(!p[i*4+3])put(i,20,16,40)}
+ else if(id==='sketch'){const g=gray(d,n),inv=g.map(v=>255-v),b=box(box(inv,w,h,R(o.smooth*2)),w,h,R(o.smooth)),m=lines(g,w,h,o.line*.7,1),mix=Math.max(0,(o.sat-100)/120),dark=1+o.line/60;
+  for(let i=0;i<n;i++){let v=b[i]>=254?255:Math.min(255,g[i]*255/(255-b[i]));v=255-(255-v)*dark;if(m[i])v*=.72;v=cl(v-hash(i%w,i/w|0)*10);
+   const j=i*4,c=satC(d[j],d[j+1],d[j+2],1.4),t=v/255;
+   put(i,cl(v*(1-mix)+c[0]*t*mix*1.1+ (1-t)*0),cl(v*(1-mix)+c[1]*t*mix*1.1),cl(v*.985*(1-mix)+c[2]*t*mix*1.1))}}
+ else if(id==='aquarela'){const k=kuwahara(d,w,h,R(o.smooth+2)),[cr,cg,cb]=chans(k,n).map(a=>box(a,w,h,R(2))),m=lines(gray(k,n),w,h,o.line,1);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=y*w+x,j=i*4,grain=.9+.1*hash(x>>2,y>>2),fine=.96+.04*hash(x,y);
+   let c=satC(k[j]*.55+cr[i]*.45,k[j+1]*.55+cg[i]*.45,k[j+2]*.55+cb[i]*.45,S).map(v=>255-(255-q(v,o.levels+2))*.82*grain);
+   if(m[i])c=c.map(v=>v*.78);put(i,cl(c[0]*fine+6),cl(c[1]*fine+4),cl(c[2]*fine))}}
+ else if(id==='pixel'){const bs=Math.max(2,Math.round(big/(170-o.smooth*16)));
+  for(let by=0;by<h;by+=bs)for(let bx=0;bx<w;bx+=bs){let r=0,g=0,b=0,c=0;const ex=Math.min(w,bx+bs),ey=Math.min(h,by+bs);
+   for(let y=by;y<ey;y++)for(let x=bx;x<ex;x++){const j=(y*w+x)*4;r+=d[j];g+=d[j+1];b+=d[j+2];c++}
+   const cc=satC(r/c,g/c,b/c,S).map(v=>q(v,o.levels));for(let y=by;y<ey;y++)for(let x=bx;x<ex;x++)put(y*w+x,cc[0],cc[1],cc[2])}}
+ else if(id==='neon'){const k=kuwahara(d,w,h,R(o.smooth)),g=gray(k,n),e=sobel(box(g,w,h,1),w,h),gain=.4+o.line/40;
+  const en=e.map(v=>Math.min(1,v/255*gain)),glow=box(box(en,w,h,R(5)),w,h,R(5));
+  for(let i=0;i<n;i++){const j=i*4;let c=satC(k[j],k[j+1],k[j+2],S*1.3);const mx=Math.max(c[0],c[1],c[2],40);c=c.map(v=>cl(v)/mx*255);
+   const a=en[i]*1.6+glow[i]*2.4;put(i,cl(k[j]*.08+c[0]*a+10),cl(k[j+1]*.08+c[1]*a+6),cl(k[j+2]*.08+c[2]*a+22))}}
+ return out}
+
+/* ---------- foto e amostra ---------- */
+function sample(){const c=document.createElement('canvas'),w=900,h=675;c.width=w;c.height=h;const x=c.getContext('2d');
+ let gr=x.createLinearGradient(0,0,0,h*.6);gr.addColorStop(0,'#3f7fd6');gr.addColorStop(1,'#f6c48f');x.fillStyle=gr;x.fillRect(0,0,w,h);
+ gr=x.createRadialGradient(650,250,10,650,250,140);gr.addColorStop(0,'#fff6d0');gr.addColorStop(.35,'#ffc84a');gr.addColorStop(1,'rgba(255,170,60,0)');x.fillStyle=gr;x.fillRect(0,0,w,h);
+ const hill=(y0,amp,c1,c2,ph)=>{x.beginPath();x.moveTo(0,h);for(let i=0;i<=w;i+=10)x.lineTo(i,y0+Math.sin(i/140+ph)*amp+Math.sin(i/47+ph*2)*amp*.25);x.lineTo(w,h);const g=x.createLinearGradient(0,y0-amp,0,h);g.addColorStop(0,c1);g.addColorStop(1,c2);x.fillStyle=g;x.fill()};
+ hill(330,40,'#7a6bb0','#4b4380',1);hill(400,30,'#4f9a52','#2c5f34',3);
+ gr=x.createLinearGradient(0,470,0,h);gr.addColorStop(0,'#5aa0d8');gr.addColorStop(1,'#1d4f7a');x.fillStyle=gr;x.fillRect(0,480,w,h);
+ const tree=(tx,ty,s)=>{x.fillStyle='#5a3a22';x.fillRect(tx-s*.08,ty,s*.16,s*.7);for(const[dx,dy,r]of[[0,-.2,.42],[-.25,.05,.32],[.25,.05,.32]]){const g=x.createRadialGradient(tx+dx*s-s*.1,ty+dy*s-s*.1,2,tx+dx*s,ty+dy*s,r*s);g.addColorStop(0,'#9be36b');g.addColorStop(1,'#1f6a2c');x.fillStyle=g;x.beginPath();x.arc(tx+dx*s,ty+dy*s,r*s,0,7);x.fill()}};
+ tree(150,360,150);tree(300,395,100);tree(790,380,130);
+ x.fillStyle='#f2e6d4';x.fillRect(450,360,150,110);x.fillStyle='#c0392b';x.beginPath();x.moveTo(435,365);x.lineTo(525,295);x.lineTo(615,365);x.fill();
+ x.fillStyle='#6b4a2e';x.fillRect(510,410,32,60);x.fillStyle='#8fd3ff';x.fillRect(465,385,32,28);x.fillRect(560,385,28,28);
+ x.fillStyle='rgba(255,255,255,.85)';for(const[cx,cy]of[[180,120],[230,105],[275,125],[480,90],[525,80]]){x.beginPath();x.arc(cx,cy,32,0,7);x.fill()}
+ const id=x.getImageData(0,0,w,h),dd=id.data;for(let i=0;i<dd.length;i+=4){const nz=(Math.random()-.5)*7;dd[i]+=nz;dd[i+1]+=nz;dd[i+2]+=nz}x.putImageData(id,0,0);return c}
+function scaled(img,max){const iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height,s=Math.min(1,max/Math.max(iw,ih)),c=document.createElement('canvas');
+ c.width=Math.max(2,Math.round(iw*s));c.height=Math.max(2,Math.round(ih*s));const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0,c.width,c.height);return c}
+
+/* ---------- interface ---------- */
+const out=$('#out'),orig=$('#orig'),busy=$('#busy'),msg=$('#msg');
+function say(t){msg.textContent=t;clearTimeout(say.t);if(t)say.t=setTimeout(()=>msg.textContent='',4000)}
+function styleOf(id){return STYLES.find(s=>s.id===id)}
+function loadOpt(){const s=styleOf(cur);opt={...s.o};try{const v=JSON.parse(localStorage.getItem('cartoon-o-'+cur)||'null');if(v)for(const k of KEYS)if(typeof v[k]==='number')opt[k]=v[k]}catch(e){}}
+function syncUI(){const s=styleOf(cur);$('#sname').textContent=s.n;$('#tagR').textContent=s.n;$('#desc').textContent=s.d;
+ for(const k of KEYS){$('#'+k).value=opt[k];$('#'+k+'V').textContent=k==='sat'?opt[k]+'%':opt[k];$(`.ctl[data-k=${k}]`).hidden=!USES[cur].includes(k)}
+ for(const b of document.querySelectorAll('.card'))b.setAttribute('aria-pressed',b.dataset.id===cur)}
+function run(){if(!photo)return;busy.classList.add('on');clearTimeout(timer);
+ timer=setTimeout(()=>{requestAnimationFrame(()=>setTimeout(()=>{
+  try{const src=scaled(photo,+$('#size').value),r=render(cur,src,opt);
+   out.width=orig.width=src.width;out.height=orig.height=src.height;out.getContext('2d').putImageData(r,0,0);orig.getContext('2d').drawImage(src,0,0)}
+  catch(e){say('Não foi possível processar: '+e.message)}
+  busy.classList.remove('on')},0))},120)}
+function thumbs(){if(!photo)return;const t=scaled(photo,240);
+ for(const s of STYLES){const c=document.querySelector(`.card[data-id=${s.id}] canvas`);const r=render(s.id,t,s.o);c.width=t.width;c.height=t.height;c.getContext('2d').putImageData(r,0,0)}}
+function pick(id){cur=id;try{localStorage.setItem('cartoon-style',id)}catch(e){}loadOpt();syncUI();run()}
+$('#cards').innerHTML=STYLES.map(s=>`<button class="card" type="button" data-id="${s.id}" aria-pressed="false"><canvas width="160" height="120"></canvas><b>${s.n}</b><small>${s.d}</small></button>`).join('');
+$('#cards').addEventListener('click',e=>{const b=e.target.closest('.card');if(b)pick(b.dataset.id)});
+for(const k of KEYS)$('#'+k).addEventListener('input',e=>{opt[k]=+e.target.value;$('#'+k+'V').textContent=k==='sat'?opt[k]+'%':opt[k];try{localStorage.setItem('cartoon-o-'+cur,JSON.stringify(opt))}catch(_){}run()});
+$('#size').addEventListener('change',run);
+$('#reset').addEventListener('click',()=>{try{localStorage.removeItem('cartoon-o-'+cur)}catch(e){}loadOpt();syncUI();run();say('Ajustes restaurados.')});
+$('#rnd').addEventListener('click',()=>{const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));opt={smooth:r(2,7),line:r(25,85),levels:r(3,8),sat:r(8,40)*5};syncUI();run()});
+const cmp=$('#cmp'),setCmp=()=>{orig.style.clipPath=`inset(0 ${100-cmp.value}% 0 0)`;$('#knob').style.left=cmp.value+'%'};cmp.addEventListener('input',setCmp);
+const scrollBy=dx=>$('#cards').scrollBy({left:dx,behavior:'smooth'});
+$('#prev').addEventListener('click',()=>scrollBy(-360));$('#next').addEventListener('click',()=>scrollBy(360));
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select'))return;const i=STYLES.findIndex(s=>s.id===cur);
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=STYLES[(i+(e.key==='ArrowRight'?1:STYLES.length-1))%STYLES.length];pick(n.id);document.querySelector(`.card[data-id=${n.id}]`).scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'})}});
+function useFile(f){if(!f||!/^image\//.test(f.type)){say('Esse arquivo não é uma imagem.');return}
+ const url=URL.createObjectURL(f),img=new Image();img.onload=()=>{photo=img;isSample=false;$('#note').textContent='Sua foto: '+f.name.slice(0,60)+'. Arraste a régua para comparar antes e depois.';thumbs();run()};
+ img.onerror=()=>say('Não consegui abrir essa imagem (HEIC não é suportado; use JPG ou PNG).');img.src=url}
+$('#file').addEventListener('change',e=>{useFile(e.target.files[0]);e.target.value=''});
+const st=$('#stage');
+document.addEventListener('dragover',e=>{e.preventDefault();st.classList.add('drop')});
+document.addEventListener('dragleave',e=>{if(!e.relatedTarget)st.classList.remove('drop')});
+document.addEventListener('drop',e=>{e.preventDefault();st.classList.remove('drop');useFile(e.dataTransfer.files[0])});
+document.addEventListener('paste',e=>{const it=[...(e.clipboardData?.items||[])].find(i=>i.type.startsWith('image/'));if(it)useFile(it.getAsFile())});
+const fname=()=>`cartoon-${cur}.png`;
+const blob=()=>new Promise(r=>out.toBlob(r,'image/png'));
+$('#dl').addEventListener('click',async()=>{const b=await blob();
+ if(dlApi){try{await dlApi.save({filename:fname(),data:b});say('Imagem salva.')}catch(e){say('Download cancelado ou bloqueado.')}return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fname();document.body.appendChild(a);a.click();a.remove();
+ say('Se o download não começar, use Copiar ou clique com o botão direito na imagem.')});
+$('#cp').addEventListener('click',async()=>{try{await navigator.clipboard.write([new ClipboardItem({'image/png':blob()})]);say('Imagem copiada — cole onde quiser.')}catch(e){say('Seu navegador não deixou copiar. Clique com o botão direito na imagem para salvar.')}});
+if(window.claude&&claude.use)claude.use('downloads').then(d=>{dlApi=d}).catch(()=>{});
+photo=sample();loadOpt();syncUI();setCmp();thumbs();run();
+}
+</script>
+</body>
+</html>
