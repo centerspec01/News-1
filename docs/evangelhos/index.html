@@ -103,7 +103,7 @@ ol.hang{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}ol.
 .key{display:inline-block;width:14px;height:10px;border-radius:5px;vertical-align:middle}
 .tlsep{margin:10px 0 4px;font-size:13px;color:var(--soft);font-weight:700}
 .tlr.ax .trk{border:0;height:20px}.tlr.ax b{position:absolute;transform:translateX(-50%);font-size:13px;font-weight:400;color:var(--soft);white-space:nowrap}
-.sm{border-top:1px solid var(--line);padding:24px 0}.sm header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}.sm header h3{margin:0;font-size:24px}.sm ul{padding-left:1.1em;margin:.3em 0}.sm li{margin:.3em 0}.note h4{margin:0 0 4px;font-size:14px;color:var(--soft)}
+.sm{border-top:1px solid var(--line);padding:24px 0;display:flow-root}.smfig{float:right;width:min(40%,420px);margin:0 0 12px 24px}.smfig img{display:block;width:100%;height:auto;border-radius:14px}.smfig figcaption{font-size:13px;color:var(--soft);margin-top:6px}@media(max-width:600px){.smfig{float:none;width:100%;margin:0 0 12px}}.sm header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}.sm header h3{margin:0;font-size:24px}.sm ul{padding-left:1.1em;margin:.3em 0}.sm li{margin:.3em 0}.note h4{margin:0 0 4px;font-size:14px;color:var(--soft)}
 @media(max-width:600px){.tl{--lw:0px}.tlr{grid-template-columns:minmax(0,1fr);gap:2px;margin-bottom:6px}.tlr.ax b.odd{display:none}.tlband{bottom:24px}ol.hang li{grid-template-columns:minmax(0,1fr);gap:2px}}
 @media(max-width:860px){.det{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}}
@@ -406,7 +406,7 @@ function vDiv(){
 }
 
 function vPar(){
- view.innerHTML=`<h2>Paralelos: o mesmo episódio nos quatro</h2><div class="toolbar"><input id="pq" type="search" placeholder="Filtrar episódios" value="${st.pq.replace(/"/g,'&quot;')}" aria-label="Filtrar episódios"><button class="btn" id="pall" aria-pressed="${st.pall}">Só os que estão nos quatro</button></div>
+ view.innerHTML=`<div class="vhead"><div><h2>Paralelos: o mesmo episódio nos quatro</h2><p>Por volta de 325, Eusébio de Cesareia criou tabelas que alinhavam as passagens paralelas dos Evangelhos — os “cânones eusebianos”, pintados sob arcadas nos manuscritos antigos. Esta tabela faz o mesmo.</p></div><figure><img src="img/eusebio.webp" alt="Manuscrito bizantino aberto com as tabelas de Eusébio pintadas sob arcos dourados" width="1200" height="900" loading="lazy"><figcaption>Ilustração gerada com IA (OpenArt).</figcaption></figure></div><div class="toolbar"><input id="pq" type="search" placeholder="Filtrar episódios" value="${st.pq.replace(/"/g,'&quot;')}" aria-label="Filtrar episódios"><button class="btn" id="pall" aria-pressed="${st.pall}">Só os que estão nos quatro</button></div>
  <table class="stack"><thead><tr><th>Episódio</th>${ORD.map(k=>`<th style="color:${col(k)}">${G[k].n}</th>`).join('')}<th>Observação</th></tr></thead><tbody id="pb"></tbody></table>`;
  const draw=()=>{const q=norm(st.pq);$('#pb').innerHTML=PAR.filter(r=>(!st.pall||r.slice(1,5).every(Boolean))&&(!q||norm(r.join(' ')).includes(q))).map(r=>`<tr><td><b>${r[0]}</b></td>${[1,2,3,4].map(i=>`<td class="r ${r[i]?'':'no'}">${r[i]||'—'}</td>`).join('')}<td>${r[5]}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">Nenhum episódio encontrado.</td></tr>'};
  $('#pq').oninput=e=>{st.pq=e.target.value;draw()};$('#pall').onclick=e=>{st.pall=!st.pall;e.currentTarget.setAttribute('aria-pressed',st.pall);draw()};draw();
@@ -421,7 +421,7 @@ function vTem(){
 }
 
 function vQ(){
- view.innerHTML=`<h2>Dúvidas e questões em aberto</h2><p class="small">Perguntas que estudiosos e leitores ainda debatem, com as principais posições.</p>${QS.map(x=>`<details class="dv"><summary><h3>${x.q}</h3></summary><p>${x.ctx}</p><div class="two">${x.pos.map(p=>`<div><h4>${p[0]}</h4>${p[1]}</div>`).join('')}</div></details>`).join('')}`;
+ view.innerHTML=`<div class="vhead"><div><h2>Dúvidas e questões em aberto</h2><p>Os Evangelhos chegaram até nós copiados à mão. Códices do século IV, como o Sinaítico e o Vaticano, mostram que alguns trechos famosos — o final de Marcos, a mulher adúltera — não estavam nas cópias mais antigas.</p><p class="small">Perguntas que estudiosos e leitores ainda debatem, com as principais posições.</p></div><figure><img src="img/codice.webp" alt="Códice grego antigo aberto à luz de uma lamparina, com uma coluna de texto que termina no meio da página" width="1200" height="900" loading="lazy"><figcaption>Ilustração gerada com IA (OpenArt).</figcaption></figure></div>${QS.map(x=>`<details class="dv"><summary><h3>${x.q}</h3></summary><p>${x.ctx}</p><div class="two">${x.pos.map(p=>`<div><h4>${p[0]}</h4>${p[1]}</div>`).join('')}</div></details>`).join('')}`;
 }
 
 function vApo(){
@@ -462,7 +462,7 @@ function vSum(){
  let lang='',q='';
  const draw=()=>{const nq=norm(q);const L=SUM.filter(s=>(!lang||s.l.startsWith(lang))&&(!nq||norm(JSON.stringify(s)).includes(nq)));
   $('#sl').innerHTML=L.map(s=>`<article class="sm" id="s-${s.k}"><header><h3>${s.n}</h3><span class="tag">${s.l}</span></header>
-  <dl class="kv"><dt>Composição</dt><dd>${s.comp}</dd><dt>Cópia mais antiga</dt><dd>${s.cop}</dd></dl><p>${s.s}</p>
+  <dl class="kv"><dt>Composição</dt><dd>${s.comp}</dd><dt>Cópia mais antiga</dt><dd>${s.cop}</dd></dl>${s.k=='gilgamesh'?'<figure class="smfig"><img src="img/tablete.webp" alt="Tablete de argila com escrita cuneiforme, como o tablete do dilúvio de Gilgamesh" width="1200" height="900" loading="lazy"><figcaption>Ilustração gerada com IA (OpenArt); o tablete XI original está no Museu Britânico.</figcaption></figure>':''}<p>${s.s}</p>
   <div class="two"><div><h4>Conexões com o Antigo Testamento</h4><ul>${s.at.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>Conexões com o Novo Testamento</h4><ul>${s.nt.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
   <div class="note"><h4>Debate</h4>${s.d}</div></article>`).join('')||'<p class="empty">Nenhum texto encontrado.</p>'};
  view.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;view.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x==b));draw()});
@@ -470,7 +470,7 @@ function vSum(){
  view.querySelectorAll('.tlr.lk').forEach(r=>{const go=()=>{lang='';q='';$('#sq').value='';view.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===''));draw();document.getElementById('s-'+r.dataset.k).scrollIntoView({behavior:'smooth'})};r.onclick=go;r.onkeydown=e=>{if(e.key=='Enter'){go()}}});
  draw();figs();
 }
-const FIGS={};
+const FIGS={'fig-sumerios':['img/zigurate.webp','Zigurate de Ur ao pôr do sol, com o rio Eufrates e palmeiras','Ilustração gerada com IA (OpenArt); reconstituição imaginada do zigurate de Ur.'],'fig-canones':['img/etiope.webp','Manuscrito etíope iluminado aberto numa igreja escavada na rocha, com cruz processional','Ilustração gerada com IA (OpenArt), inspirada nos Evangelhos de Garima.']};
 function figs(){for(const [id,f] of Object.entries(FIGS)){const el=document.getElementById(id);if(el)el.outerHTML=`<figure><img src="${f[0]}" alt="${f[1]}" width="1200" height="900" loading="lazy"><figcaption>${f[2]}</figcaption></figure>`}}
 function route(){
  const h=(location.hash||'#inicio').slice(1);const known=VIEWS.some(v=>v[0]==h)?h:'inicio';
