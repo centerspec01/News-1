@@ -92,12 +92,12 @@ blockquote cite{display:block;font:14px "Alegreya Sans",sans-serif;color:var(--s
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 .mbar{position:relative;height:22px;background:var(--line);border-radius:6px;min-width:90px}.mbar span{display:block;height:100%;background:var(--acc);border-radius:6px;opacity:.45}.mbar em{position:absolute;left:8px;top:0;line-height:22px;font-style:normal;font-weight:700;color:var(--ink);font-size:13px}
 ol.hang{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}ol.hang li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:10px 0 10px 16px;position:relative}ol.hang li::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--acc)}ol.hang b{font-family:Alegreya,serif;font-size:19px;white-space:nowrap}
-.tl{--lw:15em;position:relative;margin:8px 0 6px}
+.tl{--lw:15em;position:relative;margin:26px 0 6px}
 .tlband{position:absolute;top:0;bottom:30px;left:calc(var(--lw) + 12px + (100% - var(--lw) - 12px) * var(--ex) / 100);width:max(4px,calc((100% - var(--lw) - 12px) * var(--exw) / 100));background:color-mix(in srgb,var(--gold) 28%,transparent);border-radius:3px}
 .tlband span{position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--soft);white-space:nowrap}
 .tlr{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);gap:12px;align-items:center;min-height:28px;font-size:14px}
 .tlr.lk{cursor:pointer;border-radius:6px}.tlr.lk:hover .tll,.tlr.lk:focus .tll{color:var(--acc);text-decoration:underline}
-.tll{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tll{position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .trk{position:relative;height:12px;border-bottom:1px dotted var(--line)}.trk i{position:absolute;top:1px;height:10px;border-radius:5px}
 .trk i.mes,.key.mes{background:#b8860b}.trk i.bib,.key.bib{background:var(--acc)}
 .key{display:inline-block;width:14px;height:10px;border-radius:5px;vertical-align:middle}
@@ -105,6 +105,7 @@ ol.hang{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}ol.
 .tlr.ax .trk{border:0;height:20px}.tlr.ax b{position:absolute;transform:translateX(-50%);font-size:13px;font-weight:400;color:var(--soft);white-space:nowrap}
 .sm{border-top:1px solid var(--line);padding:24px 0;display:flow-root}.smfig{float:right;width:min(40%,420px);margin:0 0 12px 24px}.smfig img{display:block;width:100%;height:auto;border-radius:14px}.smfig figcaption{font-size:13px;color:var(--soft);margin-top:6px}@media(max-width:600px){.smfig{float:none;width:100%;margin:0 0 12px}}.sm header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}.sm header h3{margin:0;font-size:24px}.sm ul{padding-left:1.1em;margin:.3em 0}.sm li{margin:.3em 0}.note h4{margin:0 0 4px;font-size:14px;color:var(--soft)}
 @media(max-width:600px){.tl{--lw:0px}.tlr{grid-template-columns:minmax(0,1fr);gap:2px;margin-bottom:6px}.tlr.ax b.odd{display:none}.tlband{bottom:24px}ol.hang li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.qsec{margin-top:34px}.qsec h2{margin-bottom:2px}
 @media(max-width:860px){.det{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}}
 @media(prefers-reduced-motion:no-preference){#view{animation:f .35s ease}}
@@ -338,7 +339,7 @@ const pct=y=>((y-TMIN)/(TMAX-TMIN)*100);
 const yr=y=>y<0?`${-y} a.C.`:`${y} d.C.`;
 const $=s=>document.querySelector(s);
 const view=$('#view');
-const VIEWS=[['inicio','Início'],['mateus','Mateus'],['marcos','Marcos'],['lucas','Lucas'],['joao','João'],['paralelos','Paralelos'],['divergencias','Divergências'],['temas','Temas'],['questoes','Dúvidas'],['apocrifos','Apócrifos'],['canones','Outros cânones'],['sumerios','Sumérios']];
+const VIEWS=[['inicio','Início'],['mateus','Mateus'],['marcos','Marcos'],['lucas','Lucas'],['joao','João'],['paralelos','Paralelos'],['divergencias','Divergências'],['temas','Temas'],['questoes','Dúvidas'],['conheceram','Quem conheceu'],['apocrifos','Apócrifos'],['canones','Outros cânones'],['sumerios','Sumérios']];
 const SLUG={mt:'mateus',mc:'marcos',lc:'lucas',jo:'joao'};const BYSLUG={mateus:'mt',marcos:'mc',lucas:'lc',joao:'jo'};
 const col=k=>`var(--${k})`;
 const st={g:new Set(),cat:'',q:'',pq:'',pall:false,tema:0};
@@ -364,6 +365,7 @@ function vInicio(){
  <li><a href="#paralelos">Paralelos</a>: os mesmos episódios nos quatro, com as referências.</li>
  <li><a href="#temas">Temas</a>: quanto cada Evangelho enfatiza Reino, Lei, pobres, Espírito…</li>
  <li><a href="#questoes">Dúvidas</a>: autoria, datas, finais perdidos, passagens acrescentadas.</li>
+ <li><a href="#conheceram">Quem conheceu Jesus</a>: quem provavelmente o conheceu, quem possivelmente, quem era da época sem conhecê-lo e quem veio depois.</li>
  <li><a href="#apocrifos">Apócrifos</a>: Tomé, Pedro, Maria, Judas e outros que ficaram fora da Bíblia.</li>
  <li><a href="#canones">Outros cânones</a>: a Bíblia etíope de 81 livros, a Peshitta, o Diatessaron e como a lista se formou.</li>
  <li><a href="#sumerios">Sumérios</a>: Gilgamesh, Atrahasis, Enuma Elish e outros textos datados, com conexões no AT e no NT.</li></ul></section></div>`;
@@ -472,11 +474,73 @@ function vSum(){
 }
 const FIGS={'fig-sumerios':['img/zigurate.webp','Zigurate de Ur ao pôr do sol, com o rio Eufrates e palmeiras','Ilustração gerada com IA (OpenArt); reconstituição imaginada do zigurate de Ur.'],'fig-canones':['img/etiope.webp','Manuscrito etíope iluminado aberto numa igreja escavada na rocha, com cruz processional','Ilustração gerada com IA (OpenArt), inspirada nos Evangelhos de Garima.']};
 function figs(){for(const [id,f] of Object.entries(FIGS)){const el=document.getElementById(id);if(el)el.outerHTML=`<figure><img src="${f[0]}" alt="${f[1]}" width="1200" height="900" loading="lazy"><figcaption>${f[2]}</figcaption></figure>`}}
+const QG={sim:['Provavelmente conheceu','Contato direto atestado por mais de uma fonte, às vezes fora dos Evangelhos.','var(--lc)'],talvez:['Possivelmente conheceu','A tradição diz que sim, mas a evidência é fraca, única ou discutida.','var(--mc)'],epoca:['Da mesma época, mas não conheceu','Vivo durante a vida de Jesus, sem nenhum indício de encontro.','var(--jo)'],depois:['Não conheceu nem era da época','Nasceu depois da crucificação (c. 30/33 d.C.) ou escreveu muito depois.','#8a7f86']};
+const QP=[
+['sim','Simão Pedro','c. 1 a.C. – 64/67 d.C.',-1,65,'Pescador da Galileia, líder dos Doze','Está nos quatro Evangelhos. Paulo esteve 15 dias com ele em Jerusalém (Gl 1:18) e o põe como primeira testemunha da ressurreição (1Co 15:5). Morte em Roma sob Nero segundo Clemente de Roma (c. 96). Das cartas com seu nome, 2 Pedro é considerada pseudônima pela maioria.'],
+['sim','Tiago, irmão de Jesus','? – 62 d.C.',-5,62,'Líder da igreja de Jerusalém','Paulo o encontrou: “Tiago, irmão do Senhor” (Gl 1:19; 2:9). Flávio Josefo registra sua execução em 62: “o irmão de Jesus chamado Cristo” (Antiguidades 20.200). No início a família não acreditava em Jesus (Mc 3:21; Jo 7:5); 1Co 15:7 cita uma aparição a ele.'],
+['sim','João, filho de Zebedeu','? – c. 100 d.C. (tradição)',null,null,'Pescador, um dos Doze','Sinóticos e Atos; Paulo o chama de “coluna” da igreja (Gl 2:9). A tradição o faz autor do quarto Evangelho e morto idoso em Éfeso; uma notícia atribuída a Papias fala em martírio precoce.'],
+['sim','Tiago, filho de Zebedeu','? – 44 d.C.',-5,44,'Um dos Doze','Irmão de João; executado à espada por Herodes Agripa I (At 12:2), o primeiro dos Doze a morrer.'],
+['sim','Maria Madalena','séc. I',null,null,'Discípula vinda da Galileia','Nos quatro Evangelhos é testemunha da crucificação e do túmulo vazio (Mc 15:40; 16:1; Jo 20:1-18). Ajudava a sustentar o grupo com seus bens (Lc 8:2-3).'],
+['sim','Maria, mãe de Jesus','séc. I',null,null,'Mãe','Citada pelo nome em Mc 6:3; Atos 1:14 a põe entre os discípulos depois da ressurreição. Paulo diz que Jesus “nasceu de mulher” (Gl 4:4).'],
+['sim','João Batista','c. 5 a.C. – c. 29/36 d.C.',-5,31,'Profeta que batizava no Jordão','Josefo descreve sua pregação e sua execução por Herodes Antipas (Antiguidades 18.116-119). O batismo de Jesus por ele é considerado um dos fatos mais seguros, justamente porque incomodava os primeiros cristãos.'],
+['sim','Judas Iscariotes','? – c. 30/33 d.C.',null,null,'Um dos Doze, entregou Jesus','Nos quatro Evangelhos. Um traidor dentro do grupo escolhido por Jesus dificilmente seria inventado.'],
+['sim','Pôncio Pilatos','prefeito da Judeia 26–36 d.C.',26,36,'Governador romano que ordenou a crucificação','Confirmado por Tácito (Anais 15.44), Josefo, Fílon e pela “Pedra de Pilatos”, achada em Cesareia em 1961. O encontro com Jesus está nos quatro Evangelhos.'],
+['sim','José Caifás','sumo sacerdote 18–36 d.C.',18,36,'Sumo sacerdote que interrogou Jesus','Mt 26:57; Jo 18:13-14; citado por Josefo (Antiguidades 18.35, 95). Um ossuário com o nome “José, filho de Caifás” foi achado em Jerusalém em 1990; a identificação é debatida.'],
+['talvez','Mateus (Levi)','séc. I',null,null,'Cobrador de impostos, um dos Doze','Chamado em Mt 9:9 (Levi em Mc 2:14). A pessoa conheceu Jesus; a dúvida é se escreveu o Evangelho com seu nome, que copia boa parte de Marcos — algo estranho para uma testemunha ocular.'],
+['talvez','O “discípulo amado”','séc. I',null,null,'Testemunha anônima do quarto Evangelho','João 13:23; 19:26-27, 35; 21:24 afirmam um testemunho ocular. A tradição o identifica com João de Zebedeu; outros propõem Lázaro, João o Presbítero ou uma figura idealizada.'],
+['talvez','Herodes Antipas','tetrarca da Galileia 4 a.C. – 39 d.C.',-4,39,'Governante da Galileia','Só Lucas conta que Jesus foi levado diante dele (Lc 23:6-12). Josefo confirma Antipas e a execução de João Batista. Jesus o chama de “raposa” (Lc 13:32).'],
+['talvez','José de Arimateia e Nicodemos','séc. I',null,null,'Membros do Sinédrio que sepultaram Jesus','José aparece nos quatro Evangelhos (Mc 15:43); Nicodemos, só em João (3:1-21; 19:39). Nenhuma fonte externa os menciona.'],
+['talvez','João Marcos','séc. I (tradição: morre c. 68 em Alexandria)',null,null,'Autor tradicional de Marcos','A mãe dele tinha casa em Jerusalém (At 12:12). Papias afirma que ele “não ouviu o Senhor nem o seguiu”, mas há quem veja nele o jovem que foge nu no Getsêmani (Mc 14:51-52).'],
+['talvez','Judas, irmão de Jesus','séc. I',null,null,'Autor atribuído da carta de Judas','Citado em Mc 6:3. A carta se apresenta como de “Judas, irmão de Tiago” (Jd 1); a autoria é debatida. Hegesipo (séc. II) conta que seus netos foram interrogados pelo imperador Domiciano.'],
+['talvez','Cléofas e Simão de Cirene','séc. I',null,null,'Testemunhas secundárias','Cléofas, um dos discípulos de Emaús (Lc 24:18); Hegesipo o faz irmão de José. Simão de Cirene carregou a cruz (Mc 15:21), e Marcos cita seus filhos Alexandre e Rufo como se os leitores os conhecessem.'],
+['talvez','Barnabé','? – c. 61 d.C. (tradição)',null,null,'Companheiro de Paulo','Levita de Chipre (At 4:36). Clemente de Alexandria o inclui entre os 70 discípulos enviados por Jesus (Lc 10:1), mas o Novo Testamento não diz isso.'],
+['epoca','Paulo de Tarso','c. 5 – c. 64/67 d.C.',5,65,'Fariseu, perseguidor e depois apóstolo','Estava vivo e provavelmente estudava em Jerusalém (At 22:3) quando Jesus morreu, mas nunca diz tê-lo conhecido em vida. Afirma tê-lo visto ressuscitado (1Co 15:8; Gl 1:12-16). Suas cartas (c. 50–60) são os textos cristãos mais antigos.'],
+['epoca','Lucas','séc. I (vida de datas desconhecidas)',null,null,'Autor de Lucas e Atos','Diz não ser testemunha: escreve a partir dos que “desde o princípio foram testemunhas oculares” (Lc 1:2). Se foi companheiro de Paulo nos anos 50, pode ter nascido ainda na época de Jesus.'],
+['epoca','Fílon de Alexandria','c. 20 a.C. – c. 50 d.C.',-20,50,'Filósofo judeu','Escreveu sobre a Judeia e sobre Pilatos (Embaixada a Gaio 299-305), mas nunca menciona Jesus. Sua ideia do Logos ajuda a entender o prólogo de João.'],
+['epoca','Sêneca','c. 4 a.C. – 65 d.C.',-4,65,'Filósofo romano, tutor de Nero','Contemporâneo exato de Jesus; irmão de Galião, o procônsul que julgou Paulo em Corinto (At 18:12). A suposta correspondência entre Sêneca e Paulo é uma falsificação do séc. IV.'],
+['epoca','Gamaliel I','? – c. 50 d.C.',-10,50,'Mestre fariseu em Jerusalém','Mestre de Paulo (At 22:3) e defensor dos apóstolos no Sinédrio (At 5:34-39). Nenhuma fonte o põe em contato com Jesus.'],
+['epoca','Tibério César','42 a.C. – 37 d.C. (imperador 14–37)',-42,37,'Imperador romano','Jesus pregou e morreu sob seu governo (Lc 3:1; Tácito, Anais 15.44). A história de que ele propôs incluir Cristo entre os deuses (Tertuliano) é lenda.'],
+['epoca','Herodes Agripa I','c. 10 a.C. – 44 d.C.',-10,44,'Rei da Judeia','Executou Tiago de Zebedeu e prendeu Pedro (At 12:1-3); sua morte é narrada por Atos e por Josefo. Sem contato conhecido com Jesus.'],
+['epoca','Talo','séc. I (data incerta, talvez c. 50 d.C.)',null,null,'Historiador','Segundo Júlio Africano (séc. III), Talo explicou as trevas da crucificação como um eclipse — o que indicaria uma tradição sobre Jesus já em meados do séc. I. A obra se perdeu e a data é discutida.'],
+['depois','Flávio Josefo','37 – c. 100 d.C.',37,100,'Historiador judeu','Nasceu poucos anos depois da crucificação. Nas Antiguidades (c. 93) cita “Tiago, irmão de Jesus chamado Cristo” (20.200) e traz o Testimonium Flavianum (18.63-64), que a maioria considera autêntico na base, com acréscimos cristãos.'],
+['depois','Clemente de Roma','? – c. 99 d.C.',null,null,'Bispo de Roma','Sua carta aos Coríntios (c. 96) cita a morte de Pedro e de Paulo. Irineu diz que ele “viu os apóstolos” — não Jesus.'],
+['depois','Inácio de Antioquia','c. 35 – c. 108 d.C.',35,108,'Bispo, mártir em Roma','Suas cartas (c. 110) insistem que Jesus “verdadeiramente” nasceu, sofreu sob Pilatos e morreu, contra quem dizia que era só aparência.'],
+['depois','Papias de Hierápolis','c. 60 – c. 130 d.C.',60,130,'Bispo','Diz ter recolhido o que contavam os “presbíteros”, discípulos dos apóstolos. É a fonte mais antiga sobre a autoria de Marcos e Mateus (citado por Eusébio).'],
+['depois','Policarpo de Esmirna','c. 69 – c. 155 d.C.',69,155,'Bispo, mártir','Segundo Irineu, ouviu o apóstolo João — uma ponte de duas gerações até Jesus.'],
+['depois','Plínio, o Jovem','c. 61 – c. 113 d.C.',61,113,'Governador romano da Bitínia','Carta ao imperador Trajano (c. 112, Epístolas 10.96): os cristãos cantam hinos “a Cristo, como a um deus”.'],
+['depois','Tácito','c. 56 – c. 120 d.C.',56,120,'Historiador romano','Anais 15.44 (c. 116): “Cristo, sob o império de Tibério, foi executado pelo procurador Pôncio Pilatos”. Fonte romana hostil, por isso valiosa.'],
+['depois','Suetônio','c. 69 – c. 122 d.C.',69,122,'Historiador romano','Vida de Cláudio 25.4 (c. 121): judeus expulsos de Roma por tumultos “por instigação de Chrestus” — talvez uma referência confusa a Cristo (compare At 18:2).'],
+['depois','Mara bar Serapião','séc. I (escreve depois de 73 d.C.)',null,null,'Filósofo sírio','Em carta ao filho, cita o “sábio rei dos judeus” morto pelo próprio povo, ao lado de Sócrates e Pitágoras. A identificação com Jesus é provável, não certa.'],
+['depois','Justino Mártir','c. 100 – c. 165 d.C.',100,165,'Filósofo cristão','Na Primeira Apologia (c. 155) chama os Evangelhos de “memórias dos apóstolos” e descreve o culto de domingo.'],
+['depois','Luciano de Samósata','c. 125 – c. 180 d.C.',125,180,'Satirista grego','Em A morte de Peregrino zomba dos cristãos que adoram “aquele sofista crucificado”.'],
+['depois','Irineu de Lyon','c. 130 – c. 202 d.C.',130,202,'Bispo','Contra as Heresias (c. 180): primeira defesa dos quatro Evangelhos e das autorias tradicionais.'],
+['depois','Talmude babilônico','compilado entre os séc. III e VI',null,null,'Tradição rabínica','Sanhedrin 43a fala de “Yeshu”, executado na véspera da Páscoa por “feitiçaria e por desviar Israel”. Tradição tardia e polêmica, mas que concorda com a data de João para a crucificação.'],
+['depois','Autores finais de Mateus, Lucas e João (leitura crítica)','escrevem c. 80–110 d.C.',null,null,'Evangelistas','Para a maioria dos estudiosos, os textos finais foram escritos por cristãos da segunda ou terceira geração, a partir de fontes e testemunhos anteriores. Pela tradição, Mateus e João foram testemunhas oculares (veja “Possivelmente conheceu”).']
+];
+const QMIN=-45,QMAX=210;const pq=y=>(y-QMIN)/(QMAX-QMIN)*100;
+function vQuem(){
+ const on=new Set(Object.keys(QG));
+ view.innerHTML=`<h2>Quem conheceu Jesus?</h2>
+ <p style="max-width:75ch">Quase todos os historiadores, crentes ou não, concordam em três fatos: Jesus existiu, foi batizado por João e foi crucificado sob Pôncio Pilatos, por volta de 30–33 d.C. Mas quem de fato o conheceu? Aqui estão discípulos, autoridades, autores e historiadores, separados pela força da evidência.</p>
+ <div class="toolbar" id="qf">${Object.entries(QG).map(([k,g])=>`<button class="btn" data-q="${k}" aria-pressed="true"><span class="dot" style="width:12px;height:12px;background:${g[2]}"></span>${g[0]}</button>`).join('')}</div>
+ <h3>Tempo de vida em relação a Jesus</h3>
+ <div class="tl" id="qtl" style="--ex:${pq(-6)};--exw:${pq(33)-pq(-6)}"></div>
+ <p class="small">Barras = vida aproximada, ou o tempo no cargo para Pilatos, Caifás e Antipas. Faixa clara = vida de Jesus (c. 6 a.C. – 30/33 d.C.). Pessoas sem datas conhecidas aparecem só nos cartões abaixo.</p>
+ <div id="qg"></div>`;
+ const draw=()=>{
+  const L=QP.filter(p=>on.has(p[0]));
+  $('#qtl').innerHTML=`<div class="tlband" title="Vida de Jesus"><span>Jesus</span></div>`+L.filter(p=>p[3]!=null).sort((x,y)=>x[3]-y[3]).map(p=>`<div class="tlr"><span class="tll">${p[1]}</span><div class="trk"><i style="left:${pq(p[3])}%;width:max(6px,${pq(p[4])-pq(p[3])}%);background:${QG[p[0]][2]}" title="${p[2]}"></i></div></div>`).join('')+
+  `<div class="tlr ax"><span class="tll"></span><div class="trk">${[-40,0,50,100,150,200].map((y,i)=>`<b class="${i%2?'':'odd'}" style="left:${pq(y)}%">${y<0?(-y)+' a.C.':y?y+' d.C.':'1 d.C.'}</b>`).join('')}</div></div>`;
+  $('#qg').innerHTML=Object.entries(QG).filter(([k])=>on.has(k)).map(([k,g])=>`<section class="qsec"><h2 style="color:${g[2]}">${g[0]}</h2><p class="small">${g[1]}</p><div class="cards">${QP.filter(p=>p[0]==k).map(p=>`<article class="card" style="border-top:4px solid ${g[2]}"><h3>${p[1]}</h3><div class="meta">${p[2]} · ${p[5]}</div><p style="margin:0">${p[6]}</p></article>`).join('')}</div></section>`).join('')||'<p class="empty">Selecione ao menos um grupo.</p>';
+ };
+ view.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const k=b.dataset.q;on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));draw()});
+ draw();
+}
 function route(){
  const h=(location.hash||'#inicio').slice(1);const known=VIEWS.some(v=>v[0]==h)?h:'inicio';
  document.querySelectorAll('#tabs a').forEach(a=>{a.toggleAttribute('aria-current',false);if(a.dataset.h==known){a.setAttribute('aria-current','page');const r=a.parentElement;r.scrollLeft=a.offsetLeft-r.clientWidth/2+a.clientWidth/2}});
  view.style.animation='none';void view.offsetWidth;view.style.animation='';
- if(BYSLUG[known])vGosp(BYSLUG[known]);else({inicio:vInicio,paralelos:vPar,divergencias:vDiv,temas:vTem,questoes:vQ,apocrifos:vApo,canones:vCan,sumerios:vSum})[known]();
+ if(BYSLUG[known])vGosp(BYSLUG[known]);else({inicio:vInicio,paralelos:vPar,divergencias:vDiv,temas:vTem,questoes:vQ,conheceram:vQuem,apocrifos:vApo,canones:vCan,sumerios:vSum})[known]();
  if(location.hash&&known!=='inicio'){const nav=document.querySelector('nav.tabs');if(nav.getBoundingClientRect().top>0)nav.scrollIntoView();}
 }
 addEventListener('hashchange',route);route();
