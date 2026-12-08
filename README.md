@@ -33,3 +33,20 @@ notícias locais (Google News, coletadas a cada 30 min pelo workflow
 - Cidades: edite `docs/globo/cities.json`.
 - Coleta manual: `node scripts/fetch-globo-news.mjs`.
 - Publicado via GitHub Pages em `/globo/`.
+
+## Previsa — mercado de previsões (`mercado-previsoes/`)
+
+Mercado de previsões simulado (dinheiro fictício), arquivo único sem build em
+[`mercado-previsoes/index.html`](./mercado-previsoes/index.html), publicado no
+GitHub Pages em `docs/mercado/`.
+
+- Cada resposta tem uma cotação de R$ 0,01 a R$ 0,99, que é a probabilidade
+  dada pelo mercado; a resposta vencedora paga R$ 1,00 por cota.
+- Compra e venda a mercado ou com ordem limitada (executa sozinha quando o
+  preço chega ao alvo). Os preços vêm de um formador de mercado automático
+  (LMSR), então sempre há contraparte e cada ordem move a cotação.
+- Traders simulados negociam o tempo todo, o que faz o preço flutuar.
+- Carteira com lucro/prejuízo, criação de mercados e resolução.
+- Estado salvo no `localStorage` do navegador.
+
+Para atualizar o Pages depois de editar: `cp mercado-previsoes/index.html docs/mercado/index.html`.
