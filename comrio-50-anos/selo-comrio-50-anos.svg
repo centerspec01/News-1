@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <!--
+    Selo 50 Anos Comrio (1977 a 2027)
+    CORES PROVISÓRIAS: troque pelos valores do manual de marca Comrio.
+      Primária  #0B2A5B  (azul marinho)
+      Destaque  #C9A227  (dourado)
+      Claro     #FFFFFF
+  -->
+  <defs>
+    <style>
+      .primaria{fill:#0B2A5B}
+      .destaque{fill:#C9A227}
+      .claro{fill:#FFFFFF}
+      .traco-destaque{fill:none;stroke:#C9A227}
+      .traco-claro{fill:none;stroke:#FFFFFF}
+      text{font-family:'Montserrat','Helvetica Neue',Arial,sans-serif}
+    </style>
+    <path id="arco-topo" d="M 170,500 A 330,330 0 0 1 830,500"/>
+    <path id="arco-base" d="M 140,500 A 360,360 0 0 0 860,500"/>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6C65C"/>
+      <stop offset="0.5" stop-color="#C9A227"/>
+      <stop offset="1" stop-color="#9C7A14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Borda serrilhada de selo -->
+  <g transform="translate(500,500)">
+    <polygon fill="url(#ouro)" points="0.0,-478.0 19.7,-451.6 41.7,-476.2 59.0,-448.1 83.0,-470.7 97.8,-441.3 123.7,-461.7 135.9,-431.1 163.5,-449.2 173.0,-417.6 202.0,-433.2 208.7,-400.9 239.0,-414.0 242.9,-381.2 274.2,-391.6 275.2,-358.6 307.3,-366.2 305.4,-333.2 338.0,-338.0 333.2,-305.4 366.2,-307.3 358.6,-275.2 391.6,-274.2 381.2,-242.9 414.0,-239.0 400.9,-208.7 433.2,-202.0 417.6,-173.0 449.2,-163.5 431.1,-135.9 461.7,-123.7 441.3,-97.8 470.7,-83.0 448.1,-59.0 476.2,-41.7 451.6,-19.7 478.0,0.0 451.6,19.7 476.2,41.7 448.1,59.0 470.7,83.0 441.3,97.8 461.7,123.7 431.1,135.9 449.2,163.5 417.6,173.0 433.2,202.0 400.9,208.7 414.0,239.0 381.2,242.9 391.6,274.2 358.6,275.2 366.2,307.3 333.2,305.4 338.0,338.0 305.4,333.2 307.3,366.2 275.2,358.6 274.2,391.6 242.9,381.2 239.0,414.0 208.7,400.9 202.0,433.2 173.0,417.6 163.5,449.2 135.9,431.1 123.7,461.7 97.8,441.3 83.0,470.7 59.0,448.1 41.7,476.2 19.7,451.6 0.0,478.0 -19.7,451.6 -41.7,476.2 -59.0,448.1 -83.0,470.7 -97.8,441.3 -123.7,461.7 -135.9,431.1 -163.5,449.2 -173.0,417.6 -202.0,433.2 -208.7,400.9 -239.0,414.0 -242.9,381.2 -274.2,391.6 -275.2,358.6 -307.3,366.2 -305.4,333.2 -338.0,338.0 -333.2,305.4 -366.2,307.3 -358.6,275.2 -391.6,274.2 -381.2,242.9 -414.0,239.0 -400.9,208.7 -433.2,202.0 -417.6,173.0 -449.2,163.5 -431.1,135.9 -461.7,123.7 -441.3,97.8 -470.7,83.0 -448.1,59.0 -476.2,41.7 -451.6,19.7 -478.0,0.0 -451.6,-19.7 -476.2,-41.7 -448.1,-59.0 -470.7,-83.0 -441.3,-97.8 -461.7,-123.7 -431.1,-135.9 -449.2,-163.5 -417.6,-173.0 -433.2,-202.0 -400.9,-208.7 -414.0,-239.0 -381.2,-242.9 -391.6,-274.2 -358.6,-275.2 -366.2,-307.3 -333.2,-305.4 -338.0,-338.0 -305.4,-333.2 -307.3,-366.2 -275.2,-358.6 -274.2,-391.6 -242.9,-381.2 -239.0,-414.0 -208.7,-400.9 -202.0,-433.2 -173.0,-417.6 -163.5,-449.2 -135.9,-431.1 -123.7,-461.7 -97.8,-441.3 -83.0,-470.7 -59.0,-448.1 -41.7,-476.2 -19.7,-451.6"/>
+  </g>
+
+  <!-- Discos -->
+  <circle cx="500" cy="500" r="430" class="primaria"/>
+  <circle cx="500" cy="500" r="412" class="traco-destaque" stroke-width="4"/>
+  <circle cx="500" cy="500" r="292" class="traco-destaque" stroke-width="4"/>
+  <circle cx="500" cy="500" r="280" class="claro"/>
+
+  <!-- Texto circular -->
+  <text font-size="54" font-weight="800" letter-spacing="10" class="claro" text-anchor="middle">
+    <textPath href="#arco-topo" startOffset="50%">COMRIO</textPath>
+  </text>
+  <text font-size="34" font-weight="600" letter-spacing="6" class="destaque" text-anchor="middle">
+    <textPath href="#arco-base" startOffset="50%">SABOR QUE VOA DESDE 1977</textPath>
+  </text>
+
+  <!-- Estrelas laterais -->
+  <g class="destaque">
+    <polygon transform="translate(152,500) scale(1.1)" points="0,-18 5,-6 18,-6 8,2 12,15 0,7 -12,15 -8,2 -18,-6 -5,-6"/>
+    <polygon transform="translate(848,500) scale(1.1)" points="0,-18 5,-6 18,-6 8,2 12,15 0,7 -12,15 -8,2 -18,-6 -5,-6"/>
+  </g>
+
+  <!-- Avião estilizado + trilha -->
+  <g transform="translate(500,318)">
+    <path class="traco-destaque" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" d="M-150,28 Q-60,-14 50,-4"/>
+    <g transform="translate(78,-8) rotate(-12)" class="primaria">
+      <path d="M-46,0 C-46,-7 -38,-9 -30,-9 L36,-9 C48,-9 56,-4 56,0 C56,4 48,9 36,9 L-30,9 C-38,9 -46,7 -46,0 Z"/>
+      <path d="M8,-8 L-14,-46 L-2,-46 L30,-8 Z"/>
+      <path d="M8,8 L-14,46 L-2,46 L30,8 Z"/>
+      <path d="M-34,-8 L-46,-28 L-38,-28 L-22,-8 Z"/>
+    </g>
+  </g>
+
+  <!-- 50 -->
+  <text x="500" y="590" text-anchor="middle" font-size="250" font-weight="900" letter-spacing="-8" class="primaria">50</text>
+  <!-- Faixa ANOS -->
+  <g transform="translate(500,640)">
+    <path class="destaque" d="M-250,-38 L250,-38 L222,0 L250,38 L-250,38 L-222,0 Z"/>
+    <path class="primaria" opacity="0.35" d="M-250,38 L-210,58 L-210,38 Z M250,38 L210,58 L210,38 Z"/>
+    <text y="17" text-anchor="middle" font-size="48" font-weight="800" letter-spacing="18" class="primaria">ANOS</text>
+  </g>
+  <text x="500" y="745" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="8" class="primaria">1977 · 2027</text>
+</svg>
