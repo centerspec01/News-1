@@ -1,121 +1,127 @@
 {
- "updated": "2026-12-26T01:56:45.196Z",
+ "updated": "2026-12-26T08:06:14.262Z",
  "cities": {
   "sao-paulo": [
+   {
+    "title": "São Paulo pode atingir 37°C, novo recorde em sequência de dias mais quentes do ano, neste sábado (26)",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWTg4T0VJUkxKZDJWVXh2U2FZMWNaaDJNQmU4bG9JTS1GdnNuODRPZWV4dHY4M2lOZklyV05JUjBKX2pocmZVRHRraDlwQWwxWGhRdEdLM2hfTXV0Y0FkekdEel9pYklWT3c4b190eHE1OF9fU0U2UGFnVEl5TkZBTzB3VE55QVl6ZjBTUWtaRDIwQ2U2Zk5aNmlkUnYwbUo0czQ0a1hyTkZPSHhUUW1tQ1lXVm4wY0p3bk5XclU3YkhWZlRQbUMyN3FmUkNsa3hKWXZET0I4OGtsSlNuUUo0XzJFVjg?oc=5",
+    "source": "Folha de S.Paulo",
+    "date": "2026-12-26T08:00:00.000Z"
+   },
+   {
+    "title": "Previsão do tempo em São Paulo hoje: calor com máxima de 35°C",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBODhTd0NjczVIbnBsc1o3RjdMcmpMUF9nUzVZd2pVMGs2ZmxYV25CZy1YNnkyTXUwSXFwZHd5VkpnWnhKTzFEemhXTElHMjA0a0IzZkV3anRtLWpEZjlYc0R2MWF2NVVxMkQxYmp4cUF1d3c?oc=5",
+    "source": "tmc.com.br",
+    "date": "2026-12-26T07:00:55.000Z"
+   },
+   {
+    "title": "Como funciona a transição da base ao profissional que causou polêmica no São Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2R2SzA0QXNBWEotVGVEd0RDR3dmUmszNDBuZThGSHBLRi1tYVNxdllObURVdDJZNG9JVWdZOW9wbjVvaXhpaGk3NDE2UEQ5SlJNUlFlUTVici01Uk83Tno0Q3Zzc3M2T0c5dXVSclE5Qmx2aDRqS1dOdi1PVXB0VV9XbnFsYk96RFNkc284VGlBNkptTHdpS2VHc0h6N1VXdTdoWGQyR3E1WFI3S0I0UmpCN0ktdGRBYzU5QVpkWDJlQzJid0RIbmFlYVgtdHFRUmh1S0IwR3pXLTgyMncxNERyMFNGdE3SAfYBQVVfeXFMTmV6SWgwdFNnOGo2cG5Jc1NlSElrR0VUc1BhZVZVQVNCZjdUX1gteE5Pcy1kOWJxVWU2dTVNOEJpa2RsTXhrVkZMcXMzcWdPYVExTlVjV3FTM1ZRNTloYnpXWVgxeW5pZHN6a0xnMkt2SEdUMFlHLW04N2JCMzR1V3lTZ2NLeVF0cHlWc3dlTEZyTDlHNEJzX3hQaG4weWlqUERPejhIbGpzX0xlekFrVF9sZU1oRVF0Z2FTbVd4dy1tNkZRbFFrS2l1U2xrNTJJN0dlZXZBYmZteWgyLTViYW9yY2dnYmRaQV9oLTFqTWY1bWhqUEpn?oc=5",
+    "source": "ge",
+    "date": "2026-12-26T07:00:01.000Z"
+   },
+   {
+    "title": "Ônibus de São Paulo passam a circular sem cobradores nos fins de semana a partir deste sábado (26)",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2RuNkNQZ0l3REJoM19HbEUwa1NoQWVPOGhCVnlkTTdrUWZadTIyemZWU1ZwZG5Qc1RGQUN6RUxsa2RuR0ZHX0xtLTFBT3FPLXplbmRFTk0wMExxYW8wd0dhOUhLVzFvanh5RWJMeXJKc1F6dDhyRjFCQkcwdGV6Tko5alBieUloZWpoWU1wSmwzQkViMmE4cmo5Vk9Sc0hyd2JHOWRFeDBGS1FyQW5zalpFRTdPWE8tcF9YaFhSYmRCTm1jWVZzZHZKSUlDbHdpMUZfZC14dmc5RUhWRmVYSHlvTjFJeG5XV2VwLUF3MGlHakNWWVHSAYQCQVVfeXFMTl9hTmRMS2RJUGdEdno2eXhXNlhlMV9qUTRiN01vblJXcThWTDZldDdIM1JLellmZ3pRT0x4TTJRWFY3Z0d0c1NVTFZPcWVETXJYeUZmUndqLVpjdDVDVG12dFBjd1NXcExhb1dnekR1UExtSVpkNXNpQldsQkR2Q3BweW1JSWZDV3lwcktwRTcwdGdBWEpXemt6YzF6RDdVdTA2cldHX2dJXzFJVTVqWXFMYnM2bkRNUXdrWTBVSlA4RjdJbTh2em1oOXcxWmo5TExEcWVENnBxUHFubFcwQVg2QWpVZVBpV2xZNHZ4SWdFYzZnNTQxOWdfX1ZWZ1I3cm5xbG0?oc=5",
+    "source": "O GLOBO",
+    "date": "2026-12-26T07:00:01.000Z"
+   },
    {
     "title": "De qual jogo histórico é esta escalação? 👀🇾🇪 Comente seu palpite e marque um são-paulino raiz! 👇",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nVndEaTJvbThnRXZfZ3ZsT25WYkRoSkJTOFc3U3h3NTJQdWdrYk1xQWdmZVZHT1pmRnhSUmcxSkx4NG1vZmNlTXAyXzh1R0tWVnc?oc=5",
     "source": "Instagram",
-    "date": "2026-12-26T01:11:13.000Z"
+    "date": "2026-12-26T05:36:43.000Z"
    },
    {
-    "title": "Onda de calor deve levar máximas a 41 °C em São Paulo",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVFBMUUVGQnFaSm5PLVo3UWlHZTRZTnFRVXdPRWhLVjVOMU16Mlh3YWx6WlowMlNRcTQzWU55ZDBDNmhfbXNjZ0s1Vk1RRXlPY183OVRoci1SODBlWnJtVnZ2VnJlYV94U2FqcjdESWxfX2lfb1E1UFBIZXFaaEN6RnN3dWF3ZnptQ0dNb21lQzNKVFJOdkk4?oc=5",
-    "source": "Canal Rural",
-    "date": "2026-12-26T01:04:00.000Z"
-   },
-   {
-    "title": "Leitora reclama de falta de medicamentos em UBS de São Paulo",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXBvQWV1MHNyLXF6djVKdU92Z3RYSFQzUngxX2N6VGxIYm9GenAyZEtmR2ZycWhCTkgwVEMzellqZE9sWHZwajJuVTVWdkU4b0lpM0NxeFRtdUhMQk1YYmMzTU94ekEycjNoM1ViamNQN2ZLRG1BWjFXZ21BNHBtLVhDRmxZbHc5WFdpc0F6dWZHSlplbU9fLVVpeVBvTGd1Nlc2R1lWTlRfTVhTa2NzT1FOQ0FtcTd0dTkzMQ?oc=5",
-    "source": "Estadão",
-    "date": "2026-12-26T01:03:29.000Z"
-   },
-   {
-    "title": "Edição de 25/12/2026",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWNld3NGNHZKQ1pVSU56Q3pDV21MMVctaDhwWjhXY3RxQ2JXVW15dXRTQ2R6b3hnckRaNk5PN2QwVk93emhGYUt0dEVEZVh4djBuN056emhTV2dJRmd6VENIbWZlc0dmakcwd0FWU1doN04zcEpHUkVoLWt6T0E4eXRCd9IBkgFBVV95cUxONzJ4RnQwTm05MjZJR01ISjRJRTRvTk1WTUM1aVNEeVVySzlLaC1od1ZvN0pRSkNkRTFHOTd1RWtLRlBLR0xEX0pQWWNpMEpqYi03eV9USjVFY2s2NUVXSzBOMTlKWUUwb1NETW5iZ0NvcnZfMmJwM1NTYnpCd2JnekJBa1ZzVUNZd3V0aW1MNVBYQQ?oc=5",
+    "title": "Previsão do tempo hoje para Vargem Grande Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde e à noite chove",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPNGdaUFVoSHE5enFJZTdYOXlvVHVrVURad1FpSlVseGpUU3dLX3I4RndmN3dNNlFhNk0wZW03WVdtcDRoc2R6TDVoRzA3eGZ4cEVUc0xsaDNRaG9HSHVQM0x4ckNGeGtwbUY5N3JrOVVYbXNxM05iZnVIT2g3ci1aLWlIS0VIN05EMVhDQ2k2Y0JyY21LMmdZblR2SWVFMEptYkpHdHFPcDJ4ck8wX0I1dUMxZXNzbHUzTWpoa1JjM3V3UW53OVNITmdKQ0FrR04td2RBLWllRnA4bkhUMDZBNlBzRUZHMUhTNlRqTmZwb0YtZUZzWnV2Y0psbjBBUkI5b25Xbm5mTU0tWGVkWjJ2WTNMQ2tUc1ZRTDFpY3RDY0FxaWltN0xaOEhqN2lmOXpITHMxeNIBwwJBVV95cUxOcHNibjNaWVJkX2NwZ0RqTlZaQjFYUENVMUFaN0p3ZEcxVTNzTjA1S2dtZXFLc29Wc09qSjBYTkFja2N1cU1PWlBFSDJnRC1CXzZiLTRVWnpsLWV3OG8zZy03d2dFcHVNNm1GTU80cXRua2JXLWFjSS11azJCbDhWUDRXQTZ0b3JMY29pOUt2SlNqNFI2UzVScFZNb0FHTVN1aklSVm5iQ3VOUUxNRGxybzg3eTN1ZUtUVVF1M0xDOXVzSkxjQU8yX2phSGozaU1aTlpDTC1NbUlhZWROV0I1SEN6S0xIX2hiN2xhSFpWajVab1l3NUlReEdqa3FJc2dZdkxoNTRNTERqYzRqUmlTeEVmR2pSWXUteGJHMTJKMEZZR2tyNkVmV2NHS1JvTzFLckNLS3dXY1FodUZYX2lHVjBBOA?oc=5",
     "source": "G1",
-    "date": "2026-12-26T00:55:06.000Z"
-   },
-   {
-    "title": "Queda de árvore de grande porte atinge dois carros e arrasta fios energizados na Zona Norte de SP",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOEhXdVVjNmNSaFhUcEdKbWFlS1FvWE5vSlBLVW5rQjhPYjFpZjJtS2VoY1J6WTlXTFdXYTJKQ3RUckJKUk9RUE9CVUFrWXVHYU1td2RjTHdMc25IWkQtcEhFVndHbW5qczBBUGdZWkpFcGVwWGZtMlI2aGpWUzBvMUhUZWZkRXJhWHRTUlV5ZTNGOGdFT0VCQWJZenYxTTVfbUt1SGhhSlMta3QxQXJiTEFHNHVBcXNVSm5EMk8zcnlaOTh2cS13NTFEOWloVFh0NE5nNWdtUjRvcGR3T2RnMkhYN2M4RGdWM1BhR9IB-wFBVV95cUxPeEVjaWZhYzNqZzdVV2ZYVEtXa3dyR2JhQjJfVmM0aHVDdWZHOUdac3hpWTBTM2E4eTRxT3EtY1Zkbk1aMlRqTGhJdlpfelV2alBKVEdsQ3I3OHBsQXJDT29ZUTdvZzIwX1NXcU5xb1hnWWlxdWE1UlpTeURTQ3lQdHVLNTZRRmhjRncweUs2V01Vd2hKSG5obTRZV2w1WV9XcGpKVUlfbGdYREVzd2JJcnJ0TlNqMmdGWXo1YVhxT0xPLXJRcWhxdWFDSWpMUmJlTEdZbTVSSk9TTEtYcy12Vl95MVEtdHNDeXhRMW5yUnR1dmVabkFLbXU4VQ?oc=5",
-    "source": "G1",
-    "date": "2026-12-26T00:51:40.000Z"
-   },
-   {
-    "title": "São Paulo registra o Natal mais quente da história com 36,6°C",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHJCSGxCQ0lJWVZYOC1uZTdUTnZRUVFyM0NnRGZ6dWtuRXlIZTY3UzBvUXFxVUlJbHRtaDV5LWhjUndVd1VFQWlfVkZqMVhfeG5TQ0RKYVg5QkVkRnozN3liYkc5WWJfT25ydVZhSFdzaGFxNE84dEJiS3Z5X0V0SDJsSnZjbzNWVm5JVGkyYnhWN3MyaHZyWTN1VkxiTm5aMDJ3X0ttUjZSMUtYdDJ5X2dkYllpclJwMTZR0gHAAUFVX3lxTE5CWDFLNVZXZGN1Wlp5dDAwSWdTa2QwenNMel92dVV3NTdKc2U2VHFHd2xCX1h5QXI5MVlGUFhaTTQ1QWtPcnkxMFdFRXRSYlQxRnhPRjNZOHBQY1NkOVhvQlRPOGNXZFFhcmk5VjRibEtQNThfYkYtbFdhcDlpcGt5OUxNTXdzTUpPeHdCWEUtR0lrNWYtMkhOeFc5WFd0U1ZqR0R6UXB6NHE5QS02c05VY3R1czRBOVhWQ1VlRnNtbw?oc=5",
-    "source": "Portal iG",
-    "date": "2026-12-26T00:51:00.000Z"
+    "date": "2026-12-26T05:06:37.000Z"
    }
   ],
   "rio": [
    {
-    "title": "Pesquisadores encontram árvore considerada extinta na Mata Atlântica",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlNRV2R6TXNMSURVLTkxLVZCaEd2VUFHT0hCSVkwVjhBYjRBM2RNeDlESmFXTVNOQWFjWDRfXzNmMVZsNmRGa2lydjlZOHVDNWtOeTZUa2xqQlNfdzBHaE1Xby1xT2NWSGlORy02WjZmRzByZjhIdlY1SnlibEVaR3c1VDh6SG5hRXdqb2lVWHNYSVVhR2twWGYwQ0ZxV2gzSTkxR0hoYWpvSHRPelNBRXNIaDZOYWVDNjFCTkJzZFBuWE4xUGQydTNB0gHYAUFVX3lxTE9iR1lyV29RV3VRd3FFY1RvU3dObnVqSHoxd0tGa0JkZklWNWhSX0RZcm95c1ZCb1pZQjRzVTJfaTVqN0VKRHFod0FGVzZOZW0xdjJmM01Tc1YxaVJrUVBpcDJNWmxySjhvNm4xclBRSmdENlZyTmZ2V2o5WTBWTVAyalJXazhURzROaktQSVVDOTBFTkcyNUpkNFFLdXViSElTS2dsOG4yMnpQR0VuVmV0VzRkeHRaM3pMZHFFZlFWeEN1T1hXVTdzSE42bUtDeFJZay1mNTBlSg?oc=5",
+    "title": "Lilmara Neto Oliveira ostenta no Rio de Janeiro enquanto franqueados sofrem prejuízo",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDBJMzNUVDlZSmhZTUNCVHp0OVcyTXVWNDdLLTc5Mk5KV2IyNVI0aWtmdUwtc0Rfd196OUh0YkxZcEJzVTVVNVZ3V0hRR2hSWThlaUhJRGEtZFVIUTJmLUEySF84VG51aml5b2ZIci1VWFhqTS1IRUhSa0hFcno1LUdsaG40M3VGSzhyT1RqeDRzV2JQNlZ6LTNiZGtsSy1ISzBLVUF1WndKTjhiT2I3LTRDU1dOSzRSeFNyRzFoYmw4Wkl5QjNr?oc=5",
+    "source": "Diário Goianiense",
+    "date": "2026-12-26T07:33:00.000Z"
+   },
+   {
+    "title": "Praias de Ipanema e Flamengo têm queda de balneabilidade",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlBnUXBOQzR0UVlQSGpZbEdMekZSNzh0UVFrSkthN0cyMFUxcWxYVFdGNWNCY1BZZnRlOE5kMTllV2czOEhBdHlQeXhzQVdnN1c4RTJSQzJkYWhLanJ4RjNOU3BJdUhVa2hsTmtyQ3J2eXhIdFJua1d1dGhYX2d1YjVzeXZMVFlVMXRob2hEaF9OamUwaFAwN01KTmhiRktTUkgzQjhTWjhvUTU3RHRR0gG-AUFVX3lxTE5qWkZnN212aWxGbmg2U0Qxa3BfS3BDQ2hLd3ZTRHRmQV9YNGhGdDN1M1dlVDN1NFBIV2tqbTV5V0o5dGVjMGJKRTd5WlRtNWlyRHJwVkpYNTNfWGczNUpYN0pGZkRHdjJrZXdvc1Z6S3E2NWhjRFowZl9uVVJrMkZWTDR5bWQ1WHNTNWI1X0RHcjRRYk4wM3BNODg3OXJ1SzRqelY4Sk8tRHJBV2RRQlFXdGhGWFhBSTVTb2NwRXc?oc=5",
+    "source": "O GLOBO",
+    "date": "2026-12-26T07:30:00.000Z"
+   },
+   {
+    "title": "Moradores do bairro Cidade de Deus, no Rio de Janeiro, protestam após morte de adolescente",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcGZubk1lNUEtVkc2R3E2OEFONkxJY3NJLXRyREtpYTdJUEVFbWVRSC1rakxEVkZfT3pEM2JqOHhSN1A0RDZURC1lVVotbzhkdWlDZUxoWFd0NVVobFNjYkJUeDg1dm1wWkJEZVFHOUcwRHBpZGo5VzZJV0RMcVBkS094UktQc3ZvZEV1MHlPTzNfdDUzWUFGQTBHVXYwSUticlU1eTBpdEU5VklzTVZmbmI4Q2pNVnlBVXlmU1ltd0doeHBoTUxITG1PUjNzc0xxMi0wcGNuRVQtSFVkWlB4dGpB0gHwAUFVX3lxTE1DbEJnaGxPUDU2NzRWSDRxVHlWd05oOWRQajV0WXNaMGRoOXZPcC1YbTZrUjRVdzFMRWhzbUFnT0M3cXpLbmQ3R0ZYWm9FYV9NUzR4ZDExWkN3RVRKQzlNRVpwLTZ4MFVNVXpnZ2w3SUNZbVk0TTc3a0ZBY0ZCS1JQWTRtUkVOdHFLTlZ3MjRlYkRvQlB6Smk4ZTRVbld4U05QXzEwT0dXY1NiWS1SdXpiNjRqZ1I2T2tVdk5YRFFOaFJJQVI3UGE5Tno3M0tYZEpMUXhyZXRENU1kMzZ4LUNVZjF4Ry1KVlQwUjVmNENGeA?oc=5",
     "source": "G1",
-    "date": "2026-12-26T00:57:52.000Z"
+    "date": "2026-12-26T07:11:25.000Z"
    },
    {
-    "title": "Descarrilamento e incêndio afetam circulação de trens no Rio",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVFNlVnBjdHd2M25sdTFWWkF1NG5DVUhhcDltMzJJV0dfTkhFV0lVVklBd3p0VVN5cTFvTW94ZkhDdkVySzlacWRCOXU0bk5xb01fVnQtOXFzY0pySUxUazRyM0gxVkF5Ymt0N2JwaVhSUXJYR1Z2b2JMN21SWXdrMDNIMXBqeExpQk1TUzFDeHpWZzJpdmJMSU5UY2xrckcwRFFKTlJTQVZmTG9YdVFXU3hLVWFXa3A4Rkk00gHAAUFVX3lxTE90U0NWc0xfaFJaSm5LYjJndGZkNVJicFBZWEdZTjFXbms3YXRMbmtXS0F6bUJIb2Q4RnB6dkdTOWt3N2VQcmpMSTRCdk81aVN6blBiYTZjSmNsX0pEQVQwX2tqM0hIbW54RFhDQjdJU2cyOXRZT1A3bjFydTVzMjlPX1lrcFg2N2s0cW5hZGJYSUplSGl6Tld0N0FTMkVyX2lwaGl0Wm44UmwwOHF2OUs2REhvVzBxTU1YR0pGZmpNeA?oc=5",
-    "source": "O Dia",
-    "date": "2026-12-26T00:09:44.000Z"
+    "title": "Previsão do tempo no Rio de Janeiro hoje: calor com máxima de 35°C",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JdWFvTjZmckdfWGNCSkoyeHYxQzROM3dwUlh3RVVqNlBfX0VxTmk5NkVnSXFRZFByM0Z5dmJjVHJFRldiTG5Tc1NHY3F1M1Jod2dmeXNBTzYxcFI3SVdpWkQ1a1pCUmtnd3E3bHMyalZLaGRNcjViV1NB?oc=5",
+    "source": "tmc.com.br",
+    "date": "2026-12-26T07:09:29.000Z"
    },
    {
-    "title": "Calor extremo amplia atendimentos de urgência em 31% no Rio",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSEIyUEhld2s2TTBzV05wQTl0ZTZIeU1rdHhaMkJCaDhtSHZUQ1Bpb3dYRFRvVldjQnRCQ0w3OFV5VVo0eWdUcnRPVU1CNEFDRmdrS2ZrMHdQSWpxRXJCMXVXQl9VLUhpMG83dXdWZU5ZY1dtemtuMC1jSjNZQnFXVkFKSFRMcnBaaGtPZ2RoN3A5NkRINlE?oc=5",
-    "source": "Brasil 247",
-    "date": "2026-12-25T23:54:13.000Z"
+    "title": "Termômetros nas alturas: Rio tem previsão de 41°C no último fim de semana do ano",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZ6SjA5VnZjc3ptbGw1YlpETGFabXZfc05pLVk1SzEyX3ZhN0VlSVhYRy13b21WVFhLNGxDbERMRk1CMlJWblFjeGxMUE5jblhXd1ZDa2NCVkkzWnNRLWVBblhuZjNqMUhZV2E1REdrLW5VV0tDaGdFM0dnSDJJSkNzN281c3dGYU9mb3R2eEpEalZaNkRHR2o3MENtdEswbl9VT015aGFkUUpjLWZURklLYnVvaTVReXh4LTNaQy1DWm1JUTBBOUZCMjZIVWPSAd4BQVVfeXFMT1dpZEVBM05JeDFEZ2oyUWF6dzBYXzJLS0Q3X19pVkp2YkZ2WkxNaFI0dUlRSDVmVjlQSTI5aktIcEpOMlR3Tnc3WGlQakw3RFFDcnNFM3hqRTdheWNwZUVRUTBCQVlnblJFYU5XU3ZoZzEtZ3hTUzNGWlpuMVdVd2tLLWpZak1aanR4V0xPWDhSZlB0Q2QwcnVJTGk3SXg2NFBmczhEZWNUTGtsTHQ0eW9RYkl1OHVmVG95OUxoeVljZXFNeG52WFNkLWFScGhUbmVXZGxnWTFhaEFQYjJ3?oc=5",
+    "source": "O GLOBO",
+    "date": "2026-12-26T07:00:01.000Z"
    },
    {
-    "title": "Museu apresenta histórias tradicionais de comunidades quilombolas",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2pUbHRLSzB3cEtRcjR0QTJ5QThNdXE2bGFadm9HYjRnTzU0REpWZ01SM0ZObldkWTdxWnpMNmM4enBKWlpwdVltT1VMVFMyUWdxMFlta24yV3ZmdHl1QXF1STdwT2JaMHhqMTFjdHZYbDAyaUhFTzFFRUo1Y1lqVXBZY1pjTS1TZ0hLbGhKSGoteGFhNHhqYlFINEdSUzlld2NjX2dOTmxObWNCTnd5TWpGdDZMbk5LUWc5aXJRU1docUlyR3NvOdIBzgFBVV95cUxNRWdYZENDcUphdk9fbmU1aTlCMk51Vm5WM3NUOGJ3bm50ZlJZNkJrTGRzSk4tcVFoRXl0Qk0zVVJ4NXBreE9ZNHVwVFg4U0ZUdmJEaXhTNHJNNHRTYjk4c0lPd0U4MWEtZ2ppanZSTU80bVdoVXJQUEpKMWFiSVVCZDliMlYycUszUVRFSlNycmpnYXJYY1FpUW9QOWN5TW1RXzBFSlY1M3FWOWk4QTNKd0xya0lobFVvWklCM3RGRld1eWhBZDVvLW5JVFE1QQ?oc=5",
-    "source": "O Dia",
-    "date": "2026-12-25T23:52:00.000Z"
-   },
-   {
-    "title": "Justiça determina que Light restabeleça energia de moradores do Rio em até 24h",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM0dCM2JkU1ZVdzRXY2kyNms0S181endld1lENmViTTBMSHpZTERvWldvUktLUEgxWENCWXRVMnd5VGtzRHZ3b0prVXZuRUJpS0pZTWRXZGtwWk0wamxqQ1l3c2ViT1d2VVV0T3dWekFybTlTWUVkX2h2X3lxXzVIcGI3ajB0TmZoVHRFQXlpSUxtQzZSblh2aGdNa2ZZdTYxeG5ETmNEb3JuWk1UMkpBQjdyS3JxZFdlaHNWeWhtMThaMGFuSHVCSUdrY1kwUDNMclFRT3FYa9IB5gFBVV95cUxOS1BlbzhMRXlLTEFQaXV3d3BObE50Rl85NFhjSWxNY0tFeFlnMHhLWFNUNm9hM2ZNVkNRbHNvT0RpanpMN0o5YWFNN1dLUElPcXc4Z2t5Zjg3anVqZDlDWU43ZG0xYm43T3dOeFJJbTgxNGVlN0lqajFVd2dFb0M5WHNXdEtfX09UN25UbjRnMlpwWEJvV01uMTdXUVh1RGJOUElwWXpyLVNobnZoNVpleUJUMERSMjNHbXRkUk5lbWZxZXA3eDdKT05nY3RLOUtqYXJ1UDd6TjB4bWR1eUR3OEZ5X1M0Zw?oc=5",
-    "source": "CBN",
-    "date": "2026-12-25T23:35:13.000Z"
-   },
-   {
-    "title": "Terceira suspeita de envolvimento na morte de travesti esquartejada é presa; quarta investigada segue foragida",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYm4yVUJvZmJDNGFjbFlFVDdlV3gtTlR1UlNFa3B4ZlB6Q1p3N2ZsOTlnVWxjQ2lBTi1CRTdSS0otZ3dxWURYWS1yY01hQjJsMFhGZzNBemVmTFZNV18yVy1xVFp6eVoxVzZjbG03MVNTZ2tkNXFpUE9kOTQwUmRPVVRfRDlFTXFMX1owVG1vV2duRzlNT19vXzFTcF9na0lLU3VnZTJFemI4VXFtTHdYR1BjQ3dmb3QyU2c2NjAwbkdERWRoM0hz0gHWAUFVX3lxTE0wZFpSUFFqbVdoMW1LMU5oNnpUM1pCRzVzY1MyRllsTW1NdU5tS19IUHI0SE9LZUp2SlZRM3QzQTE2N2NaX2w4YzZHcVVveGFzektSWmUtc1pYeUpQeHJaZG9vd3M4VXNMMVh0WThRWnBMVW8zdHZNelp6MTFYYy1FYUt3enc1dUh6aVNEUFhlNE5BNnVaSTJsZHByRk1zUUwxZ1ZHU0ZrSk8xY3pmQ2IzRDNpYnJLRUxKcGVmSm1UcWRHb2Y3MVp3ZjUxZjI5QlhhMkdRakE?oc=5",
-    "source": "G1",
-    "date": "2026-12-25T23:03:44.000Z"
+    "title": "O NATAL NA CASA DA LUANY É PURO SUCO DO RIO DE JANEIRO KKKKKKK",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRGFIY2FxZjFPbTR4U3dEZk1VRzg2eW1NanZScnZINGJsVm5STEVlY05WOUU1WnB4UG5mZ1dBZ0gzMDdYbmdaYU5pM2NjRkN5emozNjJPMzk5MHU3eUlsWnd2NWs5bzFlWnl4aDA4NXFCQzJUeENnRnBKMEFZYkhnZ3Q1NTQydUxyeDNoNVJOaGx2QWtPNVdoNzlKMWh3blEzT19jV2VaQ25teWtIYU1TSWtuNVB1MWFVeUhEdnVydFdNVlhkbG9kOEF2N09BaGR1RVJQTGg4eXBQNkptRE1WRDlQMXA?oc=5",
+    "source": "GZH",
+    "date": "2026-12-26T06:20:29.000Z"
    }
   ],
   "brasilia": [
    {
-    "title": "Lula prepara novo anúncio de ministros e governo pode chegar a 41 pastas",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN18zNnp1dUZGT0FnRDg4NFgwcDN4RVlzaFhiNHdyMjI0RFlrU3h1Q0pIVm4tTzhRVnl1OTFlRWFUaGZiblNUTzZsYkxQeF8tNENzbmUyZnd6MURjZUJ1ckFnaHNmak92QmJJa0N6Qi1oRThsR1hWcFNCcGFwTWx0ZmRRVVYzeV9ZeXRaTl91WTlJdjhEVGszWDgyMkIxdw?oc=5",
-    "source": "Transmissão Política",
-    "date": "2026-12-26T01:37:20.000Z"
+    "title": "Paraguay — Brasil: 38 bombeiros militares e equipamentos…",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM2dJTHo1U1pncndMSXRrR09JZ0hWOTIwUnh1Um1KT1ZoYVR3OEtRbDZtREJ5WENwSk80bUxTV0NRblNTZXdWd0M1OENubU5ONTViZ1JOUWRkaHEwRDJXckRqRENVMThaeWt1VjFRMHZDZW1LN3FwbE1pM1JTSzRNQUt0ZkJ0MG9GaC1HU1ZsNnVqMjJTM2hDUEh1ZXhDY0N2dFlPRlRmbGVQX19sZC1hZ1Y0SzlWZDhrZmVrbU5zbEk0RUx1UTVuM2NJVjd0SGJkcEYzM2h2U2xvMk1kNGlZclViVFVUZHN5bE5xZUw5T1JVZE10dmc?oc=5",
+    "source": "Prensa Mercosur",
+    "date": "2026-12-26T07:48:31.000Z"
    },
    {
-    "title": "É o feminismo do Lula: deu os ministérios sem grana para as mulheres, diz leitor",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVU9zTVNHUGhJMWpqeDIyWVQwWXFWOF90REZGUEE3UWVzaEFIcU9wemtfRWI5cjBsU0hFZjhfRG1XN1E2WkR6NHB0YVV0UmxUUndwSE5QZC0zNGJ2UzBTbVZYRy1KclVXcDJCV0lVbmNCZEdoMFhHcmhxeThDVnNHSWJiVl9CWWRKMEhqekFwZGNYdmI2ZDFGYVluaTg1NVFYbnJTd0Z5MkI0cWh1XzJtbnEybDd2cjEyQWxPbUJCOEdOWjlBMzY4YTRQckZ5ZGdnd2hZ?oc=5",
-    "source": "Folha de S.Paulo",
-    "date": "2026-12-26T01:35:00.000Z"
+    "title": "Governo Lula publica decreto com novo salário mínimo para 2027",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVJwcFJrbzBGckp3Vy1iTWpzbVdCSFpxTThHaGxfV2F4OHFLVENiVUxET01Jc3NwU0huYzFQUF85a3FtRlZRYmZ3Sk9lU2lfdGhFZXhETkVldW82bk1mMlpKOEQyYWlwTWV2SmJWUDVwY2cxcFlnT0JqOE9RSmxfRkZ4Q0ZGRDgyUm5fMW5aUUNUamU0OTRYTXVmVHg5RjMtMVdSdU1uNTNpZw?oc=5",
+    "source": "Leia Sempre Brasil",
+    "date": "2026-12-26T07:43:49.000Z"
    },
    {
-    "title": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeTgwNHI5VHVPZXpTODBTUkh5YVFuVzJGc3dxcW9yNFVCQ2Q1U3NGOXRwRXBxWFRNMFJ5bGVGeXFQMXM3QWZxSWMtbnRlYkg3UHdrbko1Ukt6V3hnOEVmd0VGUnY3MEhBZnFpaVliY2lQUDBXZ0t2V0NUS1VIODBaS2pMR2IxVGNwMl9hNjRYX2lYX3loWjV0ZTRUTTlEX2lETk03d1B2TjhMRXRvNDdSaFhOcG5vaWNjbUhrRUJ4VjRRZVc0ZldGRkwxajh2eVNOSWdQelp3?oc=5",
-    "source": "Estadão",
-    "date": "2026-12-26T00:48:19.000Z"
+    "title": "Novos ministros do Governo Lula 4 devem ser anunciados neste sábado, 26,",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMExON0wwMGJxN2MxOXQtZ2ROYXlmSVlxSDFQYWNqOU9NcXp0V1A1QXZDOFU4cHo4YV9GNHAyNzUweTQzX1R3dk9pal9ULVNLOE11bkRxZWJHd19CQUlNRkZ4dHZSMGlOZkl5c01OeGhSbEJCNmpNT2hUbHBuekxRM09tMVY5LWNmejZCVmREMzRzNXpaRzFpOEpUT2RHSVZ6TWZNMlFoZWg3UlBpbUFDeHBLSDY?oc=5",
+    "source": "Leia Sempre Brasil",
+    "date": "2026-12-26T07:38:13.000Z"
    },
    {
-    "title": "Governo fecha plano nacional contra calor extremo com meta até 2035 e foco em arborização",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWJqRWJGM09YUVl1dmt3UHltcHZQRVV0ekt1X1RzRW5zekdONGF1bkt2TWpzaEhsMXp1Z054a2R5dUlxTzN1endFSEwyeUZNamNOSDh2WUJPOEtrR1RCencwWkE1dEhmdEd3MWZka3B5WkxIX3JCbFNMYlhPSUVMUVg1OUZFS1owZ0xwNldGMmZPUVg0X3JndHg3RU5ub1dYaXpsUzljWHIxbTVBS0FmekJHOW5MU21HNWJyVw?oc=5",
-    "source": "MundoBA",
-    "date": "2026-12-26T00:30:00.000Z"
+    "title": "Saiba quem assume vagas de deputados e senadores que irão para ministérios",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXdWVDF6WkliWW5ETUl3Ym82WVBqTW9zallSMkJGWjRFUlBscXI2RkxmNTBLVE9SaG8yZXR4SXJoUzgwV2ZBNlhnd2REZGlKdjE2RXNnbmthcnFwQ2tlU21hdGMxRzUzcHRjb0RmcXh4YlIwTU1iR1Q3N25RVjlfMDdUVUlrZGNWakNaRGRKejhTMVFqN0xhdzZNc3pOd0RqQTRybC11a1hyUzAx?oc=5",
+    "source": "Metrópoles",
+    "date": "2026-12-26T07:30:00.000Z"
    },
    {
-    "title": "Brasil fecha compra de armamentos israelenses após saída de Netanyahu",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2VKejg3UVVkWUJIeV9VeDJDYXdZaTZGeGk0b2llUENlRThBdUxFTXRWTjBTMGpCanRueVJ6Ry01SEpiRjdqTTdMd28tQ1RVbHNmTjVoeTVuR2ZCeUVjdWFlcVhCU1B5aHVzOE9za2VXajZRZXJ5Ym9lRlh5UkpWTTJHZ0x6MU1RN0UxOFQ5WExnNlY0cGNxVWlPRno1UGlMZzZZ?oc=5",
-    "source": "Vero Notícias",
-    "date": "2026-12-25T23:43:00.000Z"
+    "title": "Posse de Lula tem mais de 25 chefes de Estado e de governo com presença confirmada",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2EweThLUGlIR010UV94cmhGR2o0OTBQdGlxVU1hSXliVW80b2c0RlQyZVhaTjBqN2F2RlM3UHdOYnREY3Z3TExpQnF1Z3dFTmcyM084SXBlcnQwXy1WNUpQTlJraFdCWGNuWmRmYnZMNWFmVnQ0YnpVbUNGMEotUDNBSHd1MElxR0RLQlQ4VGlEOWZTUDlIVEdfT2xPSVFNMWt4MkpJM1hZTXZwVk4zRE1ZenE?oc=5",
+    "source": "www.rdliberdade.com.br",
+    "date": "2026-12-26T06:03:51.000Z"
    },
    {
-    "title": "Futuro ministro da Fazenda escolhe economistas divergentes para reduzir atritos no governo",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWJlN001RzZfNW9qQ0k4OW54X2R5cmFLM1JvQk1KWjVyalZ0SjFfeDE2Rm41Vi1LbVlhN1JfUU5QcmZSeVM4bEg5SlRyVkh5emZmRlhwS0g0SVFRV1FZNlRKVF8xZXk2eTNjcUdYRjU3THczakQ2aWdQQXYzMURqV1VKT3ByNzZWTjhTZkJYZnBDb1dWcllXdXRHS3B2blY2NlJaZUdJcnpqZGxJZlFlcWZSYmlvM3Zqd3pIbXln?oc=5",
-    "source": "Rádio Pampa",
-    "date": "2026-12-25T23:31:57.000Z"
+    "title": "PT salta de 27% para 62,5% no 1º escalão do governo Lula",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU19PazJaWUJQV3FLUnZkbHRWdFdfNE1saDZRU0JvaU5tbkNqODhkZXo2azJwamVpWFdCNEhmYVJnekdfcllHWlR2S013blVmeUdURWtWcnBDR2NyWFBrTTFaSEsyeWZOeGdmUlg1QmxRUzEyNkNwVV9GUXR2NU93VUZoTUxEVGhsVGlDSmVxQW9iT1hNVGtZbGlnS21naUNBLVFLcHZyOWJnYUx0QnNPNTdn?oc=5",
+    "source": "TV Sim Brasil",
+    "date": "2026-12-26T05:09:54.000Z"
    }
   ],
   "buenos-aires": [
+   {
+    "title": "Uma vitória importante na luta antifascista",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqVVZsWGx3Q0xCLWVCZWhLREI0Z0pFMWE4VE5wd0xaRHI5NkJhR2w5aDhNWnR1amxYMmpiLVpEQXlFVUEtVmR0QlB1dkZsMFpnSWFnODNrdDRURG9VUjNIcU1tTkNzb3FJLUg1TDNWTnJFWjA?oc=5",
+    "source": "CADTM",
+    "date": "2026-12-26T01:16:54.000Z"
+   },
    {
     "title": "Confira seis grandes cidades da América Latina para explorar",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0pXR3NtN0FBZllONlVQNE4yTkJiRnJoV1NsMEVRcDVha0dFNFR0bGhyd21BZmtRcHVEdnFiN2tPdzhnOFlnS2s2RVJVZkJmZUpobm5XNXRDeWN6VExpcUNaeUYzckRmN0NRYVJqZEFfVTJhcDB3VFVzNVlwc0QxZTZFdDlDYkMwVmFQV296MEg?oc=5",
@@ -145,12 +151,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDA1Vi1rd3VpbUdqYW9IRVl2S0xhVUh5S0lFSFpNZGxuT1NMbWs2TTY4NHp4WFQ3NldWemxQaV9SNElOWUdMTEZ0cjZCVmxiZ3ZnMm5ETkR4bEJqazFWTC1HYWZYNDRWalk5MnFpaklocUFHdmgxRWxOdHlfaWdwVjZOTFB6UXA4UmlHMHBVNFlaN181TU5nZmllWlhyV0x4WWVfeGhTa1RPR1JFVEw2TnBfWlZSSllLOVZhOGYwalUzZ19TUVJVNG43QVdFV24zQzNEYlFuRFrSAd4BQVVfeXFMTWhkaHZZNm5nemNHMDlvdHZRejhkY0FoaUpwWHZGZ0xiYlVaQXBna0tXdFU0UnJHNmR5YzFqcDZnSkt1WE1wODhFWENuRGYwRHBnMGh3THg1WTNqR2pXT1NEVXRycHY1MUctWjVHU2NrSXk5OWVFcFlPM25EbVNTZDM4MkhIbDlGT3JGLWJaLWthMmhfUWlVbzBRcGhXYVVSdVFrMWZKNnZsU0Z6d21EMHZ0ZWEtc1U3WXRpRl9tcnRlc2pNSy1MWTE1cUd3aVdlM3l5dUNKeEtabzBmbmR3?oc=5",
     "source": "Jornal da Cidade Online",
     "date": "2026-12-25T13:19:00.000Z"
-   },
-   {
-    "title": "Veja quando será o próximo Major de CS2",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0tBOUdOdkxINXd1U19rT25ObjdtcmsxZHF4U2dVLXRZaTRIT2ZPVGxrSTFJZ2FqeUxibmZ5UmRlZ1N0QlQ1dG9YcHBlN2V6NVQtR0MyU0hyU1k3UTE3bGtCTlk0QVpDeGVDNjd4eVlLVVhEbDUyaWotaGZhem45RF9hdUs3Zw?oc=5",
-    "source": "Dust2",
-    "date": "2026-12-25T09:43:00.000Z"
    }
   ],
   "santiago": [
@@ -193,6 +193,12 @@
   ],
   "lima": [
    {
+    "title": "Avalanche de lama no Peru já mata 73 com resgate travado pela chuva",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQjBOZFpKS3pLYUJWQWpkNzhuSXNYRkdmakJqRDJlYTI3OWFPaW1GMnp2TlhIcVlXLWY0VG1SQzdhbTZhRnBBNVVaUkswQm9mY2ZRN0Fzeng4TnBUV3pkNV9ZQ1NKQmRZNkFGb25fdkEzYUszeS1fb3JFUmJBcXA5ZHc4MTJCVHR6NzlRQXN2d25IN25jVG81WU00cHBoZTRJc3M3RDM5UktLd9IBrwFBVV95cUxPSE9MWXVWNE5meTdqZ0ZrUVFUSU14QmlUY2d1enZYeXlNMER3YkZQN3U2aC1tTUxaZVZGaDVJZGJCSDRQZmJVb0xBM00zeGwtTnk4TXgtWXJQNUJGcU9KT3NWS1NER1hUTURkT0ZLRE1Ec0RyaVh2eFBta2VYUWdLdkxUSld4dUJxWTJvSnJKMFN1XzI4dURpZEc3bXdkWlRZQlFRQzNNME5ELWVyeUFz?oc=5",
+    "source": "O Cafezinho",
+    "date": "2026-12-26T02:40:00.000Z"
+   },
+   {
     "title": "Peru resgata 19.000 animais do tráfico ilegal e lança uma campanha de Natal: “Não compre um crime” para proteger e conservar a fauna",
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWl9YTzFIT0tkR2hxZWV5ZDk2WjNzdU5Da1VmaUdHeVBrNmhhcHdMbG9GQklqY2ZEY2ppS2I0UEFZWFQ2aFo4bVFiNzBKT3RwaE1fUlJQbnJLbWhhNV9wY2hVLW9kTjZkVTFLX2FkX3VKdFV0UUM4Y2toXzE2WDhPcUU4c0lzclo0VFBOd2N0ZUVvMUNZSFUwMWkwNmk0LV85RDdoZU5iMDZLUU5BTE12ZkRwWlNZMGpuTWZOTTBFRTM0TjViSjZvS1NxbmhxMTJwdjZuRzNUTFhvWjhKZG95QTIwLVJCSlBGSmEyc2RFX1R5bFB6aTZYdkhyb3h2emPSAYQCQVVfeXFMTldhV1B0MXJxRS1TNVI2dms3YnFSdl9HRXFPc0RqaGpYTllpS2NFX2dPVU9SQzdkQ3VaNHZGRG1iSHVNOGtha0tDbHBaLU5NX0ZiQy03NVZfbFlsdTE5VnlIY3p2U05vQlc4WEQxc0h0OXBnS0diSlJ6bTBSR0Z4Q1F5bWg5UDRuZXJEcmhOQXNkS0lRY1c0NWZTbHp5MktHSlNraTg5SjZieWdGMVZxNFVfdWp2NzlpWHFXODF6OTBxdllkczgzMUxITG8wSVVhNXhLbEdKenI5SWlQYlVqNEJXUG13aUhDd010cUF4NW4xT0xwTy1PQ3U3Yk5MQjJzWXJuc3Y?oc=5",
     "source": "Noticias Ambientales",
@@ -221,12 +227,6 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONHI0akVqNWlFRVhIV2V4MnhZN2FXMktmYk4xVzJWWG9HWEJJT1pGY2ROaV9jMU1NNHUxSjBTd21nMHprWjZxYTV0RS16STBIemtaV2c0V2RzdGVmZ000REtTQk9OajItRUZ5NzBYQ0w0U1ZHWVo4cUxXNUVGSVBleUt0SDJ1OXhJUEE?oc=5",
     "source": "Olympics",
     "date": "2026-12-25T18:33:00.000Z"
-   },
-   {
-    "title": "Técnico do Fluminense pode assumir o Alianza Lima? Imprensa peruana esclarece cenário",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GMXpmSnlOck1FUzQ3VldGcTcxYzdqeUw4ekxRbmtoaHJOWkJBNFE4ZVE2c3BXUm9qSVpN?oc=5",
-    "source": "Howl.link",
-    "date": "2026-12-25T15:33:25.000Z"
    }
   ],
   "bogota": [
@@ -255,24 +255,42 @@
     "date": "2026-12-25T10:35:51.000Z"
    },
    {
+    "title": "Galeria de Arquitetura sem arquitetos: artista mexicana reflete sobre a autoconstrução em Bogotá, Colômbia - 9",
+    "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPU0JGNEhRSFVzZW94MENTcnBCd0VJUVo2dVZFSmVQcmRPaFo2dDFoVTlERmFuam9PZl9NYk5xbXp1enFBZU9TV0RHc0h5QVRyU3hta1FGbzRtcFE3Q0NpcXFwRWQwTjJncTJ3X25oakN0VVRuR2lXaWxxNzVfTV9NV0ZoaDk5dklJMWFGU0E1Q0lvX3FLaHA5cGVBSWJ2eFp4N1Z5SWstVUFiMVoxaTJBN1Y2TFhjUGRaR1pudkw5bUZvb0FKRU1NZFZIbUlPMld2cGRQdXZiZGpsaGVoalQ0S0pjTlB5bk9taXNPSGJGMTZQZTUzOVpKRFo5M2lJUThZQ3BRMTVDQTREOFIxcU5HdmhDWlRWenRIZHVoRHlILUlIYmNqeTVIUDJTVWZfZm1LM1kxa3BpQVFmY2FvRnVxWVNGMzdQQ0lEblZ1ejhOa09HUnktZ3FlckZrc0dEMVlfY2xCYXFLb1kyWnFQbUow?oc=5",
+    "source": "ArchDaily",
+    "date": "2026-12-24T22:46:15.000Z"
+   },
+   {
     "title": "Estudante do Ifac participará de escola de verão de Física em São Paulo",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWRLVzgycF8yZFZ3Nl9sN2YwdXhTaVU3akZxcnhWUjQ5OGpLbmdVcVJmU19lWWUtZ0Zjam9kUnYwcnBhR3I5S3lvSUgyWVkzSS0welhCUFp4Qy1iWE9RNjdzcE5RWlZEbWRhcXR5VWU3ZGpHQXlTVEhSRnNPM29BUnA0a21GZEQ5RUxEYm8xUm9NSklOWjRjVkMyY2xES2ZCOWxfR0NkUHhid1VqbjVSZjk3dmdQUFE?oc=5",
     "source": "Agência Sertão",
     "date": "2026-12-24T19:08:00.000Z"
-   },
-   {
-    "title": "“Sou Matias e venci”: família enfeita carro para comemorar a vitória de seu cão golden e emociona motoristas em Bogotá",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdHR4Q3U3MnA1VWJJSVI5Nzl1RmlMVFo2a1V3b3JWQ19GZ2NUb3NHSldNTDlNWWRtN2U4T0VXYnZ0YXZDYkl1T0xZMEVWczJDMVlOeU1nVTR6dks2MnNGYVltNXJBUlZQdVBwTXFlY1dDcy1wX0ZvU2k5SE5Jeko1NGlzZE1idHBKd2RobUZrNXNXWmh2cThuZmFmYThDc1FPb2JVckJSUm03V1VrQlFwb015MnBITDJGU1BvRmU4clMtZzZkR0RWWmRlNWxmUUxQckExVU9DNUdlb3RjOTRFQ1B5bELSAeoBQVVfeXFMUDhTejVwMDZGSWJPVDBnV3hfUWtoZDFaVFd5aEpGdWhEQk1PbHZVNXlhdFUwNC1CYU1UYnV5aU5aNWhnbFBWdk9VX0V1MllzTllqUDVPdmlOZTlXVnlxN21DWWM4cElZM1NYY0dVQkJGRzNMb1g2NG9vNFFMVC0wcG1OU1FDckVnNUxsYnFsRm83RUdtVVQ2LVpwYXdpYWxtSC1fZmNxNFdPZjN0Z0JLYkNXUWpsZU1NRzAzRHoxSzhuZC1FR1NRbjlVYlZacWN6UGdmOUdXUnE5dFZtbF9pX3RMbDA3Q1JEakh3?oc=5",
-    "source": "Amo Meu Pet",
-    "date": "2026-12-24T17:51:00.000Z"
    }
   ],
   "cidade-mexico": [
+   {
+    "title": "Melhores do Ano 2026: celebração de Antonelli com Hamilton e Verstappen leva como melhor Cena",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHZKc1JDeFcwb0F0QWs3X283QVJkLS1jeEh3TTlPTV9wU1RTai14bHNuWlpIOGRNY0wxQUc1Um5nRHp3N2x4MkZzSnFkTFlYaVlJUURraF8xeG41RllobTJnSHNDOXItSVZUUTdOM3RRaGRfRnluaEtkcFdSMjg3OVpMZUNqdW9pMkZwS0hyNlZyNkFhbUtvMWFndVBhRFJhSWNFYnZCZkRSTzQ4dVVHVzUtUGYxQS1zNDhEMmJEMHBvUQ?oc=5",
+    "source": "Grande Prêmio",
+    "date": "2026-12-26T08:00:00.000Z"
+   },
+   {
+    "title": "Perspectivas 2027: Ameaça a Cuba ainda aponta rumos da América Latina sob a sombra de Trump",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcmx2bmJWSlhoN3FJSXdjWnIwaWkyS0wxb2oyY1JyQUNWNVZJdEtPWnM1VHlIeV9NYzFzQ1ZfYXR5Smo0VmdERlU2bWpJYWs0SWcwX1FNZGh3TVpNV2tkcWgzN2tPRHRBMVY0b2IzOGFtYXpQOWJQQnFyZ2VoOEZVQVVCZFUtUDdnUXJaekNsM2FYak8wTERENWc2RC15VHF4dUM5SmRucGlaR2NoRXFKRkMxamZCZ1liMnQzajNaT3VqSHIzQlZCR0lIN3doR1FtNHM0S0FlMVVCUGstbnBv0gHuAUFVX3lxTFB5MkMwUzNwWXZhcVo4ZGg3a2d2OU9CMkZRcUpPUjRZRF8taklaNElzR1VBX21Xb00wVktnaDBRRUxPQVlyTmlCZmdPbUphendYclpQRjNaOVkxZHhkVjh2am9uSTBWSHQwdjlsek5fRjB2dE1KX0VOQjlOdGVDYS1lakpPbFkyVWs2QkFnX05JRzViY3QxZXFKWUFYREx1bWZCaTdkaFVDN0dmWE54R2pkN1pZNVQ2WTd5ZFdRLWtjLUszckVuaUxnRFdYcjg4a29Gc3E4cDlTNi1qdGNCemtQTlJWSVpEOFlXYXlxLVE?oc=5",
+    "source": "O GLOBO",
+    "date": "2026-12-26T03:00:00.000Z"
+   },
    {
     "title": "Levada pelo pai no dia em que fez 5 anos, escritora mexicana contou a própria história em livro que virou série na Netflix",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEVxMm5SeHRPOXhmbHNzU0lhSGxQY2tJVEdBTzhaMWpTeHdienpkQ2ZCR1JoWUJNVjU4MmFmUl96aGs4d2pDSm9fVWdWR3pROGpkTGVsNm9ZODJCRkRIWWJtUVBhc2FEaWU3cDJEV0ZRVWNuanZDZ1R1WldobXBScWFzelFscV9ybXc?oc=5",
     "source": "Revista Bula",
     "date": "2026-12-26T01:53:16.000Z"
+   },
+   {
+    "title": "Confira seis grandes cidades da América Latina para explorar",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0pXR3NtN0FBZllONlVQNE4yTkJiRnJoV1NsMEVRcDVha0dFNFR0bGhyd21BZmtRcHVEdnFiN2tPdzhnOFlnS2s2RVJVZkJmZUpobm5XNXRDeWN6VExpcUNaeUYzckRmN0NRYVJqZEFfVTJhcDB3VFVzNVlwc0QxZTZFdDlDYkMwVmFQV296MEg?oc=5",
+    "source": "Folha do ABC",
+    "date": "2026-12-26T00:15:43.000Z"
    },
    {
     "title": "Festival único de escultura em nabo no México",
@@ -285,27 +303,33 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZkYxbnRmbEZHSDZ0Z2JyWVBwZkF6ZlVub0RUZHN3aWRLWUttc2lHV2swV1ViMTIyWlBiRXMyNTIxdnpaLXozTVM0VzVYOEZ6N1AtZlR6anVFM1ZNYWc4LURWdjdvMlMyd1lXNw?oc=5",
     "source": "F1ingenerale",
     "date": "2026-12-25T19:14:20.000Z"
-   },
-   {
-    "title": "Sismo fraco de magnitude 2.1 - 10.2 km a oeste de Mexico City, Cidade do México, México em 25 dez 2026 às 09:23 (Hora de Mexico_City)",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTC1vS1JPWXloOWVZNGZ3Mzh6SzJJbVlreS1lNGE1bmJuOVJiLWpWZTRjQlpaeXlrYjVLbUlpb3FFVmY0SEJMMFBWb2RJZ05sNWVIZ0JvOHhKOTFzOFFJWWZWZ3Q4QkRtc0tRTTdzc3c4dkxoNFRfemJCSnRZWnNuMy1LVDNFSXZRYUFsekw2UnhRNkFQX2JBbG96ZkRkSHRiaFVtQXltWW1NeURLak5TZ0E0VkVQNWl3cUdKN1liM0k1RlBob0d2clgyWEc?oc=5",
-    "source": "Volcano Discovery",
-    "date": "2026-12-25T17:23:56.000Z"
-   },
-   {
-    "title": "Omnium Gatherum, nome histórico do death metal melódico finlandês, estreia no Brasil em 2027",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa0l3OHdQOHlRX0JuVTJYdGZWTFhhUFNNU185bXd6bTd4VHRYOENkYks1UVR1RWhFVDNGSE9vV1hrN2h2VTZNMDg5TERkRV9BLTFpeF83cjZVclZMM2x1Z1NGZ2QzQXhINmN4U000WHhiNC1jTDJjM1pFcENBdlZuWGNqMGFONjg4WUVyOXpDZ3dMWVJiRk5nYnEyRXpvTk5iT3hxYml6Q1p4NzdwcmlRcTV5eDZZWnk1ajNaU1ktcw?oc=5",
-    "source": "onstage.mus.br",
-    "date": "2026-12-25T15:52:18.000Z"
-   },
-   {
-    "title": "EMBRAER ENTREGA AVIÃO À COMPANHIA AÉREA MEXICANA NA VÉSPERA DE NATAL",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3ZOOWxrTGtyajhYQnBYbURfQ1ZWNk15U2RvTmplRjdFVktxb1ljTlVHVS1kRjRVLWNCdmNSYTNDWEVyRTJBSFZEbzQ4LXI5aFFzZENJcU1IVUd5Q3RXVkVqLUprZjJCZXBmNWJzU2w4ZVctVWxmY0pCemVqVDJvZ3dNTWNXQWJ3YmJrckt3NENCWHF5LWp5cXNBM1BWN0U?oc=5",
-    "source": "Portal AquiVale",
-    "date": "2026-12-25T15:15:00.000Z"
    }
   ],
   "nova-york": [
+   {
+    "title": "Ingresso do Met em Nova York e visita de uma ou duas horas",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlM1LV9vSkZleWIySlMybUJkZEdrV09FZGFMWjBIRXg2b0RCVHktQnBMaC1jOGlaYnNKaHl2MDlCX2JEQkQzcmlnTVRIajNGZHR1TUVHckNadXlLSW9SMnVaVkFxNTh5YkxKQWVtYzdaRmx2NmU1WEtQa3VOdUluRmw0Y2poeXNqeUkydDNlaGc?oc=5",
+    "source": "deeparrival.com",
+    "date": "2026-12-26T07:28:15.000Z"
+   },
+   {
+    "title": "Mamdani começa transformação de Nova York em 1º ano como prefeito - 25/12/2026 - Mundo",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMDBocWVGa0VIZlZsRmhoZHFvOWV2Z1BjUENObjVIMzh6ZVlhRUtZUFFtNHR5b3NUQzJmOUd4NlFMQUJDMTg1NlNPN01IdzlmZ1dGQ0kxZVdVd0NtNjBzZnFXTTQ2b2wxcVBPbXdXek13OVl6MzdWYmcyYm5pYUZIVlk0cGM5U2NoSVY4T3V3SW5YQjJjREJlQXBVS1BfNnVVSXFLN01pcUFQZXhITTNOVmZ3R0hwZw?oc=5",
+    "source": "Folha de S.Paulo",
+    "date": "2026-12-26T02:00:00.000Z"
+   },
+   {
+    "title": "Prefeito de Nova York cita judeus de Recife em plano de combate ao antissemitismo",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGFUZ25lQzhqUFo4Yk4wV21LTHVnTmNlWW9tcXU3NXpmVC1PeWxUWWE1NDkxclZaYzRFbF9tTkUwTm40c3E3a3VuNEhiM3FFaTlQNnlqSnMtWThPYkttQnQzM2p3QzhIZGZuMU9MRXl6alBQc0ZNUE40S18yRTI2T25UYzdvWVNFR3Fia1hDbl9HUXNoS21POXZXbXJxRzRRSV9KQnppaTZlWkFYNUpCUmxzUmJrSkFsc1pHZXB2UEZ5UEMx?oc=5",
+    "source": "Portal Revista Kdea 360",
+    "date": "2026-12-26T02:00:00.000Z"
+   },
+   {
+    "title": "Mamdani começa transformação de Nova York em 1º ano como prefeito",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSm0weDZWRGo2R2FEdGhfNVZzcHctS2JwTGVyaUk4aURidDA2TmhLVmc1SjdGWHVuZWVqQ21IQXV6ejRUQWdvTDNOam9hT0hnVUs4UVd3T0FUNUh3d1ppZHRrd2M1dGZza21oSjhaX201QnJkckZoU3hpMXdndExFZkhCZ2k2V2pHTlc0cEF3TDZtcl9qdV9vSTlrdmF2aU94c09WbjNmdDdRSWRQSnc?oc=5",
+    "source": "Portal Revista Kdea 360",
+    "date": "2026-12-26T02:00:00.000Z"
+   },
    {
     "title": "ÁRVORES DE NATAL 🎄 Nova York, Roma, Washington e Vaticano têm celebrações marcadas por histórias e decorações especiais em suas árvores natalinas; confira⁣ ⁣ 📲 Quer saber mais detalhes das celebrações natalinas pelo mundo? Leia mais no #Li",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfM1o2UTJURzZNWklPSTBqZFhVaHdfNkJBRjFleXEwNkdUSlpqT3M3TlhhUHc3UFFpX2Rva0pqNThXbkpFT0Zjb3pvTEhmcVhSc0E?oc=5",
@@ -313,41 +337,23 @@
     "date": "2026-12-25T23:45:11.000Z"
    },
    {
-    "title": "Aldeia portuguesa com apenas um habitante desperta atenção do New York Times",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2I0YlJUak0wUlFLVmRiZDFUOTh0WmxvdVdCRjNXMTgxd01JaEZ4N2ZnRlpzckNzTTZGV2J4QTR6aFlzRnFVM3F6TVRPQTFQcTFKZG1KcWdHMGlHQVV1QlpXdXZFSXZBYm52RFM4a0FFMG9hcUotZnRpQzJLMjBVNUFCWEl4VFdnRENtQ0E1dGpTYXRHVUh4Vl9yTQ?oc=5",
-    "source": "BOM DIA - Portugal no Mundo",
-    "date": "2026-12-25T23:07:17.000Z"
-   },
-   {
     "title": "Wembanyama brilha, faz 41 pontos e comanda vitória dos Spurs sobre os Knicks no Natal",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeW5nNTBXWnppTzNRdnd6aVgzNjNkTjZyci16WEdwSmQ0aXRZNUk0TWlWRmN4cG5LZTZlVU9YVzVJZWhrTThWRUtzQ2hhWFdJWTM0eVp1amFkaGh5QW9RbFNuZGkwMjVwdWRiemMyV0tIR0ZtcTZpN05zMTd4OWxGUC0zY2E1bG0xZGtfZ3NiWGhxMlFUM24wZjVNSGdOcUdUS2FuVTJmQ1lPSEZ1NEZKQUYtQk9Rdm1iRk9HbU52dE5jSWJxV1dMT3ZVNWFjQkpm?oc=5",
     "source": "Rádio Itatiaia",
     "date": "2026-12-25T22:22:32.000Z"
-   },
-   {
-    "title": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWo5QTlwNE9RU1VQV1F3N1k3LW9tWm1MU2hrTFV1LXZMSmRRWmdsSVRBWmZzcHhqQXdZNi1xR3o5SDMxdXozVDMwQ01XZXZpVUx3RHRzekVuSnZoak5OYUl6WlhqSFNkVnZ3cncwaWl6YkluZkIyVFY0X0ZWRm5rZEVtNjRaanhadUxjeDRBU20xaEI5TmFvVVpBbXZ1WXdEbDNXdWNtT2RXVGJ0SW5fVWFJbllUM295UUlYLTJYUExvZktMZl9HTk9MS1JuLTN0?oc=5",
-    "source": "O POVO",
-    "date": "2026-12-25T22:20:00.000Z"
-   },
-   {
-    "title": "Tempestade de Natal bate recordes de chuva em Nova York e provoca alerta para ondas de até 6 metros",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazJNdFhfSzRBRk5keUs0RmI5aDRBSTFNWGFIMkxvcWFZX2lYTU5IWXlBNUluQmsxSnpZY1QzOTRrMHlWUlZCSmo5a1VNcWJCRHB4MWJPVHdnbFRYcEZWU3hSbDNkUndHM2ZnTmg1TlB2OVVGd1FpbnNrLURiY1B5VEIzVHVyak42eU5rUFZpMER4QkdjdEZwRnZoTmFnQjQyX2Z6Z2hxdXpldXAtRlViSzZDcFEwNExRR0g3THJodWhmcmZUWkM4MG50Y2RZOFU?oc=5",
-    "source": "Pernambuco Notícias",
-    "date": "2026-12-25T21:37:42.000Z"
-   },
-   {
-    "title": "NBA: espetáculo de Wembanyama dita triunfo dos Spurs em Nova Iorque",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3dZLTlsRnNkRjRyWkpmUzNBdDBTekJXUGxoRTd3ZGpleHpTLUx1THp2WXpiUm5fXzZqbjRrMWpJRElpNlFyWThHaC1zUzdlaDNpbXJJX0JfNkVabU80aHhXa1JUak9WTm5FeHByaUowZUxfeXJnTW5Ra1ZOZzZQQzJDbHlCVUM1eWcxT3hKSWhSa1lqeTFiZzJadlV5bDBqS0VOVnUtLURPRUhfZzk4NG9BbmpmS00?oc=5",
-    "source": "A Bola",
-    "date": "2026-12-25T21:33:00.000Z"
    }
   ],
   "washington": [
    {
+    "title": "O Ministro das Relações Exteriores, Lavrov, comenta os desdobramentos nas relações entre Rússia e Estados Unidos.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc01GTFFieHRpSkVrRGU0Vy1kd0Q5c2RZakFrZms0YkwtaUwxR192WHkyeVcwOUhHVXpRa2NNOUNtQXQza29zNzNfTjNwaHRoR1pjTjhZTTdZR1owRjRDVjVaRWdMX0tYbHcwYlJvUl9hRjBweERMNjI0TTYydVZhX1lsM0g4Q1FwYVEyTW5Sc29zQmw3VWs3YTFvb2F4dw?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-26T02:58:15.000Z"
+   },
+   {
     "title": "Apoiadores da IA ​​de código aberto planejam que Washington se oponha às verificações de identidade dos modelos",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcGNuNUltRGhjSHFBbVdHaEt5UkxCdmlOcFplS3RDSzhKaERsbElRMEFBc1F2QXdrRzdCTHE4RGFKVXRYbUZhd2tUSHVTRzBpajdPRkdhRFV5N0NlVmZCU1NWWnVhazlJNW9Oc3A2ODEyNTIwM0djVi1pOTZvYzF1UV9WcXpxQnphSVphbW1YbEt6cUxwdERJRVlNMGcxWEhwWHZLb21PSTZZME53QlFpRU1tWXZJUXFpMGtKZ2ZVdENfcWpTWVNWZE9EZ3pPOVlBWWVGb2ZhRjhLZE1ndG51U0VkcXhQS1pTQjRrSV9n?oc=5",
-    "source": "www.segundabase.com.br",
+    "source": "Segunda Base",
     "date": "2026-12-26T00:10:44.000Z"
    },
    {
@@ -355,12 +361,6 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlZuVW94ZlRvVXlreW12eEh4NXVUY200WlNSbENORUZsdDVvSHNuU2RXaHEtdDlyUFA1VmFBVlVuTE1fSG9PUDN1ZXRpUmxObEQ4LXlFdzRTRlJSSm0ta3FMNUVqaE9PM2RtdVZwYV9XOTkxUjlVWjFuX3c5eUw0aFY1WWlrWm9KM1FGRHRLUW05bG91WXpuZFhkbEloNFJwaTg0?oc=5",
     "source": "Site GLP4",
     "date": "2026-12-25T23:57:56.000Z"
-   },
-   {
-    "title": "Japão aumenta verba militar e pagará recorde de US$ 10,25 bi para tropas dos EUA",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3luMWYzdEpzYU1iY1MxdjBjaFlIbk81T1lVVGY1Zll3STBpTFFseWthdU5IZnU1UUtvTXZZWGZHVTF5UElEX0pRcVhMbGQ0V3Y4clA5dHItdFgxLVB1U040S3RFSFZEcWJmS2lER09YbldoOF9ySElwWXZsT3BIZlE2OWVJblNxcUpna3dJU0RTYVI1aFBoMHpFNVN2ZEFTLWFGajZXc0dTUEJOM3ZFUg?oc=5",
-    "source": "Brasil 247",
-    "date": "2026-12-25T22:24:49.000Z"
    },
    {
     "title": "O “rapaz das meias” já distribuiu 20 mil artigos de Inverno pelos sem-abrigo no Kentucky",
@@ -383,6 +383,24 @@
   ],
   "chicago": [
    {
+    "title": "Prognóstico Chicago Bulls - Detroit Pistons (NBA)",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcnpFY0NFOEU5NWJCNWZGSTlQMDc0X1VCUXh4R0ozSmtpSmtpRWptUmJCNHA1N2lUZHl4Qm84NVV3b2FCdGU4LUJRVTZRUDJ2MGtvcjRIVms0UjhyRnllZnF6d1dEQUhMeVRhNVl0cDhjbjdRNWN1UTFISkVqTEd5dk9RR2U?oc=5",
+    "source": "SportyTrader Portugal",
+    "date": "2026-12-26T06:50:00.000Z"
+   },
+   {
+    "title": "Chicago Bulls x Detroit Pistons: palpite e prévia, NBA, 26 de dez. de 2026",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkZINDRZMkZacXJlZFVIR0pvWERqY0ZJZ3BYUFBPX1ZHWGZOR1NnNUh0dy1rOHQwMVN6ZlJVTWFuc1BZQ28zU3VaNTk3cXpSZG4zMVRfYWQ0OXZmLVJmT2VUZExyYlhwQV80OHFFT2RxMHFXaUVHaVdrTzBZb0RyeFdwMF9TdWh4MXVyQmk4cXFIXzg?oc=5",
+    "source": "The Playoffs",
+    "date": "2026-12-26T06:20:43.000Z"
+   },
+   {
+    "title": "Packers e Bears reeditam rivalidade no Natal com Parsons de volta e Simmons nos Bears",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FcUNpTVpjV2JXT2RMZVA0TFV0T2xydnZYNVVORmdRY2dvRFRETERlNUMzYWxSZFNhMm4xcENCX193SnZBOUotMkhieWpJdkU?oc=5",
+    "source": "懂球帝",
+    "date": "2026-12-26T02:25:28.000Z"
+   },
+   {
     "title": "49ers têm 97,1% de chance de ser nº 1 da NFC e precisam de três resultados na Semana 16",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93VWRKUmEwem5ieVdSN3pqN3ZjeWNGLTBwdWI5cTVGcmowazFBWlNEb1gwSEFwUmFXN1dyenBINXhuMHY0TUt5NUVjaUFMMTA?oc=5",
     "source": "懂球帝",
@@ -399,65 +417,53 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGhrYm13ajJRV2ZKc09aN1hjV0RzcDNualZOeVRNWDJ5ZlBhRG5WeEhFSjdwTl9ETURKYjZ4cGVmeEZXZ0xyZTBKbFFtaEk3VG1qNzlTd1diRThEdF9zS1ZXTzJwT0dCSHo1eVdxaFFUZC01WnRMMkpMYThyN0hCVU5VcTgxMUNnYkE?oc=5",
     "source": "www.guairanews.com",
     "date": "2026-12-25T23:30:54.000Z"
-   },
-   {
-    "title": "Bears seguram Packers, vencem e garantem vaga nos playoffs",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zVjU0NW5qSTZ0TjRfWGRsQmpUVlpydHkxZXZOekFsemxXemJYYi1ucy12dHN3N1JiMjYxRlRlaDlHTjNwMEhoU1p1Z3ozYVJZMlRIU09pRjJ1TFNkeWZBTms2Z2hyNk54eVVZalJ0Zw?oc=5",
-    "source": "Playmaker Brasil",
-    "date": "2026-12-25T22:28:22.000Z"
-   },
-   {
-    "title": "Bears vencem Packers no Natal e eliminam Green Bay; Lions também avançam aos playoffs",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcGU3YnhqMHVNcDZLeU5jbmtfRnUxQUpCa1RRQUlvMHpWVlpIRWdaMFl5UWZTaDhxNUdTbGJwZHg5UHl1T1dWQ2pDcEIwczJQNjBfRjJITVJVVnJDMG1JSkx0TE1XdGNFSHFBYzYtRHdvQnY3dEd0a3FuRTdkNkM1cGFTZjVNVWhWNkNoNDhwSUp0UzNDUDhPcEhWMEU2dVEyTjB0NnlaVS1qc0xFYVR5eGt3U09icnEwdXFvNEFFYWJ3TkRLNlE?oc=5",
-    "source": "bra1.com.br",
-    "date": "2026-12-25T22:04:00.000Z"
-   },
-   {
-    "title": "D’Andre Swift marca dois touchdowns e Bears vencem Packers por 21-19",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGFQdTdKNkxGMHBQd3JnNG5wc0Nxdmg3TmJwcno4TThBSFdYbHJHTkpPTFJTVHN1SF8zOGt3NEgtUjcxSjV5WE5FN1NUdXdpZFBqaW5Fc2E2eFRsOS0tSGpad0RnYzh3Rjloa29lVXBLQ0kySjhNcG8zZjRQQTFhWnQzM0MtTWluSEU5eWExTThkOHAwNmhwWE9wTy1NRTNNVUpr?oc=5",
-    "source": "Sofascore",
-    "date": "2026-12-25T21:47:00.000Z"
    }
   ],
   "los-angeles": [
    {
-    "title": "Reaves imita simulação de LeBron em Lakers x Sixers: 'Não acreditei na marcação'",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeF96UXYydmxSdC1GNGFld3htRGt5WGJQMGJUeWgyck1DTkZOb2U3OG04dlREdWs1OUtuLXlwVEJtUWhXdjFyakRXanJtalU?oc=5",
-    "source": "懂球帝",
-    "date": "2026-12-26T01:40:12.000Z"
+    "title": "“Bozoma Saint John retorna a Los Angeles, mas ‘não é o mesmo’ após a queda de três andares” .",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQakVPRnR3emItWjFLWU9wZFFYckExTDYxRFQyVGF3MVlYSGVhYy0xMEJreFFpalhxTDV3SGlIR2FFeG9BY04wZUpDbzJFT3k3VVlFT0xiTTIzVEZraGRYSnpvWVc1NmU3QkNWa0FUN2NJcXZRVWJXSDBHRnQzMlNMNDVialh3WTdGLXBJMUJyS1RVLW8wWVUwdm01M2FWZldsNnFoQVpoZXQ4ck9kYWhXQXIxaWRaUG9mLS1Pa3cxNjRWVjE3SzZ2WFY4UU1hcmRsWm8wRA?oc=5",
+    "source": "Segunda Base",
+    "date": "2026-12-26T06:00:38.000Z"
    },
    {
-    "title": "LeBron James faz 24 pontos e 12 rebotes em retorno a Los Angeles; 76ers batem Lakers por 126 a 104",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DMThfZnJhTDNLcXpROHh4SEF3RXNDbUpaMlExUW1GbWlOZjI1bGk4RzFUbnZualMwSTVOLUhxMjQzOWthX2Nab19rSEJ0Nmc?oc=5",
-    "source": "懂球帝",
-    "date": "2026-12-26T01:26:05.000Z"
+    "title": "NFL: Seattle Seahawks vence Los Angeles Rams com forte jogo terrestre",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZHQ4R2pGV3FhV3pnVm1Oa1JrS1lZaHgzenJnTlM3ZGZaUVZfd29CUHA3X0NFWXgwTnhSOFpqTll4NE1oTFNBWDNYYk1zNmtUenlJTUpHdkI1cnpwT010RUFlbHJfUUxLbWU1RW5XbVdRWDZyT29zWmNod20teUcxZlJaMTNDVlpERDE3YTUzS1pscHotVTdjZmZ2b3NHcTB1VkxHX1lsbnFGVVpoSjFxMA?oc=5",
+    "source": "Revista PLACAR",
+    "date": "2026-12-26T04:31:36.000Z"
    },
    {
-    "title": "LeBron James enfrenta o filho em rodada de Natal e faz história na NBA",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWZzX3VqZHUtOXM4V3E2LUwwM2ROLTI4UTV3ZUlkdjJ6X1lpQWR1a3BXZEJhcDB5dmVjLTZaVXk1U2I5U0hTcW5qb1VsZmRzYnVlUmtvckpIV3JjbjNsemRhN2JkZ0dXM2JfM0pkQm1KVE5lUEk3R2Q0ZU5mNlRUR3FObGljdVVYN3FLVmV6TlEyTnJmR3N3aHJJaUd0QlFnS3NSLU44MHJPUkh4YzZhSDNSelBzQ216SVludFln?oc=5",
-    "source": "Rádio Itatiaia",
-    "date": "2026-12-26T01:25:04.000Z"
-   },
-   {
-    "title": "LeBron brilha no reencontro com Lakers, e 76ers vencem jogaço na rodada de Natal da NBA",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkZCa1lBV1ZLbGVUMzczZHhJMld6TU1vN0RtcGJWTWNWTmV1VzVHYzcxb3Zrb1NoMWdRZGU0Mjgyck9xcGxhU3JRU0hhLW9oeXFoaVBxT29nT192WVBkZjJGQzJmUmFSeldXMHhiYVlSUE9tb2Q4WkxUV1hlTU03SEtSdWJkaG5XQV8tcl9TSE5lbTJIVXYyeEQ5S1Y1Um5CMEtLNzF0NVlxVUV5VzFZUGxB?oc=5",
-    "source": "ESPN Brasil",
-    "date": "2026-12-26T01:17:22.000Z"
-   },
-   {
-    "title": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0NFdl9TV2RIYmdoVVV4d2lPVWxJTWREa2xKdXN2aVpTM0xkUnNaZzEzdjl4bjVNWlotZ0VzSXdRT3BCaTB6OG5tMkdHbWQ0Sm9aRWh2dG8zMTVfTjRveUoxMlJEbDZkaFZHb2Q3UTJOMFgwNm5hMmdkMWgwVmFVMmpPZmFaMWtseDlZdGNUZEZEcjdxQnphMkxyQlpDbHhHRFZ3QzM2d2RkMHd4VmtTRUJKNTctWTBhMlhyaVZGXy1KcHU0WlB2Ukl1eUd5aVlwNXFWeUh1YzHSAecBQVVfeXFMT0pMN1pWeTZUUTh3Qk1rb0YxVE9zQUVhWHltalNnMnEyYnVzNzZvakxoU3JRYk1zWWhLeGJPMkU4bnQwSjhrVEpId1dQWDFDdVhVSGNjMS1hUGFiQnJpeDVpRmd3VWNNUTlONTdMRnRyd2laeUR3TGIzVWR1OFpWeGdmVko3N0I3X1BENmkyc2xndFdPN0VVNkdhTndpRlpSd2VUaVdIdnkxNElreWNWMWx4d0ZkdjBHXzd4di1XOUJzMzlOazl6eFVic3ptQnBMaG53a1ZnWDk1a1NIWG1mVGoxR1liaEpn?oc=5",
-    "source": "ge",
-    "date": "2026-12-26T01:16:26.000Z"
-   },
-   {
-    "title": "Los Angeles Rams x Seattle Seahawks hoje às 22h15: onde assistir ao vivo à NFL no Natal",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeU9jSWFtaGZpcVVyODdyZHhyLXdBY0huQjVqTTgwY2owLWUyajV4N2NWNEoxejNNcWJQTGx5Mmw5N01ZU3R6X0d3c09ReWFKQVBIeS0xekxqRVgzamJYaVZ4dnBaOGg4dWdfOWpDTGh5SzdEaHgtUXc0WVJJSFlyTTZzWWMzVkZNd1JKWjNzTHNBRThKdnFmVA?oc=5",
+    "title": "Seattle Seahawks 20 x 13 Los Angeles Rams: resultado do jogo de Natal da NFL",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNm9oRVRYajcteEtzTHlNV0p4QU9jRmx3X0Y2WHA3WlZqbmxHajlfejVpSmlXcXBHY1JSMXVGMFVLUzNLQV9Talg0anZ0WV9iekZ0MkZIeWpWMjY5dklqTlhBbkhyUW5xbGVYUWgyb0NHQ1ozYUtXN2R3TnF4NktRWTM4MTQwenFoVngtMmVDU1BjZUE?oc=5",
     "source": "Imprensa 24h",
-    "date": "2026-12-26T01:12:34.000Z"
+    "date": "2026-12-26T04:25:18.000Z"
+   },
+   {
+    "title": "GTA VI vence o prêmio de jogo do ano no Game Awards; veja lista dos ganhadores",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEJ2RE93SzBrMmxxS25ZQkh0UFJIZzFUWFBBYmozeHJDOEQwVklUMTRqNGhpWkR0QjctOGVoQmZGY1NNQXJPbV9NSlNkNUVYRkJ5RFlEWHNGRFRJVU53U2loTWxsa3VuMy1fOTZFZVZ6dnpmeXJWc3JMNEFLdG94b05VM2NsMnJtSGZuOFc4YWw4UnRHekpRclpjMHBBX2RLcS1hVWRjVjgyNXZ2b2hNVlItbVNZdkxHUWFjendYRzlkTE5zdWJ0amZyU2RxZm1Eenc?oc=5",
+    "source": "GZH",
+    "date": "2026-12-26T02:28:32.000Z"
+   },
+   {
+    "title": "Rams encaram Seahawks no Natal; vitória garante vaga e derrota complica",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84OUh1X1NKdEoxX0hfNHJnLVRudlV1aFBQSW5NRzBMckdTYzMtRk5ZVUI1ZzdxelNpUU5NRjYxbnl3R0pLVnFDNXUyVVhqZWs?oc=5",
+    "source": "懂球帝",
+    "date": "2026-12-26T02:24:15.000Z"
+   },
+   {
+    "title": "Proibição obrigatória de queima de madeira no condado de Los Angeles estendida até meia-noite",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEo5VkM3TGVKYUtEREdaYWQ2b010TUJ6VTFmNi1aZ05XYXVKZGYzV0I5T0dwcVg0dEVpVy1mTHBBb19GbXhrMzFOTXJQdXRzQzI0UE9CcGhEeXdLeV9CVTVmTmNrSGdfUW5fblJYbXpKOC15bWxKZ3p6S19LVUVQUDdlemlrLVRXM1lMdGFaZkhXeHV1Y2NCd1lnbUtPTVV5M0pVMFppWXNGZ0dqdGhST1pIcVlSOHlFWndmS09Ma25PVVo1MFhWRTN5QW1kd0p1ZWRrNlBwR013UklQdGc?oc=5",
+    "source": "www.segundabase.com.br",
+    "date": "2026-12-26T02:23:45.000Z"
    }
   ],
   "toronto": [
+   {
+    "title": "Carlos Prates elogia Morales, mas faz ressalva sobre UFC 336",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dE01ajFfZ042YzA5Rk82TmxQTGVoekFBWXY2eWJWYXFHMDVVX0dwakR3VE1MdUpuUm8tWWxLQ21ZdEpLZWZMLUNLZk5sczlTbENBOHJ4QTQyYVkwbTRuTlY2bGpnVk8tOXFvVjFreEFEUTBMWWdCMzI1d1pzQW8?oc=5",
+    "source": "Portal ABC do ABC",
+    "date": "2026-12-25T19:04:04.000Z"
+   },
    {
     "title": "Carlos Prates Aponta Principal Aprendizado Após Derrota Para Ian Machado Garry No UFC",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczVCQ2E4bFd5a3dPTHFma0hjOFBNNmlFdWtFQWhOeEF3U3daSXYyMHh2QWh0eHJoV1pmbDhqOC00RVVILVYwVEh4S2dXQXVscnNvaW5ESUtMZ0JXcDI1ei1QUzE3TnFkVEdSV1o1d21peDlpYW1lZHFWRHNDVllrYldMM3ZNaDRXNUVLb1hTbHpjdVk5VE5HTzFMc0lFUDVQSUZIU09RM0JLZmxuVHUycGJobHh4aTlzekdV?oc=5",
@@ -465,16 +471,16 @@
     "date": "2026-12-25T18:37:57.000Z"
    },
    {
-    "title": "Carlos Prates Analisa Desafio No UFC 336 E Faz Projeção Para Carreira Do Rival",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2NhMmF6R3dad1AyR1FVamRWZjZjQUstcDJSMUdhNjBsRHI4QVl6SFZJQWV3UDlxakh1UlhENnE4THJWSkItWXF0Q0V6c2lVeVNzZHdxVjlPc3lkR0dqVFhBR0RPMi0ta3ZUc1ZGc3AzVFF6ZVd1RXZyVVBVcFQybHR0WFdYMk1tQ1JRbkVLdUhGcFN2S2ZLbkp4amhCVmRKbXRWYjVZNTZheU5laG5ZSk5R?oc=5",
-    "source": "Super Lutas",
-    "date": "2026-12-25T14:45:05.000Z"
-   },
-   {
     "title": "Cotação e análise de VIU",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtSDBydXVwZm14OTZoNTdUSGFHN0lvdUhBbWZDV1oxcW5DSE10aFVaWDJOZFZhTlphVWd5R3NseEVURVdYczhKNVMxUHA0WVdCTXc?oc=5",
     "source": "debelegger.nl",
     "date": "2026-12-25T11:27:20.000Z"
+   },
+   {
+    "title": "Carnaval Na Cidade CarnaUOL prepara edição histórica no Centro Esportivo Tietê, em São Paulo",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeWhXdW03dXhUUE4tQkYySXI1R3FZZXdMU0FPTERvN0FyM2dIT21ZV09EcV9GZGFhZ0Q5d1pnWlFCVDdfa2VjMmJjWmhqMFR1NGxNUXBHNVh5bUduSHdFeDlrbm5rZUZNQU9qTkp6d2NFbDQya1BpWVdnQ25ZMHZzcGhLQmlSQWxVaXNzN1dMbTdPTFJsWkYxcm9oaFhnQU1mWWhYdF9wTDVWQkY3ZVU2MVRxQkJFaTRwc09lZjRuZS1sbGhIVGhacEFvTQ?oc=5",
+    "source": "Canal do intercâmbio",
+    "date": "2026-12-25T11:00:00.000Z"
    },
    {
     "title": "Zeppieri C.: estatísticas, jogos, carreira e transferências | footboom1.com",
@@ -487,26 +493,32 @@
     "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPRDNDaHhIdzM1NnNqSjJ0Uml6ODRMa0xEVVAzWjdHeW9va0NaaFRaNnJrWDNqTTkyMENKUzg3QlFDM2p2Y2pQdnF3MUZuSFBQclVoOXZHa1FwenA3aW5DYWxQcTItWENvbTY0Q29OUDZaNHFUVW1DWmJpN1k3dk5QQ2Fkc0cyWEVSdDRSeHVldVlsWGRocURRUk9LZmhPWngtZVFHQVlqS25HcTBleVhSVUZJNXIyYmxOMWViQ0hxS1hZQm50eG81WjJLNm93WTk0MmNMazVUbEhwdXU5Z18zdWdJSE5TLVRiOUlwRXV5Z0swV3lmVlozZk1zQzBxSkVlTWwzaG45Mm5WZzBVN0t2REZTMHpmU25MR1kzVWx5TVgzRk5IelJDN3B1ZWZrNFVxekpiLVVPSlI0WkNZQmpVVQ?oc=5",
     "source": "Goal.com",
     "date": "2026-12-24T22:50:52.000Z"
-   },
-   {
-    "title": "UFC 336: Carlos Prates treina pesado na véspera de Natal",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUo2VEFwX1JpVFF2R0NiOTkxc2ZjTFc1UkZiRGlqWklWSHduMndCNWVPNC1RczNWSzhhQ0FRN0FRSHI4VTVyZG9iWmNkQ01KYmRYaWs0a0xGdndYR0NRcDVwY0tJWWMwQk8xRHlITG9uOXZpalMzcVF1bml2WTQyeDhaMTVhamJydmgzYUZCWUxpMlBVb3c?oc=5",
-    "source": "LANCE!",
-    "date": "2026-12-24T21:18:30.000Z"
    }
   ],
   "londres": [
+   {
+    "title": "Pesquisador de Ribeirão Preto, SP, descobre nova espécie de dinossauro que viveu na Inglaterra há mais de 125 milhões de anos",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxONFIxeVU4RDg2emJob25vb0ZJTG4xVHNZNnhGNDRkOEl0M2dZMGh5NXJrOEwxTmJTOW1aMGlKcmJTdTNXckZWMFdQaDBNR1BidXZGYVBOczNWZG9mVHBpUnJ0LTBtc3U4Y3hQMkduVzlLNXc5ekdqNTF6S1hMMkR6VV9jc1Fnd25MY1U2YmlmMG1FVEFabXg0VlFFR3J5U0hQNWpWeFNXMGlRd3dWaXdBRXFZYUtTSkFsNk1wM2k2aEVELXdCMVpTSG41SllhNmE3UHhuX3h0SVZqd2xHeTQwT0xvS013Ynh4d1FUTFpiTEZiOXlzNzlxTDlMbUM0YVN1YWt5MTJTa0g3dWp1bEZoVmN2SXg0bkhtVTJ2S2V0ONIBrgJBVV95cUxORXdMLTdLWUR0N2hUMW5fWThqaHU1dzAtMTQzMTNvTlRhQjhybm02WVFaQ0treVprRFQ2d2x6SWx2RDF6bFpwd0FkRVV2OTg4cU0xTkVOZ0lrUmlNWk5PMTFVcjl3Tjh0enZ1ZElaYjJER3RJODUzQkJvbTZnclVfMUdqRnNoRUV0QlpiMURQenFvR0NxdUQ0ZkpHUm4tcDhrc04tTkh6Z1doX0dUNnlLYlk5LWhnVWc5bzFVSmpDVkZOa2ZUeDg2UVlaOVJpNHY3YjZYamVETVpoNWIzTm4ybVd0NUZCZHFmMGVzVTdtMFZYdDVua3RxZGtLdzVFZlZJTk9vUzI1RjBTX3YzYUROM0pHUDBENFNJc1JSWEhhdVpnLW1BZmlwcTJtcDk3UQ?oc=5",
+    "source": "G1",
+    "date": "2026-12-26T07:01:10.000Z"
+   },
+   {
+    "title": "J. M. Barrie, escritor escocês, na primeira linha de Peter Pan: “Todas as crianças, exceto uma, crescem”. O sentido da frase que abre a história há mais de 100 anos",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa1pCdmtGMzc0UEt0R0ZwZGhrLXFZVGZEOGF3dmZpVTdJWmY1UTRaX01ncldaQjBrVWMxTmQ5aFlmNzFUYlpLc0xBTTJNSk5WV1F1RV8xN3BmYTJkZEJEX2I2QVhURlBsVE5aQlllbjYzcS1SdEJtTHFtdWplcThiN2tNVTBRSzFudGVQY2M0dkV4WEg1NGZxb3hEVDI?oc=5",
+    "source": "Revista Oeste",
+    "date": "2026-12-26T04:15:21.000Z"
+   },
+   {
+    "title": "Russell Brand Company pode ser dissolvida em semanas",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVpyMnBuOXowQ2JUT3RQazF3TmJOWmhFTmdBNXFVOUFuMENOMHprOGtOdGpJUW1hNWJqTEdUaUxQSDdxSjFqOWdkSXNOb2J5eEVaZUo0UXRna1RLdXRyS2taTEtxak83TFc5a0NnaVhsajRlY1E0OGpQSkNxNjVHMEtZZVZNODV4aTZTWTI3U3pGX0pGQWpHR3FpeUJVYk9nUGRWeVYxbw?oc=5",
+    "source": "www.segundabase.com.br",
+    "date": "2026-12-26T04:11:45.000Z"
+   },
    {
     "title": "Tottenham x Bournemouth no Boxing Day: onde assistir ao vivo e quando começa o jogo",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53STJMUHZ4SThESTlIRFVSVVFacWZzOGlHemt2RGhnaHFaQVA0S19hZmV2X3VuY25veUdGVTJXRktQUm55bndFZzVzNV81Z2QwQUgwOEtiLVBCNkhrVk15S19TQVM5ekpQQXNGY2gxYlI5VFNs?oc=5",
     "source": "brasileirao.com.br",
     "date": "2026-12-26T01:30:24.000Z"
-   },
-   {
-    "title": "Érika Hilton parte para cima da nova série de Harry Potter A deputada federal Érika Hilton criticou a escritora J.K. Rowling, criadora de Harry Potter, no dia da estreia da nova série na HBO Max, nesta sexta-feira (25). Em postagem no X, ela afirmou que a auto",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Eclc4TWg3M2JRZzhBNy1mMUctd0ZHSTdlekp4Uk5XMC1KUGhxczFsWHRlZlNmVV9kcThhS2hjbGVaanpqNGNDbG03RXNFVEgxLWc?oc=5",
-    "source": "Instagram",
-    "date": "2026-12-25T22:59:10.000Z"
    },
    {
     "title": "Homem é preso com 5,5 kg de cocaína no Aeroporto do Galeão",
@@ -519,18 +531,6 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTnBOTHhpdXg5NGdTWkZvMVhSUjJkQzRTa2RUai1hRFoxMFhtclpqUmhWUG1vdHpUcmwyU2hNSWx3MGxUNTBoYm5YUnVVaHNjNmxZQjdiZ0I3YnFPOTdGeFVnS0NyUXl2ZGI3WlRfUHFuS3FUR0E?oc=5",
     "source": "brasileirao.com.br",
     "date": "2026-12-25T22:23:50.000Z"
-   },
-   {
-    "title": "Bridgerton regressa com romance entre duas mulheres e uma grande mudança na Netflix: tudo pronto para maio?",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ3VfcmVDeFZQdDFISXpraDZEX3RTaTRDQ2I4WEFFLXpqSDhfb3pyN2N2MDlzNkFWSmJtTlNPQzkzcjN1SE0wQlRxU2R1bXNUUzZUVV9ZV05ZX0pERF96ak5ZX2FHQ2o3YnN4amVHNE9scF9nQ3UtRWZZVDNPWk9zdlJWOTExOEJ0T2FRUGlVaDV4MTRsak53QjFRWS1vZ3hLSkpXQm95NkNVN0xRZUU3UTdxQVdTYUY0cUotNXh2Y1BTUkhNdmNnUVEzNnhrbVhWNjg5N1NlVE9rSjBwMWNlN1d5dWZVd21W?oc=5",
-    "source": "SAPO",
-    "date": "2026-12-25T21:44:00.000Z"
-   },
-   {
-    "title": "PF prende 3 pessoas com cocaína em 4 dias no Galeão, no Rio",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHJmV2JFZ3FONmE2YzNYajBQUlljY0ExT044ODI5Rmtqc3lnSlNtSElUalhFOFVrXzFYSkZKQTI1TVBMOFNvcjNYU0xKRE12cGh0dWZldWE5NzAzY3RRZ01GTzNKSW9ibnpTWVZCWk15cmQ3NEUyOUhUZi0ySTBPXzBiNlFBZ29JWnZB?oc=5",
-    "source": "Ururau Notícias",
-    "date": "2026-12-25T21:41:13.000Z"
    }
   ],
   "paris": [
@@ -597,19 +597,31 @@
     "date": "2026-12-25T14:55:23.000Z"
    },
    {
+    "title": "A obra-prima de Picasso está avaliada em '0 dólares'.",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yengxbzFydzMxaWw4NVZjUFlKRS1wQ2xTUGUtR0F6cDRPVFBMd0xFenVQN1JZaWpyOWQ4eklCcmdEMWF6WnU0WF9fZGpjWGMwRmlFemJZTkJBVzBmMVRMc0xzYWRzX3V2dXJoNzBBcXVFcURXMFE?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-25T11:29:55.000Z"
+   },
+   {
     "title": "Bagagem na Iberia para a Espanha e o preço da mala de 23 kg",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkk2UHhDbVllSHpFZHRzb1o2emd2QURLZzMxRUF1VDRPNjBXWlE0XzRqTkt5UGdXemhVM1V5ZWpIbnVhc1J0NjdvbUxoU25MMUk2TGdua0czUEp3ZjlWSW81TEdpNzBqUUtRRG92VXVKYjZFSHd6MFN0aUNKY2s1aW8yUklUUXhRRmZTYlBMZWpGdw?oc=5",
     "source": "deeparrival.com",
     "date": "2026-12-25T09:13:11.000Z"
-   },
-   {
-    "title": "Dropkick Murphys voltam a Barcelona (Espanha) a 4 de julho de 2027",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDUyMUc2NzVaTkNoMEg0ZzJHMW1Ea2tQcGRRV0VORkV5aTNJQnVpMVIySWRzVmlKZ19BS3VDVExCWFZQTVJiTTNod1N5S193NXZ2ejRVZ3dqUUd4UHhMUmhKenJyeXRWejl1NldjT1daZjhQdW05bVAwUFpaYmdjWXh1NXdzUng2N0Rwb1ZfbFV6MjU2cnc?oc=5",
-    "source": "Cultura em Peso",
-    "date": "2026-12-25T07:10:00.000Z"
    }
   ],
   "lisboa": [
+   {
+    "title": "Lisboa, bilhete de 24 horas ou zapping nos transportes?",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oOGdDRl9OczB6Nkg0RW1wOW5uMFRESjhhcU5TaFNpYlg0WmFiWU92ZU0zeWJaMmZkOTd1WkY4Mm1UaFpPMmV6VkdoSEYzT3BPM0h0Vld2Y2hKclM0bGVyTDlkakpEMVJCU3h0MDVBSjV3QTlCc1Eyd2VxY0lXQQ?oc=5",
+    "source": "deeparrival.com",
+    "date": "2026-12-26T07:17:58.000Z"
+   },
+   {
+    "title": "Weak mag. 2.1 earthquake - 15 km east of Torres Vedras, Distrito de Lisboa, Portugal, on Saturday, Dec 26, 2026, at 04:07 am (Universal Time)",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc05LUUpVY3NPYnJGd1RMY2pzTjBJM0pZWmJSRi11UWdrZ3owbF9fZnlNQ0x6ZFUycTg2Nl9QR3FhTGk1TlhNZDRhVy05MkdOYlV4aUhnVmF3TTgwdDk3M3doQXNoejI1ejNHRVhkZVpiU2wzQU94T2xKS19GdkRJZDdCWVhRRzVsS0tTdzc5Tlo1SFZvZjNuS0p3ZkFqeEZSakE?oc=5",
+    "source": "Volcano Discovery",
+    "date": "2026-12-26T04:33:17.000Z"
+   },
    {
     "title": "IPMA prolonga aviso laranja de chuva forte em São Miguel e Santa Maria",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFDNnhWQzdlb25GOEdWUWlnc2l1NjlDTWNGOUJmMHNDVWpjcWc1b1pjcXBoWVppZEdTSlItaXFzNVFVWXZSNjRFTEZ6aWItVk82S0xxekhmYmd5ak41WUl5ekx4UmxBTV9Lb015VXhGdXNBRm5xYUQtWWp4RG5OazNpcGNkVHNGZFlySVZHZFhBcUZRbHF5YmF0a0xoTzYzRWhzTklXYXRiazZVcDkzRF8xVQ?oc=5",
@@ -617,34 +629,22 @@
     "date": "2026-12-26T01:30:04.000Z"
    },
    {
-    "title": "Coleta de lixo em Lisboa é afetada por greves da época festiva",
+    "title": "Do Aeroporto de Lisboa ao Oriente para Porto ou Faro",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU1o4WlhtdEtTU0xyVV95STNaYlpRZERvNDhYWVZZb2xTSXk1Ym9wVkN1ejJJUDZjLXFFM19zN0s2cDNsazVaazJCajFrem1FVlZyTmxwSFZJcVhvTnA3RGNSaXhpdzdrdzI1YmUtdlF2Sml3MmIzZFVyMzYxYi04UFkwNV9Zdw?oc=5",
+    "source": "deeparrival.com",
+    "date": "2026-12-26T00:39:13.000Z"
+   },
+   {
+    "title": "A coleta de lixo em Lisboa foi interrompida devido às greves da época festiva.",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGdVRl9BRnpaVmdCMXNVNDFHTDgwejdaalN3d1FtTmlhV0hXODRJUmJTOWJhOEt5QmYzSjhMNWpsRzRCWDF2LWV1WG9XUWR0UHp0ZkR2TmJzTkxMejVlNUZNS3lhcHlDTTZleklEel9SVVhhOG5kRC01bXpSLVFoT0R5OElCSTNfcHlUZ0VXenhtdUJ3TWl1a2xXb2FibmwtSmxwNGNQekJ3QUN3UEpvMDM0Qk1EZUtTbkxfUjFRbXVMZUk?oc=5",
     "source": "Portugal Resident",
     "date": "2026-12-25T22:51:09.000Z"
    },
    {
-    "title": "Bolsa de Lisboa abre a perder 0,01%",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlVlX2ZTeHVKb1RranF5TUJxWUFDckdsSUFfMzhoNjBSV1JJNWktOXE5dTBOaWI5Xzd0UFIxeG9UbnFvX2R3OXM3NEVFbHA0S20xWWs1N3B6cllGdnBBT1FfY2c2NXg0QUlxeDY5Y1hPdm9laFdpYm5kXzB0X212eE12R3hyblU?oc=5",
+    "title": "Portugal continental com 1.123 ocorrências até às 22",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZobUljeS13SWpMTWltMlBRODV2WXd4a0pJcC10dWdnQktnOC1SbV9IYU43cG1YR0NURFhSZ0haTlVyM0NBRXhwWk1OY3FhRkJON3FBRlB5Q3ZKMzVIM3h3YXZBelV4MWl5dmxIZTZxam1FckhuU1NZVTRqa2ZOODVNd2V0Ui1MSXdkYlpxc2hZUzVIeVVhTGpR?oc=5",
     "source": "RTP",
     "date": "2026-12-25T21:09:44.000Z"
-   },
-   {
-    "title": "Patriarca de Lisboa alerta para aumento da pobreza na capital",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNE9XQnY1VDI3eXV5ZlZVWWlydG10bjhzNHNFVHZwWV8zSlEyOVpZbXN5UjFBTVdvd1VaVmlHcXpJRUdiNEJmUVhBM0pJLWt2akFLVUd0YnBsVk11cl9CMTByZ1VGa19uQTNWdmJkZnFkdjBnMjVMRW5fdWtwTV9ZQjBCNGdBcDk4X0pvUVBWbGVRZlRwMUpsaFNPUnZ5Zw?oc=5",
-    "source": "Olhares de Lisboa",
-    "date": "2026-12-25T19:03:42.000Z"
-   },
-   {
-    "title": "Morre Vasco Morgado Júnior aos 78 anos e o teatro português perde um dos seus nomes históricos",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUdUUk9zVU9mMFlRS2xJOGdoaWtoRm0wSkZMU2d2UFB2SFBrQ2xQSno1R3JoNHhHYVd6MHBHMFBmbkVLdGFJTnFkY2ZhNk9WaGNEejNESFFNcUd6LU9iOUZsRlhmQUR2elBHYlBfRXYtWkl6bXdlNDhSNXNYV0RZTS1iNXM5dHdZTHhLMmRHaw?oc=5",
-    "source": "Diário do Distrito",
-    "date": "2026-12-25T17:01:47.000Z"
-   },
-   {
-    "title": "“Cada vez mais” há trabalhadores a “mendigar a ceia ou a mendigar o almoço”, alerta o patriarca de Lisboa",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYXZwazE1SFl3ZXAydVQzMVpuVmExdmFsbUNtM2dyc3NIdGxCTkxnMTBZUllhcXBpMUtmTy1yVmpZUDhyT1Mwb0VkWE54YjdVSDFOczhIemZUNThBNkFuRDdVT3ZXZHQyeGpXWlVlSmxwZzJhZWtZZU5nTkNpWXFQREk1cnhuMVRKV0dDTXZSLXJ5REVmT1Buek45ek1CYmFQZTFaQ1dGbGFsOFhNVVRDV0V4RjByVlhVNzNQcHZhUlB2S2Q0NVBxZEY4U0hpa09kMVloNUJkeGpPSThfQ0s1SUV3VQ?oc=5",
-    "source": "Expresso",
-    "date": "2026-12-25T16:28:42.000Z"
    }
   ],
   "berlim": [
@@ -674,9 +674,9 @@
    },
    {
     "title": "Torcedores alemães lotam estádios para cantar músicas natalinas",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlZDVFpnWll4dGxzdEZ5SnFlV0h6ZHRlTHBLN1U2d3BNWVE4bC1IZjJUNUhOZjl4RERoRGNCLU56NXBmTjFEeWh5Rm5tSV9wdkgtcnZGclZwZFNVTENPR2VLbExxamVDalo4MGlHQU5wWkRsUzlDWmtLNlpkYmlWNWZHaXpnMFpYME5lZmZfa29tV3FqdFpMRlVlZzFCN1JMa0tNeGtoWXNkZ3h3b21RdHJSMVDSAbQBQVVfeXFMTUQ2VUFCblVpdXU1ZEZ2bFVyNDMzMDFsOGtQcXhmUmJXQlVidlNMVUtKaWo4anNJaXFQLUkyR2IxVmtjVnJrR3QzUlBNbks3UWdjdjFSSTQ3dXMybGVxUnNCaEFWYVd5MFRPTnpsSjVMQW1KNWlaUTJMbmRkWFU0RUVfVHNLMU5mX1VENjFZQkNkRFpvNVFXMThOQ2NRalFGaXo0bURzb2tzVTVLSEt1aWw1eWtJ?oc=5",
-    "source": "DW.com",
-    "date": "2026-12-24T20:57:56.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOekZEOUNWblM0R3NkbjBwbzJqQ2F3Rk5hWi1ValJxMTN1LU1HWmV4THhsV2pKYXpvVFNZV2U0YmQwU3BZcEU3QUstT24wQTJqY2poekxrOGEtR0NVei1UOU9nRDQyaUZTMHRWU2VRQkhISFJLQi1UNWtIX2FlNExKSnhSelBKeC1YdVZjQnU3Q3R5SFk1N3pkRE45SHFmSnJHdGJSU0w0VmhsSGpPbi1YekpaRDhhVmFGY0HSAboBQVVfeXFMTnpGRDlDVm5TNEdzZG4wcG8yakNhd0ZOYVotVWpScTEzdS1NR1pleEx4bFdqSmF6b1RTWVdlNGJkMFNwWXBFN0FLLU9uMEEyamNqaHpMazhhLUdDVXotVDlPZ0Q0MmlGUzB0VlNlUUJISEhSS0ItVDVrSF9hZTRMSkp4UnpQSngtWHVWY0J1N0N0eUhZNTd6ZEROOUhxZkpyR3RiUlNMNFZobEhqT24tWHpKWkQ4YVZhRmNB?oc=5",
+    "source": "BOL",
+    "date": "2026-12-24T20:52:00.000Z"
    },
    {
     "title": "Time une torcedores para cantar músicas natalinas",
@@ -687,6 +687,24 @@
   ],
   "roma": [
    {
+    "title": "Francesco Totti explica o fracasso de Luis Enrique na Roma",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DZUo5NXVmTlh5dE9IbkZHWVF2WkVJWWVnRHRkT3JRbldaYm9UM05sWHpENTV3cmhQbVhZM2s4YVhXLWhpN0tad0ZVOV8?oc=5",
+    "source": "jadwallive.com",
+    "date": "2026-12-26T07:26:58.000Z"
+   },
+   {
+    "title": "Um século do vestidinho preto: reinventado na Itália",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGtaaUltV0ZPMnRzMDVsQzhESU94NlhrYWp2eWFHT2w0M2lIRFJwQ3B2TVpoZmtwY1F5elh4Qk9PTzh1XzhmVFJOaGplM1ljOHJ3NU9QM0hyMGg2NS0tbTVPNEEyZnhZWFE2bTRIZ1k0Yk1iU3NyYzJIVkhmcW1WaGk1b2ItS1oteU5LVENWa1djSlZTRl9SbWpEV3hLWi1I?oc=5",
+    "source": "Segunda Base",
+    "date": "2026-12-26T06:28:43.000Z"
+   },
+   {
+    "title": "Europa: melhores trilhos e caminhadas de aventura para 2027",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX0FBUDRjOXY2b3NHaE1QSXU5a2hCMVNWbkcwaVNEUkltMVFlNm9mdWFiQzdxSnduWXgtVjg5ZzA2VGVZaktPRENTMm1Ua0tlSmxmSEI2bG1qczVhWTVOQlFuRVFsM1ctN19zckdNcmNqeHMwNHpUOERRODE0cFl2eHcwNGtENVhYbEJCZ1E4TkhXR2FjVkE5NQ?oc=5",
+    "source": "Euronews.com",
+    "date": "2026-12-26T06:00:18.000Z"
+   },
+   {
     "title": "Campeonato Italiano: Roma mira Patrick Dorgu e Jamie Gittens na janela de janeiro, diz jornal",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1teUVKWWNqRFVwQUp1Rkh2aUw4M2dBSjZDdE1vS1RQSHV0NzlYWUpVNjFVV2pmemk3MWR1SnIyelpoVFJkbHE2Zl9XUzViWWp2NVRfVWFZVQ?oc=5",
     "source": "懂球帝",
@@ -695,7 +713,7 @@
    {
     "title": "Roma examina Lookman novamente e se comunica com os gigantes da Premier League",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeW9seURJUzFTYk53NDNqVDY2RG9vNUhQZzdiV0RUQjFMS0dQdHFaTHI2YTdORDhSaWk0MWxlUzVFREF4Y2t3VzlJMEFOYlRYcmgzc2JtSGlUeVVUQ0xhUEF2UnFvMV9mdWpscXhYWHRrTG5OenF0bW9ZV19QWEczMXVMNFg1WVF4VUdnWFUwWDl0WnY5b0xFbkxIMjRySTlMb3RBS0pqNVF6NV9yTXRzWnNTcUhtVWppYXZ6cmd6TjFid0J0OWt3Xw?oc=5",
-    "source": "www.segundabase.com.br",
+    "source": "Segunda Base",
     "date": "2026-12-26T00:59:43.000Z"
    },
    {
@@ -703,27 +721,27 @@
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfM1o2UTJURzZNWklPSTBqZFhVaHdfNkJBRjFleXEwNkdUSlpqT3M3TlhhUHc3UFFpX2Rva0pqNThXbkpFT0Zjb3pvTEhmcVhSc0E?oc=5",
     "source": "Instagram",
     "date": "2026-12-25T23:45:11.000Z"
-   },
-   {
-    "title": "Lateral do Corinthians pode atuar por Brasil ou Itália",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iaFRfTy1pdk1GUHZpTlVtdl9YWHBzY0NEdUdINXNEOExsWE9KSURTYkRhLUN1a1h5Y0M0M0ViOWozWkxZS0JwdndjYWNWb3hYdEtWUU1ZS3V3VVhILTA0dlVVR29jaVhick9WNU05Wlg1UG5KOVc0WUtma1V2Y0k?oc=5",
-    "source": "SpaceMoney",
-    "date": "2026-12-25T22:29:00.000Z"
-   },
-   {
-    "title": "Itália reabre um dos casos mais obscuros da Guerra Fria. Quem matou Pasolini?",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNDFINEdRTlJ5Q2xXbGVfZVBncTlEeHJLdm1mQ0llamppWHRsaEdjQVJXUkRfUGNDM1dZdW9rMXZ2czFhUUl1WDBYOXBzdlJHZEYzWkRNdlZZRUQtTGE3RXdybTRndmctc1F5M2ZTTEpZd1MyODFOb2JNeWJiaEltckRHd1FXZ0dBV2dzVGN5T0dvYlJUVlBFUVJVbFlleG5nRkpTSGdR?oc=5",
-    "source": "ZAP Notícias",
-    "date": "2026-12-25T19:27:14.000Z"
-   },
-   {
-    "title": "Dortmund e Newcastle sondam o meio-campista Belahyane, da Lazio",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNG9naEJxRURENWx1MzE2Y0E3ZFpLeWRVNzd1U2ZKR01KbWttMG80TXA4azgxR1NiTnFSUHAwWTE0WUxWV2RTQk1HVDdCZHltYjRzck9KNWFfc0otNWRSbURUYy1iX1lsUWtRNXR0LTQ1OEl0Ulc0NVhUNTRQUjhMRVBhRTNPMjY3N0FKUzVqYXRzMHBWWHg1bk9CSkNwdnhtVWFvbWRR?oc=5",
-    "source": "Tu Futbolero",
-    "date": "2026-12-25T18:39:59.000Z"
    }
   ],
   "moscou": [
+   {
+    "title": "Minutos após o fim da trégua de Natal, explosões abalam Kiev e Moscou reivindica ataque a usina e navio",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTMwS2VYeTZHTjRhVU5adTEzQmFvSWRndWpkU29pVmJ0NnNSYl9MUEJnZ3BPVW5HYVlERHA5N3JOd21NN1BxUjk3N3Q1UDJNN2ZMVXU2ZjJ3S0JnSTBvSjNmNEtlTjJJXzJzYjZPdE9FUFo1ZHdRbTJYTUcxY1NJeTlQUnBLcVIzY3RQY0E1R05TWkNQcEIwRG5mUXJ5TE51UV92VmJWcVlTSHhsaVU2VFl4ZVVVSm1hRzJicmI4clp0UFZLdUlxNmI3MUtYYnV3MzJ3V2Z3OHo?oc=5",
+    "source": "Gazeta do Povo",
+    "date": "2026-12-26T07:20:00.000Z"
+   },
+   {
+    "title": "Rússia lança mísseis contra a Ucrânia após fim da trégua de Natal",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tBbHlMR1ZkOU1kYnlBeUp0ak9aVVJDYnZVeVQ3ZkJwZHozRDFyMFh4X1lUMDFyOFU1OVd1RG5JcmpOaEticmJlZUhKN3A5dlB6MWVjTkYzTWZFcTdJcjBPc2ZwSnNNcjRZWmFNbDVxLUpmVEZ5NERnY1pHeDR3aWpka0w0UlcyWV9SNFJMMnVNU2dqTktYdnNvc2FnS09Qd2tMSkRGd0NpMm5NS1VFLdIBtgFBVV95cUxORFh1VGlJdlAzZ1MtQ21UbTJGOS1NdjhFMjNLUkpEVnM4NTFhU1JFTGFweUZlZnc2bW1FUzczZG05MzVzbDFmOEU3cTFwd3hXOXlXWGlhblloSXlYWkJpeFZScVJSUTdzNlJzV2dCMEQtbHNvWXc4ajM4TXZGS1UwOW5INHRpQ3JmdGdLUDZMTHpNNURxRWc5U09oNXRUMTVFc2tIMGY0bXA2UDNXem1OY0xsWS1zZw?oc=5",
+    "source": "Estadão",
+    "date": "2026-12-26T03:16:00.000Z"
+   },
+   {
+    "title": "O Ministro das Relações Exteriores, Lavrov, comenta os desdobramentos nas relações entre Rússia e Estados Unidos.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc01GTFFieHRpSkVrRGU0Vy1kd0Q5c2RZakFrZms0YkwtaUwxR192WHkyeVcwOUhHVXpRa2NNOUNtQXQza29zNzNfTjNwaHRoR1pjTjhZTTdZR1owRjRDVjVaRWdMX0tYbHcwYlJvUl9hRjBweERMNjI0TTYydVZhX1lsM0g4Q1FwYVEyTW5Sc29zQmw3VWs3YTFvb2F4dw?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-26T02:58:15.000Z"
+   },
    {
     "title": "Finlândia derruba provável míssil russo, convoca embaixador e exige explicações de Moscou",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDhldGlwTW1HUUZERjNOYVFYU2Uyak1ZS1o4WXpoVGNyNzN1OXNtWDFoVTZ3ZXo2S3BOcmR3MExxaGl6STZfVE9ldE9RWS05Mi1XWmotNTg1MHAyT2RlSFpqVHptWjhuRHh0Zl9uY0JsTXhOSl9JSS1aeVVoNDRFamZHakFvbEw2dVhQNzhYaUd2RGRKSFhaeUJn?oc=5",
@@ -737,66 +755,48 @@
     "date": "2026-12-25T23:18:55.000Z"
    },
    {
-    "title": "Rússia - Ações fecharam o pregão em alta e o Índice MOEX Russia Index avançou 1,08%",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMDhDbU11dktlZEx3S25rRS01dVFZN1pNM2NxNk14TWI0X04xZDJ6M244Zlg0eHU5eUNad2s0NEdNSWNZN3FwZ1E2aVFCTm9mWkpFTjRoeDJmcTFNQ0FVVGd4YWFRVlZpNmhXR1BYS2xPUmJKR0d2a3BhT25nNVhvZTJjWnkwcWhsYzlhY2hQTmFjTEhfVjgzeWdvel9hQ2RsVUhmYXNueUdvMU8tU3hLSXdDWFozNVpXMEZTcDBaUFRJelZkYnQ4NkFoS20tVkt3NEE?oc=5",
-    "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "date": "2026-12-25T21:20:00.000Z"
-   },
-   {
-    "title": "Reportagem em Moscovo. Há receiro de guerra com Europa devido à Ucrânia",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTNybE5kVnJkQkpJLUpKNFFuZ204SlhWMmloaW83S1F5MVg4QWZuTENqUnNURVg0R2RkcEpYTldfLUJkRWNGMWFWUVg0VmgxZXNtYXctZUZnZVdzY2lOcGVCaUxXUzFKRGZzZUgyY3dncUZWTE9jeXczSUFrTHRGVnQwS25XZXZQQk5TNTZWZUZtY3dUUkhNczdhYVJZcEY2WkdiSWFFM0tXMDE2VGtKc3BMNA?oc=5",
+    "title": "Terminou a trégua de 48 horas entre Moscovo e Kiev",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHQwVmNYTENUZl9FT1RzU2Y0SGQ4enJOeWdXSHU5Y01ERnlRbjBKSXpDLTg0NlhMVVlVTFNOTER3MHhQZFU3WFZhSVdieV92SkFJQVNpVGFXSVRKQjB3T3RHQWUyY2U0ZDBGeWhyVmE5bmI1UlFfMWNlSk80UU5WZ0YzYmdNYlFib21maFhuS3NuWDlwUWMxTg?oc=5",
     "source": "RTP",
-    "date": "2026-12-25T20:50:58.000Z"
-   },
-   {
-    "title": "Finlândia aponta que artefato abatido em seu espaço aéreo 'provavelmente' era míssil de cruzeiro da Rússia",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSWJLWVNCQUNMMXhZV2l4b1ZpLWJzd0JBaXBtc2NPRTVZNXR3SkRLUXhmVHJCZzJkTHRiODVXQWxYZFBmMjRvSldOVFVzX0dIVWQwMUM1ZnVXRnVuRkt1MEhwS0tjck1oeC0zMjNrS2hlX0VOd24tY3lVUV9XNENVYklNTk8ySndKX2pCekdfZTdIQnBJV0ZyOVlXZmptak1saTJOaTNkZWhsaHFDcy0tTDU5Sk1SRWsxd3JfWVRadDFFNVp3Sm9kUmJQdDZSa01TM2pocFhtbk80UDJ1NVdWcHl3Y0k5YTNvbGNVRUVIT0dlQdIBgAJBVV95cUxOVFY2Q1pDS1VBWHBUQkhfVzdWT1BGaFJPUjF0cktGQ05BU1R4RE1wbEtSSzJPTExTWDlLQkwzVmhubVFoY1NfaGUzR19qU3pGaHZPMldfY21jdTkxRi1tcjhXTDRuX29TbXNrSm5KZkt5emxKQno4MWU4ZlNXc0RiSXZJNG85SXAzekVEaVoyTXltTHd2aHFWQU8teld3SDhnTlFnU2JueTFoZTlQcUF6MXBfdFNRN2FuVTNpaUxKei1ETXRCb0stQzVhTGFGdV9wWUg1d2ZiV0hWVkRsMGRBSldHWENxaUJnMW1QcVRsVmtHYzVuckltRFRtbmZEWk9R?oc=5",
-    "source": "O GLOBO",
-    "date": "2026-12-25T18:50:23.000Z"
-   },
-   {
-    "title": "França culpa Rússia por violação do espaço aéreo finlandês",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV2tPQ3ViTVZ6MUc5QVk4RERsMGpDSFZDTC1ScGpkb3d3dkliX2U4bkpZdE0wb0FjY044RE9PeFJnQ0J6emREZEtMVlk3bWhQUTBDYjJod2RnZlBCUmRfYzVyTThqNE1KNE9xZ3ZCaTgyb1JTNndkWFNNVDE3aG9VX1pVLTZqVnZiMzJDX3Q0ZWR4SVZSUlVFNnhsdmZTMUtMREo5b29vY2VYamF3TDVvXzRRZzVqcHpQZWVvV29CZ2l1V2FVc3FlX3V3VXluLWx4?oc=5",
-    "source": "Gazeta do Povo",
-    "date": "2026-12-25T17:31:00.000Z"
+    "date": "2026-12-25T22:50:00.000Z"
    }
   ],
   "kiev": [
    {
-    "title": "A Rússia lançou ataques aéreos contra Kiev, com uma série de explosões ocorrendo após o fim do cessar-fogo.",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2loc0RZMmxlbmJGV3VDNGZJcHV1UWtkbk56dFFmMjUtYTRBUmRFQmtCYlBXMWdabjFtRlhtWGkwVEZjMEM2NVdkTDVxX3lBSF94QVYzMkRpd3UzNVVJRkl1VVV4dnJ0VHY2WmpXWndDQ0g2RTRYOUx0eHNERGtGSlNqZnVzUkNlVHk1ZnY4NGlyX3BIUVZDSWtvWEtJQjJjOUE?oc=5",
-    "source": "Vietnam.vn",
-    "date": "2026-12-26T01:06:18.000Z"
-   },
-   {
-    "title": "Explosões sacodem Kiev após fim da trégua de Natal entre Ucrânia e Rússia",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFpjR2hqUF9RUi0xZEEzbF9pUGFJb3BUNVkzNlo1dnFyeFpIVzg5dGxuOWFndVN5ZTJoUzhTcDZsd28tWFIyN2cwQURJWWJnSjRNbVNXOE4xbjdkMDh3OWNHSUpLd3lsNlctLTBuZlRndkpjWC1PZWxfMlh6R2szOWlSRVJKQzFycjFRR211ODRXekRDbEVJN28wcGxPTkR4d2RmVHdqNUFBR05wa0Nn0gGzAUFVX3lxTE52Tjhzb2w1d0xfLTllUlU4YVRnOW1NTVdsMndzT2h3QkZiUFRYWlhOVU9FdFlyX01kX1FTeGdGY2NSdGs2TlVJMTgzLURzU3V2elhUbmpDU010eV81dW1yeUpzSWhYbTVaeU1aSGtQNzJsRVd4eG5XRGZpT2JSY0FuMy1EQUxVZXJOalRVOWszVmJpcENwMUhNYTNQMU9LLWo3N1ZFVkd6aUo1QVh4bFhfUDUw?oc=5",
-    "source": "Folha PE",
-    "date": "2026-12-26T01:06:00.000Z"
-   },
-   {
-    "title": "Míssil atinge Kiev após fim da trégua de Natal",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWM4QmQ5Y3NiSWpFRTIxaG9xbXhjTU9HOElLeDNFTzdoUVdmbjRBd2l5cDRpR3JTT3hnbkVWdGk2aE9zdkhONGd3TlJEX280SlFoTTZpMkNleUp6MDZpYjV0di1zNUZpSGlyeUZ6Z2FVVmQwYV9vaW5RNUszaHVPbFEwczFzdXozeVhuWE16UkYwMjdGU2VEMEFVa3JhQjNJNE9qZDJlbDVicDJHNmFJUFNNR0xUWlNlTG9ZekQ0VDFtQQ?oc=5",
+    "title": "Minutos após o fim da trégua de Natal, explosões abalam Kiev e Moscou reivindica ataque a usina e navio",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTMwS2VYeTZHTjRhVU5adTEzQmFvSWRndWpkU29pVmJ0NnNSYl9MUEJnZ3BPVW5HYVlERHA5N3JOd21NN1BxUjk3N3Q1UDJNN2ZMVXU2ZjJ3S0JnSTBvSjNmNEtlTjJJXzJzYjZPdE9FUFo1ZHdRbTJYTUcxY1NJeTlQUnBLcVIzY3RQY0E1R05TWkNQcEIwRG5mUXJ5TE51UV92VmJWcVlTSHhsaVU2VFl4ZVVVSm1hRzJicmI4clp0UFZLdUlxNmI3MUtYYnV3MzJ3V2Z3OHo?oc=5",
     "source": "Gazeta do Povo",
-    "date": "2026-12-26T01:05:00.000Z"
+    "date": "2026-12-26T07:20:00.000Z"
    },
    {
-    "title": "Após fim da trégua de Natal entre Rússia e Ucrânia, explosões são ouvidas em Kiev",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXpRQmtRcmJ4RGttLVhScFRCN3hWb1NoZmhIcXFnRzBSN1V0S3BIdXRBQjA4S3BIQTJEZVF3MXkxdzJnV05Jalh1MUh3RVk3RHZxVEFVcDE2QVdOUkI4aUdfNG9Vc2NSQ2FLbWhIQjM3TjluakJ1U3VsOWs1RnpUNmtuV0o5SjFJYjRvaGRvdG1qVU9CU2VfLTEwS24xUFVydExNRi1jdlI2NTRqcUJ1WFRRTTlZUQ?oc=5",
-    "source": "Rádio Itatiaia",
-    "date": "2026-12-26T00:36:30.000Z"
+    "title": "Explosões e alerta de mísseis em Kiev pouco depois do fim da trégua de Natal - Guerra na Ucrânia",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRERMd1V4UEwtcnJFcGhtSGhpYVN0MFRxTVRTSmFVQXI1RjlUSEpuZzV1dDI4bjNra09aYW5ZSGRXLWxuai16TUZ4LWlBTjl3aXFOT2RMN3lOQjUxWUZzMHk1cjNmYWJnaUNqdUo5ajdzbjlTUm1teTJNSXFPcDB4THM1ZXpFQTdJaDE1bnN1TU5wNm5sUExZLWxaUXlrYi1ZT1UwSnMxREwzV2hBMllNY0Z6a0RwUXhLeHp2YVY4TllRMUxreTEtRWNtVWJmNi1WQXRmZFBfZHQ3SUhPQTRYbmNNa1JLSVF0TEFOMmZkc0QyZmFTVnZTd09R?oc=5",
+    "source": "Correio da Manhã",
+    "date": "2026-12-26T05:10:46.000Z"
    },
    {
-    "title": "Ataques da Rússia atingem Kiev e outras regiões após o fim da trégua de Natal",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzRnNjhESG5DcGxGME1CcktzRlNSOWtCRkw3M3hWLUtqaGJoSm1BREljUDRIVTZwc3lxbjlDZF9hUEpYN1ZBMlM4cWUtVDdJWFEyTWtPbzVVbUJuQzhlMmVtSVAxNnJTYU9RS2IydTdJWGZmODV5V0lzWU94Q3pvQzloY3RncUtncEJYXzJIbS1mMEJWZjV3dm9SQldCZGRKeEhJMEhMTWxBdDM3ZndIYmpjVElfVkg1T0E?oc=5",
-    "source": "Paraná Urgente",
-    "date": "2026-12-26T00:34:00.000Z"
+    "title": "Mísseis atingem Kiev 10 minutos após trégua de Natal e ferem 11",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlZOTWViVWhrS3pYT3d6c09RUV9OaXRvenhmaVVvSUtuLVBwaHl1TS1NRW5KSDlPMFBucFUtX1VaQU1va3Btcmc4UTlEQUgxdGR3c19QbWQtN2NFRGV1VGZFOHVhQWFzMWk5ZUJYZGhXYWpZYjRheXRXRTRob1h2cVJzRkVrZXR3ZjBMTW9SNEE1YXE4aFhSUXZwQktDUVRQeEppWEdVdGZzZnlVbWJoNlVQb2NGZEVocEpYMFdOejJTYVZqdzEycmpFSmNEdGF3SXZOYw?oc=5",
+    "source": "UOL Notícias",
+    "date": "2026-12-26T05:02:18.000Z"
    },
    {
-    "title": "Mísseis atingem Kiev momentos após o cessar-fogo de Natal",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVjlHYnB2ZG93SG1KZWdkQkNnb202OXVudGRHNnhUZzNYRXRaT3VpQUxLeGZMZUZwQ0pFREZmN1dJTE9rWFMwc3g4dm5MRmREd0FkMm9KTGR1dzV6VHNhWWFHd2ZNLWlzODBRY0R2X051UzJwSjE3ZU1mUFduVzU4ZllkemhhTi1tYm1QM3ZJUW45R0VNdlVLUGZlXzBkS2lMSkRBUVlPVkNkdHJDX29heUNWbE1Ma0tiSkRrUDNlSUF4Z0Z3ajVVX2FrTTlDMFk?oc=5",
-    "source": "Público",
-    "date": "2026-12-25T23:50:56.000Z"
+    "title": "O cessar-fogo de Natal entre a Rússia e a Ucrânia chegou ao fim.",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNblJmLUk5Y0ptOUdXcV9xX1hJZVF0V2pwSGItQ0RuSlluSmw5UVM0WGFZMW1kZW1jenZyd0FGcXlTcXlFZXVsQURKMmU3VkVMdWNtMmVYdXp6RnhrX2o0OWN3dkZrUTQ4WmVIdk1Ud3phZkp3d2ZHeXVNM2M0d3czTWFZNk0wU2Et?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-26T03:50:10.000Z"
+   },
+   {
+    "title": "Rússia lança mísseis contra a Ucrânia após fim da trégua de Natal",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tBbHlMR1ZkOU1kYnlBeUp0ak9aVVJDYnZVeVQ3ZkJwZHozRDFyMFh4X1lUMDFyOFU1OVd1RG5JcmpOaEticmJlZUhKN3A5dlB6MWVjTkYzTWZFcTdJcjBPc2ZwSnNNcjRZWmFNbDVxLUpmVEZ5NERnY1pHeDR3aWpka0w0UlcyWV9SNFJMMnVNU2dqTktYdnNvc2FnS09Qd2tMSkRGd0NpMm5NS1VFLdIBtgFBVV95cUxORFh1VGlJdlAzZ1MtQ21UbTJGOS1NdjhFMjNLUkpEVnM4NTFhU1JFTGFweUZlZnc2bW1FUzczZG05MzVzbDFmOEU3cTFwd3hXOXlXWGlhblloSXlYWkJpeFZScVJSUTdzNlJzV2dCMEQtbHNvWXc4ajM4TXZGS1UwOW5INHRpQ3JmdGdLUDZMTHpNNURxRWc5U09oNXRUMTVFc2tIMGY0bXA2UDNXem1OY0xsWS1zZw?oc=5",
+    "source": "Estadão",
+    "date": "2026-12-26T03:16:00.000Z"
+   },
+   {
+    "title": "Ucrânia é atacada por mísseis depois do fim da trégua de Natal",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOak5YZ2NBbjBGS0dobDNnM0lNMjBOdnJXbmlRQTZPY0RTNDZaQ3k3WVdHN3d4UTJtajM5ZmQ0cEx4SW15YTA2RWVIdnhsMkhvYUdlVTZkcHE4U1BGZlVrSW5XcXd6WF9WTHpxblVKZ0U5TnNQYk9USWhpdHNITnFZQU43Ul8tcE5md05YR2E2bl9ReWtBeEhESGJB?oc=5",
+    "source": "Revista Oeste",
+    "date": "2026-12-26T02:59:06.000Z"
    }
   ],
   "istambul": [
@@ -819,25 +819,43 @@
     "date": "2026-12-25T23:50:07.000Z"
    },
    {
-    "title": "O Vietnã terá três jogadores participando do Campeonato Mundial de Xadrez Rápido e Blitz de 2026.",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWlBQnVrVmhQa2hGQlRvZzVINWF2Wl9yaEFCSkE0YWkwZzhyTGRzbDlYdzhFMC12YXB1Zy15Uzh6TnVQdExzaHFFRE9hbUh2dU1TRTgyOHY3WEJFRUNVTEFISWNTRGo2QkNMVzJPcm15OXBiLUlXYURXd0kxd1BBaGNRX2o0Rlc1UXNabzZ3UUdfZXBadVBSOFRJTmJkTU5ock43WQ?oc=5",
-    "source": "Vietnam.vn",
-    "date": "2026-12-25T23:12:50.000Z"
-   },
-   {
     "title": "Catarinense disputa Mundial de Xadrez Rápido e Blitz na Turquia",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkl4ZTRuX1RvT1N1dVgzU3BISzZYeGcxWTdKcVpvT1ZaQUY0ZlRJZjgzQTJ2bllUY2wxRG0zZ0Myei13RUlBZEVVUGRCaTdnYXBtNHRsY2owTGpxNEROWElEN0RTcnhlV2tobWFXaGlFbldxQ2lnc3hHS2tTYVE5NW5PRzdWeDA5VW43d1EyWkFBQ1BKdzU1N3ZDcnFLbjdhckJIMUMyUHZudTJ5?oc=5",
     "source": "TV Sim Brasil",
     "date": "2026-12-25T23:00:09.000Z"
    },
    {
-    "title": "Catarinense representa o Brasil em mundial de xadrez na Turquia",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3hvbDVTV0ZBLWJuRkZwbEwyUmVVOUdjS0xhX0xhcjlSM0NUVnh4dWc4TGE2MUsxRzFLdjZ5Nm43eUlzNXpzNGFELVFValhrSmY4eHFUVmFHMTh3ZHE3LWVKSmtxYlFCQV9iU1NHeTNXTU56dmxZaklMTVBEcWQ3NnFhd1dWYWIwWVlaMkxpNDJJQ0RLd05md28xdlNOWndJUXJEUlpGY1FaeXUtR3pqaHlR0gHAAUFVX3lxTE5lQ3VwQU1XT05hc0puSnBjR3FaWlZUTnd6UlR1dk9TTFVJWFRadDRhUHg3eFVNRE9PUFBsLXNRZnl4UDVtNjZCbE5WVjJmdDREWlkzVGxHTmdWSG96Z0NsYzBDUXFkY3JqX0ozeGt6eHlYaWd4THpxTFBvLVdEQ2pFRGlTTnltN2x6VjBFX3JaZ1lhOTRPbjNvT21hWkRzUk5lOVJvMVJrcUVFYlIzS2ZKNTBJaVpHV2xqWkRnaWctbw?oc=5",
-    "source": "ge",
-    "date": "2026-12-25T21:33:26.000Z"
+    "title": "Papai Noel nasceu na Turquia: A história por trás do Natal",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmhQQnMwVFdzVUpzM0Y2NlRBYnlrcE90dDdmMm9hT1QzRC1DVkt1aVZWMVZGMlo3VUJzT3VhTjhqakJGc1FuaXVPNjRILTNfRkttTnNaaS1jTmNYeEpIZGIyajYyOXhJamxWeTc4MVVkSW1HSnE0bUhZN0M0ZE5XX2ZJSkNYal9qUVVrSHhlN3V2MW1ZRFA5V29jTnpMbDY3NXJVTnYyZ2dEMFdLZUtlRG5xRTdTcDBIUFIwSWZvRTg5N1HSAcMBQVVfeXFMT1ZoUEJzMFRXc1VKczNGNjZUQWJ5a3BPdHQ3ZjJvYU9UM0QtQ1ZLdWlWVjFWRjJaN1VCc091YU44ampCRnNRbml1TzY0SC0zX0ZLbU5zWmktY05jWHhKSGRiMmo2Mjl4SWpsVnk3ODFVZEltR0pxNG1IWTdDNGROV19mSUpDWGpfalFVa0h4ZTd1djFtWURQOVdvY056TGw2NzVyVU52MmdnRDBXS2VLZURucUU3U3AwSFBSMElmb0U4OTdR?oc=5",
+    "source": "iG Turismo",
+    "date": "2026-12-25T19:53:00.000Z"
+   },
+   {
+    "title": "Brasil fecha US$ 2,7 milhões em negócios na Turquia e mira outros US$ 16 milhões em exportações",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjlwZDJya0JPUnRUUVdBV2M3Nm10VmU1b1NpUS1DVW1OQTgwcll1cGZZM25JSmNYR0Z3ODdSeTRBajZzSW9xNjhrUjN0aEZhb0gwcUhxcDd0YlMtYkU3MWhDZDFIZUdKMjljTWtIdndxVUQxWjBaUG83TTh3dUlMNzlpWm9ibmRaZzVpMC05VFZjZnVZN2tKdmExdVB1MEhUQ1A0R0JYTkN1Uk0yRUY3RE50aG42MjBPNmlEVUFn?oc=5",
+    "source": "CompreRural",
+    "date": "2026-12-25T19:12:29.000Z"
    }
   ],
   "cairo": [
+   {
+    "title": "Liga do Egito: horários da 13.ª jornada e Pyramids-Zamalek",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SbUxVQUgxblI4ZDJBRWRES2c5dHpTMGlSZy11OW9JVF9JenY1VUtVa3J5VXpKSmhCQW8tUF9leG0zamtNOXV0SFhURHU?oc=5",
+    "source": "jadwallive.com",
+    "date": "2026-12-26T07:18:19.000Z"
+   },
+   {
+    "title": "Assistir Al-Ahly x El-Ittihad El-Iskandary, no Campeonato Egípcio (28/12)",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0piN1gxeGZaSmVhcm9EWVFvdU1DOXlSdmlPMldlVlV1eS1EcjBFRlJ4M1VYSnJ1LXhwZjRaOTU0bWltRHpyRWR2RGVib1ZrREw3ZUlzTGgtZklEX2oxUjRwTXl2VU15bjVrcGcwU1gtemRnQ1dtb2VVS2dsTFR3dVBFeTRDYjY3WU1LRm1SeFhyMXNfcVNhYlRJSlR6MmxnRzVQOE01Sk0zejROQ1ljSWpZbmx2OGs?oc=5",
+    "source": "APWin",
+    "date": "2026-12-26T02:59:43.000Z"
+   },
+   {
+    "title": "Preços da camomila recuam no Egito, 26 Dec 2026: EUR 2.45/kg FOB",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2MxNlFsT196NzZNcUFJOHRzQkRiUmpxbFdTcUh0ZERlZGhQOEt0UkJXTjl3THJraDU2N3hVaF9lSjRLckdCMEhmbnRDbC1ENXJOY3dXNUhxcjd5dDdIVXdfMEhIbVZZN2M4SVlCOEFoaEpLNmNZN1h4b0pOdF9QblNORnBGTWs5TkVXWWpfM0hXWjBiby1SZnE4MDY3TGJSTHZz?oc=5",
+    "source": "CMB News",
+    "date": "2026-12-26T02:00:09.000Z"
+   },
    {
     "title": "VÍDEO: Akturkoglu visita crianças palestinianas no Egito",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUliaGNqOXNpa295VHVWdU1EZHdzYVhhZ1VmYTlTX1QydDU0OFZaWmZmQzFSbXFtdXViWXVGTG1nX2dncl92QjVyeWlWRG9HaDBVcFVhY0J4N24xNHFyVVpZS2hzNmdHSWVPX1pCQkZtNk9XTUliejYzaXJfVVVhZVR6YXZhME5ZUE9YbWd4NjhjVEh1bXFLTnlGSnh5XzBCcmVtbGNhaDdpN05VbGZWclNZNA?oc=5",
@@ -855,27 +873,15 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTTJabnVRdm9CSHJFbkJ2cXpCRFpibURmMWtidXFpM0dKd1BNYWRlODYwb0ZseXBLQjVnQURGdHpPbkVITkNYcjlQRGpVNWN1REdLb1FBenBRLV8tY3RmNU1pUDRlX1kwMmc1SEtNVk5ObUFFUjRDZENNQzA4X0o3TVFMRjd5OEZkUEFSUUdGWHo4UW4t?oc=5",
     "source": "diadejogo.pt",
     "date": "2026-12-25T17:22:28.000Z"
-   },
-   {
-    "title": "Ex-Benfica proporciona dia especial a 100 crianças da Palestina",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2g0Q3pvbTRkVFVhWUZOMkNaRGZwU1Nnb2t5MUwwczJKSnA0TWZTYTZya0xrSVVZM29VVzZFUi1wS1VKTF9hRVVEdktIN0wyaU00RmJCZVhRTDdBNzBwYmVmWDEzZldMb2R4dEdMa3NTTUhjUzNkeGRHUVRuODlvdmlyUkd4Y3FraDVLeDg1SnNWUnJYNHRKNlF5Sl8tRWduSDNsNC1ETFFBRVQxbU5BUQ?oc=5",
-    "source": "SAPO",
-    "date": "2026-12-25T15:01:00.000Z"
-   },
-   {
-    "title": "Ceramica Cleopatra 2×2 Al Ahly: Bencharki faz dois e salva o Al Ahly no Campeonato Egípcio",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3ZSelI2S09tOXpwZVIwRHMtdzZ2aWhRSDBGcDA4VzM5aWVMVTV1dE1wZjNMcnRKWEhoMERmQldURkN6NXIzcjZFWDB2UEtWRkRPRmlKMTJEMTVwZDltdFF4Uk90YU5hQWRUUnFaREN3N2hmREtpNGFrUzNYX210T05HZw?oc=5",
-    "source": "Imprensa 24h",
-    "date": "2026-12-24T20:04:16.000Z"
-   },
-   {
-    "title": "Ceramica Cleopatra x Al Ahly hoje às 15h: onde assistir ao Campeonato Egípcio",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaG1ZamNiQnJtdjQwWkF1Mloyd0xFeEVVSDJ5alh1TEdxMzhLR2RURktNNTdKTG1FdnRDa2pzancyclN1dTVRX3ZxRUVtZjNlZW1nR3dSaU16eUhqSGc3TlVMVGNtT0otU1pnYXBiZkM0WmpxMGZRWkpnTFNzSU45M2RJaDBSQzc1ZEdlckxVMThtbEZYRTQ2UQ?oc=5",
-    "source": "Imprensa 24h",
-    "date": "2026-12-24T17:54:18.000Z"
    }
   ],
   "lagos": [
+   {
+    "title": "Primeira oitava dedicada às prendas e às famílias",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbXk0bFpKTHlES1B4V0xELVBVenlOQmJRSUpsakdOUFFXRHJGWndDbVB5cW9xeTUwcFpWTmxQejNDdEhIVzFhQkNodENWWklVZk1rZVk4aWx5dlo0b09OdWRhSDlvMUlDUEdzM1ZjdnBnMmFmYzNld0lCMkV5clBCRldUVTZ1YS0wNXZWNFUzU2NmREFCYTdYbQ?oc=5",
+    "source": "dnoticias.pt",
+    "date": "2026-12-26T07:00:00.000Z"
+   },
    {
     "title": "Fim da garrafa, começo da árvore: o Natal de 2.800 vidros da Jameson",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JSDF1MUpnamZDOTNJMV9XUUZWZWlVaFRwbHN6cldubHlValh3U1p6RElrQmMxODh0bmdJaDM4Mk1Sc2s2S2NXdUJDUlFkVlpQS0puNlR6TFE0NGVySmdfYVdURTBKTC1hai1LV3NKWTBRWDIxdV9XZVp3?oc=5",
@@ -889,19 +895,31 @@
     "date": "2026-12-25T15:26:00.000Z"
    },
    {
+    "title": "10 destinos africanos imperdíveis para explorar em 2027",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEZVNm1hdDlHeGk0ZkJDQl9HT1pDRTd3ZlplQnQ2X21nckdieXdBbnRXaFpORlU2MVNjaDFOOWtWMWlEMFVvU0pWQmszU2ZySkpxQzVLck1yNnFvNmhBUDdBWUZfOExrQUdQWk90R0JMNDBhaUlGVUkzdHlqNVZMY0dvNXRKc1dMYXVrNmg3dG1XUjRUWVFCeTVBYw?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-25T04:55:58.000Z"
+   },
+   {
+    "title": "El Niño faz lagos da Amazônia secarem e ameaça comunidades no Pará",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0szcnRYYUs0N1ducU13RFZGaGhHX2poNnp6VzZaWG5IaGllX0RmQVoxY2UzWWJBVlc5dmlkNk5mbW9rLTV5cklqRUNqZHZBaEhaVmdSYjJzdXk1VTNzTzNvcGxWc29BYzZNVWJHd0RVc1BJanFJRTJUdzlCQ09lM3VFQWRaS0tVdVAwTElDdm9yNTNzSC15T21mZWI5ZUg1UkVvdUY3NVl3WmV1ZUlJMy0wZkNMUQ?oc=5",
+    "source": "Agora Litoral",
+    "date": "2026-12-25T00:31:32.000Z"
+   },
+   {
     "title": "Admire a miríade de cores das luzes de Natal ao redor do mundo.",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRENlZDl6SFpkQ05BclZYUDhtbzRfU2NLX0VzMGFBbDdJVW0yX1MzTTRWZnF6Yk5QNURvVFAydjhVUDBzbm1wdEVaeTk4WmxpRkY5SVBNQXliaTNEalNKYXp0Umd4WkVnVzA4Umptem92dVB0VVhLNHYtWmthaWktRHRWd2pqV3JJODRR?oc=5",
     "source": "Vietnam.vn",
     "date": "2026-12-24T13:58:38.000Z"
-   },
-   {
-    "title": "Home",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNWFRtbDIyU1NaMU1mcDViMVgtQVpfTG9ORkIwUUJEakxGa1dEUjJWVFhIdmlOdmVlMjFxdU1BbnlkUU0yQ2ZmZHZoS3VwWVlENXJNbkhTLTdXaU5Qdy1IcVZXWFJQbzZ2UFNnempoSmNxNDNEZXVENjBLU05oWUl0Rm9ZVFpieHRLVTB5TEpTakZ6THlYRTZYLVlaS3Vna3JSTDJueVFWOWdhT0ZZaUlVc0RpUDBCaUgtWEtMblYtS3JxNUNsZWpESVhpT2R1WGtXUHNyeFVqalZROUxzNHRkOFZ3T3ZRUlZQdjhoZ2dNYTFJSmZNbmx2UFVpOVhkUUZvdkVFUlhMRG8tXzBrc3hsWVlUZndoYkozWWFlcHFZY1p2Q1JsQmg2SQ?oc=5",
-    "source": "Global News Network Liberia",
-    "date": "2026-12-24T02:04:15.000Z"
    }
   ],
   "nairobi": [
+   {
+    "title": "Olhando para o Mundo: NATAL 2026 – ESPERANÇA EM MEIO À INCERTEZA",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0tGb0MzWExaUC1TUDBORFdKall5MVp5VDBScm9tX01Kd1JaeTdjNEtxbHBOaWJ4WlBzZlJ0dXZwdlFwUlI5Z0N1MTNGWUM4NGthODVGXzNpRUFlZFM5YVNMNkFEaEZtY0hkdXVwd1dLdHZRZnluLVBoU3A3akpRU01yTjFuNlRQdTE0eQ?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-25T07:11:19.000Z"
+   },
    {
     "title": "As empresas chinesas estão contratando jovens africanos para jogar videogames",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnp6dUlOdnZmcGY5SkMxRWFmc0pPTUVwOHRQZlMxQU1WcjNGVXA3aWNpd2xHNEEzWGMzdG9pd1NJSjBPbUZ6NzBIdTNNN193SWVpYnZmcWhVUjZMZVhEclRNc2VLWWlwQk5rUEc5WjVlUGRkN21NYWhFMEl3djA3VTZlQTg3MUY2UFZQdXNRT0IwLUx4dnd1WHllUzZUdnd6clE4ctIBqgFBVV95cUxPUlRNRDdzRkdEaFZkdWRJUEMtWmhKWUs3M3FxU09vLUV5bUJ3VzVlY0JfemYzZmRJLXplS1dPR0hmQjhQM3ladldHMTBkWHAwd0RXNmxSS1BTZDBWU25VOEVrejA1aEd6dW1wR1VLX1VOdUNicXNvd20xRkltOVFKZWE0SFhqeWVQWXFWTU1IYVNoVkNDR3VxMXp0eGdtUEFyLVBMa1kwaWZTQQ?oc=5",
@@ -915,6 +933,12 @@
     "date": "2026-12-24T13:58:38.000Z"
    },
    {
+    "title": "Porque as empresas chinesas estão contratando jovens africanos para jogar videogames",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnVpQm9iMUtBN2RVNlJSRFdlMW9obkZ0YV85c1FuckNLdHhPOUluczhtTWhCeXAtVFB0bXJ1bjBpeFd1RHlmdGF0TURPZ0tDZWVjVVRMeHBJWHZkdlU3TXVYSmUwbDdjR3hTLVlyMm5fbkZIanItS1pUN2NVSmMzb3FMSUFudFNNbHRuMVBSZ0FFU2Nkb3l5d21vYVBFaG9OT2pWaElHQ3c5TVpPR1NRdXMxRXJuQ2tGamtRaUNEdXh0UlI0VEE?oc=5",
+    "source": "Blog do Roberto Gonçalves",
+    "date": "2026-12-24T12:52:04.000Z"
+   },
+   {
     "title": "Empresas chinesas contratam jovens africanos para ‘gold farming’ em jogos",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXJCRTV4dllLSWJFSXdzZkNsMktoQWNzVzJrUmtHVXZPS3pJOGdUZ0YwNXk2QVliNkJZMUtBeWlYSzhjRElPWW9jSHl3QUMteVlONXdmVkktNmNHZ0hfMjlCWDZPZlJJaVEwWVhmMHg1VU8waDJUVm1YeTNBUDRHLS16QV9lR2N4cHB0dVRISDFvMDByX0pWbFk0MkQ5Nl81dld2ag?oc=5",
     "source": "sentidohorario.com.br",
@@ -925,21 +949,15 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnN1cHhMU3VkYnNmdVAxOTFNbG5DLUxwRFVUdTl0SjRlbzNaU2NTVVQ1MUhWUHNmdkE4NTlic1ViYTBfMmdVT1NIX1A1a3lKX0JCWjRfbWp3cUp5Tl9ydXdsMkw2bU42Sm1yT2ozUmEwV0xIWnhaTnBhRUp0ZHZ0MGNB?oc=5",
     "source": "Vietnam.vn",
     "date": "2026-12-24T10:48:28.000Z"
-   },
-   {
-    "title": "Líder da oposição no Quênia convoca protesto em jogo do Ajax em Nairóbi",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcW9WZXFLRlVxcTdHRE9QLTloWXVYQXB6QWpHN3NaYXRMU0NMVzV2QlRVaE1sYjJtYy1SX290RkFIc2FicnhmQ2xfLVFMS0xES25jN2VRTVpqMnlUQlROT2pyYzQ3Um1JWDRpRDRZVGprdnVmZG50Q2c1bkQ3R0VKQXk5Q0VCVEo3T3U2aWsyUnhVYjE3R1YxX2xLMTY1b2lXSDZ4ZHlPOFpvaTJsRXI3MU1PM1RGcEo0TjhGV3FYbkpYV1BPSnRDWQ?oc=5",
-    "source": "Goal.com",
-    "date": "2026-12-24T09:58:28.000Z"
-   },
-   {
-    "title": "\"É grande o risco de que um ou outro se resfrie\": ex-jogador de seleção critica viagem do Bayern à África",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV2Exb3Z6V21UaG1meUxKajdwMnIzRm9DS1U3empuMTdtOEhTWUFzWGFSVmxtX3RVdnZFbnBmbnIxQU5GTHZaNExhaVhuVVEtYlNoMy1uOGE4aVh1SjhYMmF4M1NVU1d6bFQzWUpPWkstcWVjLWtYRTNZZjNlaEM2aVpodmhqMlF6RWVVS3NwdHJEOEJhWVFJVVFpc2MzVDRaZ19qbkFtc3VieVVTUG95S0hPTFNTdXI5TE5lUlk5S1VDNUFQMWVxZUxMSmJETGpiQWJLcVBndHFyQWhqSjdnZlR0RlA3WVctbzFOdm01S1RSdw?oc=5",
-    "source": "Goal.com",
-    "date": "2026-12-24T09:48:26.000Z"
    }
   ],
   "joanesburgo": [
+   {
+    "title": "Após ser atirado de prédio de 3 andares, cão se recupera e volta a andar",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1hGZXVCMkJNa2VBRVNtZVh6dkU4cl9fdC1jaFhXeS1rZHZJQlNfM2I3bElXOTRSYm1XcWsyU3B5MVVwVXJFbzlTQU53c1hNM0VNOFJvX1BuTXVIRTZsYVczMm1BTmNuX3R4ZWx5TkZqRHVuYmZVcndxTVluT2JuaVlZQnRWZXNBbVRhQzlZdXVFXzBieURvV3FjdWx1NFNiN3NKMFVYN1hIX09aY1ZXODJQakVkUlk?oc=5",
+    "source": "Metrópoles",
+    "date": "2026-12-26T05:00:00.000Z"
+   },
    {
     "title": "Morre Sbahle Mpisane, a influencer com 2,4 milhões de seguidores, após ser apunhalada na África do Sul",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeHh2N3JPU3pGbG9vR3Vzc3RkaXB2ai1Wb0hZOUFyVGNfY1E3anNtQVNHOGxqU0hVbUpiSjk3Q0ZDdWtsLWxTV0hRWHlzZ1kwQlc4XzVjM2xkSEZCdXdoMk9Vc052QkxVemdqV2oxeE5SMWVqa19TSzdmMzVZZHloVWR0Z09xdEQxcmdSdXRZRTg0VDAzY252ZDBfVHY4NmFnQmY1dHRkTWlKRERjSENJRlZ2d0g5N0E2SWluRU9hVi1BblRHVGZTc1F2LTNzbWlnWGh5WkpBWdIB3AFBVV95cUxQWEQ2UjEzLU1qUm9yN0FxREZ6THdsMXVWS2p2MjNoRzgwNXNIZjBQLW1lc3paTGJRS25KYVNCWWFFamhUTV9RZUl6bEtPc3R6R05UTmdUWXZLYU15LXZqN3lHS0RZM0xyVDMtcXd6TUdmbHU1TzBJZGxJXzVFLVNySjFReExNM3JCeDVNSGs1aUhJNTFzNkE4MHMxTUFMV3RJYWZFaG00VEltMS1IdVF2MVNOTUhiVTN1ZXFrdFZ5QUlzcVZuZFIwRkQ3NEc0YTlyQVN3aEQweC1VczBW?oc=5",
@@ -969,15 +987,15 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVhybHZCYWc5dzZlSTRNem03elp6MjN4Zmp3bkdMMG5jLW4xa3p4Yjh6TzZnQnMxM2RBdEpaeUlrT3RxX05mVDJNN01LRzdTY2dpUHZ0X05PWkRselAxVTZVT0tnYmhpSTEtZUczQkt2djNUM0lFLVFVWFZKWS14Z2N5WWZad1dOenM4ZmVoM1ZoZFNYZEVXdmtidWQ5RjFaSF9RQTdGbk1ZT2VPcVpZ?oc=5",
     "source": "No Ataque",
     "date": "2026-12-24T23:00:00.000Z"
-   },
-   {
-    "title": "África para quem busca aventura: destinos para explorar além dos roteiros tradicionais",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU0F5a0RlQTZnRzF2NmJRNURoWWlBZTRtQlF1VWZhTEttV3RtSXlyeWlDbUhDLWVBNEVhcXRocHN6U0NBWFliNVNiZXFzSWxBSWg2V1RsVkxRQzExSS1SZHhyXzhYX082M1VvSERTWVFsd2JWeEYtUzlNS3ZTQ1l5ZzV1WGp2ZnM0LVB1NjF3bjhEMjl2TThncDdRVjJ3d3ZtcFRGWFZvZm1SOFFtbU9jRjJwR1hkYzZQNTdXMmhhamo1LWxHelo1SlBJcXF0S2VyeVlzdEk0Y3lDS0g4aWc?oc=5",
-    "source": "R7",
-    "date": "2026-12-24T22:31:38.000Z"
    }
   ],
   "luanda": [
+   {
+    "title": "Seleccionador nacional divulga pré-convocados",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTMwMFdUZnJCQkxKR1dzeThMN2pCbzFGSmFYYkZvaF9MU3BKZFNicGhuN245bVJNdmx6WHBVR2d2YTM2dExZeUk5bUZJaU03NThmWjFFUEhvRmRQX25sMjRReEw1OEJ4UHJlM3c0TXd3SHVick1GNFd0d0I4c3NtRGoyTmt6ZXBrUUt3c1Nn?oc=5",
+    "source": "Jornal de Angola",
+    "date": "2026-12-26T04:47:30.000Z"
+   },
    {
     "title": "Angola: Preços da cesta básica comprometem ceia de Natal",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHJMeUtMakp6RnVlSzZZdEFqMVh3VkNGalJCblY0QkdxVUtjdE5aandDUzBTRlc4RWdYQngzTGw1ekhpRHpPNDdXNUliOEZ5TWpIYTdZRU9XbEtWd1c0TWE4ZHk5SWdLT3UtWWNib1REVVdVcGl6WWNSTWR5UTR3bzVhYmQ4dmwxUDRIOHdGYXZCVTktSUlrWGxhZXYzSmZiT0VqeWduVHFJdnB3cFFpM0x5UWl6alRlOVN6QlFhdw?oc=5",
@@ -985,10 +1003,10 @@
     "date": "2026-12-25T11:45:41.000Z"
    },
    {
-    "title": "Ministra da Saúde avalia grau de prontidão nos hospitais de Luanda",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdmg4ZWVvcTNwWS12a1Vmb0VLWGc2dWw2ZF8xWTBCeVdSN3IxQW8xNTdDRjFJNHN3b01CUWRIbXF3UlRBejhBZkVCbDhCbUQyejlpYk9RcjJVbTVxemkxeG16TmNuc2dmY2F3YW9NUHQ5MTNCblFmMi1Uc0c1S2E1Q0FfUUxvWmdSTW5TNE1Ha3FoQjM4MjdQRVVoenhvdE11TThvWUpwMlduNXdDdDNpZWZEalByYUFZNzI2c0hWSGpfOFY1RjVaR2U0dVdpVFk?oc=5",
+    "title": "Indulto Presidencial devolve à liberdade 300 reclusos no país",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE1nZkJyaV84WXdTdXhLTkxuWWxlT0tRd3J2M250QWlpMEk1Q0RaUlM0QnBDNG80ck5EVng1QWdGclViT1Q2OGZNZ0xTUlQ3MmJaQnNVRTRIZEtxa0xjM2oydTVEVDBDOTBnTXVTcEQ2bEtWSDhQSUVyQUR6VVo0MExIa2l3ajVHdkhRUmNLWklFSmZEM1BaZU1HYUZBODU5OFp6SzVIclRTTzZpc2I3eEdaOFY?oc=5",
     "source": "Jornal de Angola",
-    "date": "2026-12-25T11:03:51.000Z"
+    "date": "2026-12-25T11:43:29.000Z"
    },
    {
     "title": "Municípes dos Mulenvos celebram o natal às escuras",
@@ -997,25 +1015,31 @@
     "date": "2026-12-25T11:03:51.000Z"
    },
    {
+    "title": "Tempo em Chitato (Luanda Norte) – Hora a hora, satélite ao vivo e 15 dias",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBERlM4TWlPXzZaOFFVY1dtb2Vrc283ZHZTenRDdWJFSnJ5bUJ0QVNRazR2bXZrQXgwdlpoWk9iSjRPTDJwREFNdDJIOE9tejA2Wk44cHY0VzNzQUk2anVMOEozZDFkV3lMZXFj?oc=5",
+    "source": "SpaceRef",
+    "date": "2026-12-25T10:21:07.000Z"
+   },
+   {
     "title": "Municípes dos Mulenvos celebram natal às escuras",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXBkRlowOVVHS0xIVE50Mk12aVc3N2dfdVJRSXJTZTlXR2FmZXNnenQ4VUdNTnlDSDNTTUl5M1FsRk9qdmstY2hkZURZVW5acWZuOFAyY3lHb1pUNWduQ19mQkZELWZVVmxaTVZPbmlILThEcEdUR2JJTFhNd09rNjdQNmxaVjRxYUVTV2tUcHVpUlpIU0pvT2hFUlI2OU0yc3p2V2RuTlAzcEN1UXBKLUl3?oc=5",
     "source": "Jornal de Angola",
     "date": "2026-12-25T09:12:35.000Z"
-   },
-   {
-    "title": "Trânsito interditado na Rua dos Comandos a partir de sábado",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkpyUHRZSTZXaVhWVFRnWTEyalNyeUhXT3FkY2syd09wYVVhMUo1cXM3VmV0bE5KYmRwSHdEQUowVG1QdzcwdU53MVllaDhrd0dQSEpaeDlRbzMyQkNhMHBwZHJwNlItUnZ1UmFzRjBxZGZUcE43S01QQnAwZ1BUNFdmVDhoWlF3RWljeVRkdnBwR0lwTmZ2MGJKSWI0eDJkR21mV3RIUFpRdzFTOUp3MFpjY3dhYnV3R3RxanYwcHdMNFU5YkE?oc=5",
-    "source": "Jornal de Angola",
-    "date": "2026-12-25T09:12:35.000Z"
-   },
-   {
-    "title": "LUANDA VAI TER MUSEU DE ARTE CONTEMPORÂNEA",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mN3FRaWlkRGV3SUx4LW9TMW1YR2pkR3duRTd1RWZ0Q2pkZjdjWGctdzAydlNONVZrc0JYUkdrNFdjY3RoZmJJek5aY2RWUGlENm5HdENOUTIxckJZcTE1TDlqdjU5OEFYaEh0TjNMelREdXB6YXZvWQ?oc=5",
-    "source": "24Horas.pt",
-    "date": "2026-12-25T08:00:00.000Z"
    }
   ],
   "jerusalem": [
+   {
+    "title": "Saudade: Fran Augusti, brilhante jornalista, morria há nove anos",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHFlc00xdzhTdEJKS0QzRGxKQXZYZkpvOG5JU0NhaHJfelRabXdsdlZRN0Jad1JTcVcwem9rU2FYbDYyX0E5M2JMejA5Z05XbnhzbmpLYXVtZE1MVFBWbmU0QU9lRzltcXFSWTFhSDRJdXNkNjV6UVI4U1NCd3puaVpJYzFNWmFjelNlQkNIYUNxTi14UFBFZ0JMaURQVlh6Y0s4eXdB?oc=5",
+    "source": "Terceiro Tempo",
+    "date": "2026-12-26T02:43:21.000Z"
+   },
+   {
+    "title": "Israel investiga policiais que tiraram selfie com idosa palestina aparentemente desacordada",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckllZnNTWkU4dGFELW83Y2hUb0tzYWw1ZTFMQm1PZTlXTUh3cHpkd2E3bGFaaURZNEJSMDAxLVdFOWtreDJ1a19FaFl3NzRDa3JCVFRVbEpMWmdyb29TWTd4b0Rjc2dQZ2dMYktRMnlkZ1NWRnpzakxOOGJPUlJUT0tOYld4bURtNmZpVEZwNjVrX1J3X3hFeC13?oc=5",
+    "source": "NCNews",
+    "date": "2026-12-26T02:00:28.000Z"
+   },
    {
     "title": "Autoridade palestina pede investigação internacional sobre foto de policiais com idosa",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb244dmthWXBMdHhOVGJuS29lV0dqNXRYdzE5RFlHM2VIZVJ5QjlIZEFyR0tWbkR1bXhRY1FPVlVGaV9HLVhtRFlkNi12aGtEdVdmUVJSU1pDa0N2bWdya1I5ZTJ6UmthZHViUTUwRktNZWlwRXE0ZkZiQWg3ZTlidm9GRUNkZTJBd3VpTjlRUjlRVFJXSVZXQkhtdEliQTk4UXNuLVFENXZHbFQwU3IxOHpGWlhoeXNFa0hWN0xRdXhXTHBqc1lPX2hya1QwTGRBNXFJSnpkT1huZkF5Mzk5R3dVQkM?oc=5",
@@ -1039,21 +1063,33 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc0E1cU1YVk5fYURwSW4yM0IteE9TdEpLQ2JDVkJ4R2l4SFVUY2RBZ3MtTDgwOTNCQ0hqVFd5UDRjd0QybWVPZTAxeENhaU1yekE4ZkduZElJYWFNSDlyWU9raVh4c0U5eEZ3U1lmWVhNS3EydFRLbTUyd2llOUUzVkg2SHJIeTdUQVROUllVU2Q1eERISE0teU5saXBXQVBfeHFFYXRVcmxVYlVqLXk1R00xWXNKczhvdXc?oc=5",
     "source": "Poder360",
     "date": "2026-12-25T21:19:14.000Z"
-   },
-   {
-    "title": "Foto de policiais com palestina desacordada gera revolta em Israel",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU9xbDd3b0JZdDcwd1NSbVp2WHRuUkk0STFuNTVUcFZvV3ZKUUxFNHlVTXVuT3I4TVh5dXRBSVJ4a0M1Z21GSU1mR2pObXp4ekNGV2t4UkpRSTRxTnJDNWpSS0Q0eDlLMUs1VGlRZEdtTDVDVDFhZEJhT0JsbDBYbGY1ZGRZaWRtS1BYZDBDMDZxMm1MdTd3dHFWbXJFeHhFNDlNMUhR0gGgAUFVX3lxTE9XM0NZd1lOdW1PRnE3aVV3cjc1WEswT3FuaW5pdmFBMG4tbnhsYnJBYmUtNHJtQkJ4OTJhS0w0ZV9YdTQ2czhmYTF5SE11aWdrVElNT1hRellNanBxaDctZXM3MkZIYS1kQk55SmdhaHRkdGY5ZGgyODBWVXFZbXhaSUpGSHpNQ1NlV2pvcGVXbWZVVkpSWEk3Q3dtZGJUcUE?oc=5",
-    "source": "TNH1",
-    "date": "2026-12-25T20:01:08.000Z"
-   },
-   {
-    "title": "Israel: Os protestos contra o novo governo continuam.",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWlNUDZwRUdrbjJsRkJkYTBMMEJKamw3VTgxS2h1NDZRQnNXMGpINE9Zb0FGZHo4ZlIyYjlLMWpGTTRTeWhIdWRpLWRGYURyWWtqYnVsRnhoaHptdVFhT2lIbzNvbkN4UW9URmZBSW5ONnRMejZ2T0NCNFh5SjBaNDhB?oc=5",
-    "source": "Vietnam.vn",
-    "date": "2026-12-25T19:23:55.000Z"
    }
   ],
   "dubai": [
+   {
+    "title": "Lamine Yamal e Yan Diomande juntos no Dubai na pausa",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nQVlpMktDVDNyMDNibTYwOGlLWkx5dHpid1Y3bGJoWmpoMmxtOVZpZjNZYVk3b09EVGJPOFNHRVZIemlnVzZXYUpqbDI?oc=5",
+    "source": "jadwallive.com",
+    "date": "2026-12-26T07:41:53.000Z"
+   },
+   {
+    "title": "Lamine Yamal afina o remate no Dubai antes do dérbi",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iS2lmRm02MXVsdFd4WkZqZ2EzTU8yd1MyUzBqN3A4d25Xc3REb2FXcTZicjhVRC1Jb3lWaHA5QkpoelNCeHNWT1ZwNl8?oc=5",
+    "source": "jadwallive.com",
+    "date": "2026-12-26T07:41:53.000Z"
+   },
+   {
+    "title": "Capixaba Pedro Conceição vence francês em Dubai e mantém invencibilidade no boxe profissional",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmctS1JGOUlhODJoSndBS08xMlNaa3RBSEswOTc4bGk3V3JBeEp3RnFZOWFJdGdQWTNTQ2VZOW1oOXVqdm1MbURxWXRXanVIekhtUkQ3dzdqQTBiNk85bnFhNHNrZDRrMk8zV29wc3JZanZ1OHpxbTl4UkVSY2pJVl9wSm1NTDVOTFkwZnFobS1BMEpGcXMxUVFFRjBZOU1adWhFUjhpWEQzSzFjV3JJczRsTzEwRnR5dlR0MlpHaExZQ0F4TlNlZ1NjbXdGV2s?oc=5",
+    "source": "A Gazeta",
+    "date": "2026-12-26T05:20:00.000Z"
+   },
+   {
+    "title": "Investidor russo de criptomoedas cai de prédio em Dubai, e polícia encontra corpo da esposa brutalmente assassinada",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQ0VXc3JRRmhRX3lRRzVibERFQi12cThiMmFBbXdSUW9sV3hQWmxad0dnY0dTVnFtX0pVZU5BaVZsTHJqYXZHc2laczhNVFlEQ1hMTGFuaVVFWjNjVnAtNjRrdGhBbWlScnp5V0RUaEJFWUhkRUhSMGhWdC1UU2ZnM29NRmtPV1djQWRxcTlWNWZzM09xeFVLODhPR0lTYnBPR3VRVUlFbGlwUWZxUlZqS1EzSGFXYmdrZ19TS0NvWkI1bTktTUZmSjN0UGtUX0FIelo0UVJBMmkxRWtTc0tkQWVnWnYyQjFVRnhkVWtNbm1zRXd6d0dqZHpHUm9JLXlSWHBWaG1n0gGOAkFVX3lxTE1nNFpoMm1NTWZWcHo3ZmNFVmJpdVlodDZuRlJvZ0lCNFFpRGM2eUxJeERNT3JidjBBSThnbVl0V3BaaVRRNWUwclNPekFGQXE2d0VwdVA0Q0hQQjdvZk1wUXJkRGJEX3l0ck5FSHc3U0xSVHJTcW1DYUNyR3lXdVlnbVF3dXliR0t4dTl0bS1mQW43SWt5b0dvVUhHMjhQNWJzcnRkaGlGYmxZNjR6SlQ3ci1CN0JOOUxzQ20xXzh1MUZQTkY0NGg3VGRiemZuODlTejdVbVlRSmtQaDZDaDFsRVdmUFRDNlhKMWZBR0kwS1V3aHJPX1Z6Vm01OUFuRFJfMXZOSU0ySmVCV3JBUQ?oc=5",
+    "source": "Gazeta Brasil",
+    "date": "2026-12-26T01:41:36.000Z"
+   },
    {
     "title": "Resultado de Shabab Al Ahli Dubai vs Al Wahda FC: 1–2 — 25/12/2026",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZW9ZZlFJelFWWUZnc0JlekFqeTN6X1RacEI4ZU5leW1YOFBWcDAyN3g0cW1SSjdsd0tEWGdpWm41NmFadVlxOTB0UU82ZkpRZWVuNlRIYzk3ZGstVW0ydlhsWVZEa0pCbXY1ZmJtWDh6WkVmN1ZzRmxNYlJvZWxwb1pWdzQwdXRBcHVhczZn?oc=5",
@@ -1065,33 +1101,15 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkxHNFZYNW5VczRBX2JKWHphNG5DbS12WXVVNTQ5MnZkVEp5S2VJU2Zya0tXMTdtdjVYWVJ1MFdSSjM0Z0w5OFZSWmxvRUxCMTJkU1hmbkVkMGpDVDlTOW1qX0RvMVVUT2swMU5SRFl5UDdSUm1IaTFSNXJTVTR2elV3Yk1zVGMyRkxDcEJzaw?oc=5",
     "source": "ApostaganhaBR",
     "date": "2026-12-25T22:03:28.000Z"
-   },
-   {
-    "title": "Lamine Yamal jogou futebol com crianças em praia de Dubai em 2025, VEJA VÍDEO",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlRMY1hHQ0RXblUzS0pKck9jMWlNUVVSNmRkeDhVelVaVFliay1tdDZuOWp6SUxBTnd0dkJsaFdET19vNXR4Y2FQRTF2NFhORTB6SFRkX2JkcHRGXzNmZV8xT1dUQzJhOE1YSElLazJraW5OYnRCYjhpbHdKelVDQjU4M24zWkdNSE1kN2k1M3RGSXJNR1hSQ0tRdVk4U0h5SjBsdVZWUWhOZnVpSk1OYjlPUnM1SnJQ?oc=5",
-    "source": "Terra Brasil Notícias",
-    "date": "2026-12-25T19:24:16.000Z"
-   },
-   {
-    "title": "O americano foi derrubado no sexto round após receber um cruzado de esquerda. O combate estava previsto para oito assaltos, mas o árbitro encerrou a luta. A derrota veio após Paul também ser nocauteado por Anthony Joshua, em dezembro de 2025. Co",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRGRDSlZheUo4amJGVWFRSmNoWXhEZnp0ekltbkZYUl8xSFdOMDdCMXJicTY3WkI4UFJBMzFEdVJKaGQtV0ttSnFBc05DV2hDUWxRSlRR?oc=5",
-    "source": "Instagram",
-    "date": "2026-12-25T18:01:10.000Z"
-   },
-   {
-    "title": "Jake Paul leva nocaute de Cédric Doumbé no sexto round e brinca: \"Estava exatamente onde eu queria\"",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92YVF5Y3J4QlNHeFdoYkJvWjQ5dENOWU5HNmpSa0FZRFJTUmhtaDdLRXVqdkR2eTN5STQ1eGdTTHI5Qm85eXg2ZHc5VEF2Wmc?oc=5",
-    "source": "懂球帝",
-    "date": "2026-12-25T17:10:00.000Z"
-   },
-   {
-    "title": "Lucas Louback marca dois gols e brilha pelo Al-Nassr Dubai",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84Q2Y2OWlQLXMtOXhCUEpGZmJva1dkRWJRaDRDMTNFUEtWYS0yZFRTcmJJekFERFB5clBxTFlheGtRS0h0Ty12TjhMMHBTaGxtc2pnWVVGOUtGbkYwb1pGVHdlVTdyM21nVkFXNzloRmNPcE9feWVCdkxwQQ?oc=5",
-    "source": "futebolnews.com.br",
-    "date": "2026-12-25T16:26:00.000Z"
    }
   ],
   "teera": [
+   {
+    "title": "Teocracia do Irã resiste à guerra, mas insatisfação com o regime dispara",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkhuejVRVENpbjR1b0lzSTRHS1dZRjc3c3lpUWgxR0tYYnNRakN0X3VOd080b21XLTRLT2ppWkpId0JfN2xqcXJoSHJwV19xandXMGRKVFVSZEI1ZGR1RUNtMzN0enJLNjd5aDN1Z2trMm1xalloVm82dWFNcDVxNGhtVkJtaDR5c3dPOXNDNFpmc05neTZMTTlCcm9lQTFJSXRDZ3NyRVM1ZVd1UVpfYWRYZU9fTWlIVXVISmJn?oc=5",
+    "source": "Folha de S.Paulo",
+    "date": "2026-12-26T07:00:00.000Z"
+   },
    {
     "title": "IRGC do Irã ameaça queimar infraestrutura de IA dos EUA se os ataques forem retomados",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPajNnWE12RG1OZVA3VlV0TEQ3WEt4OW14V0tjSXZ0eno1RmpCenhlQlZXRE41VTdZNGZzejl6cE10bUJuOHpKRWZYX19SeUhRaU92MGN1OGRZSUxxOThKeWRMOXlvUndZVTV0aWItdzRTTmc2Q1pURks3TGZkcHowaFh3cmxKSlhRN2NrZ042OHJpT05zM2xlUGhlSTc2TkZNSUlPMFBjRU5zZ2w2Q0U4X3NLUTRWS3JWN3JLZ0hhQkJnNHlPWUVSd3Rn?oc=5",
@@ -1105,6 +1123,12 @@
     "date": "2026-12-25T18:44:00.000Z"
    },
    {
+    "title": "Por que cientistas iranianos temem uma van azul?",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcFJQRGx1SDRvTU5KTE9OVnpxcVZDYkdNWHNETkowVm9wNGV2a0tvQS1lQVFrNjNXbG5vSkVyZU4wTkp2MFZIbWJEWTZIaDVPblVwMy01Y2FfT0ZiWWRZRTFHSHVnb3AyUkFSMUJ6UDVaa09LSWh4aUoyWDB6Zw?oc=5",
+    "source": "Aurora Israel",
+    "date": "2026-12-25T16:39:58.000Z"
+   },
+   {
     "title": "O Irã alerta para possíveis ataques contra diversos alvos estratégicos dos EUA.",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVlSOEtRQWNqcFgyR2llOEFaVjRUdjBsbV9ZTEpjSkVVNFlpb1l1dzJpalczaG55TVBldW5CbGJoLWpNSnlPUXJWU0JxMUZ3a1dMbWdQSVhjU09aVllSWWFiRGlfQUxvNUxzUmEzN0s5LW9FVld0eHZueHhSejlYMmlFMDFieWM?oc=5",
     "source": "Vietnam.vn",
@@ -1115,21 +1139,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEM5UkRkLU9JRWctWjBjQlBKQkI2OUxyX0V2dUltV1h2eVlIdEstUlhiRm9xYlczVE9oXzJ6RWNmSUVPazNHcDIyelE2V0xQbjhRbWhld3hmcDEyS0NuV2JZQVprdVQyS2hWRU1jRThuMmctT21ZaXRMZkFGNmJRZmFteFQ1Q0kxdWM0ck1lYXVOYTNSTksxanJ3TGRlOEFPTmxTM1VUWDZhYWc?oc=5",
     "source": "Brasil 247",
     "date": "2026-12-25T16:23:09.000Z"
-   },
-   {
-    "title": "Irã classifica marinha australiana como \"organização terrorista\" em medida recíproca",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEd5NVhxSTZhYzVkXzdnc0xEXzFERDRRUm85NnlpaVRuSzN0c3cwZ1VKdk1NWXdtTUZ5amh2VVV4OWRzR3NEbXA1VXVZQzl6TFl6Ri1raFNCQ2hWLWNwdldqV0NOTmV3enJZd3N3M3poSlotNTQ3SWpybk10VXB6ejUtVnpKX3BfREc5Q0Z0cktHM0l4VW81aXdKUVFvRk9SN2Y5WkVycWdrUHhCRWlYdnJqWnVZcXhTQU94aXVfRlB4eno3eVUtUXZ6aDB5MzNhZUhLUUZ3TkpoYTM0WnBtVzQ2WDVWdy1KWWJhbktRY3B6X3hlQ2RfZzNSNkw?oc=5",
-    "source": "Terra",
-    "date": "2026-12-25T13:35:00.000Z"
-   },
-   {
-    "title": "Trump chama Cuba de \"falida\" e diz que vai decidir sobre invasão em janeiro",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEFoWUswaE1yZktLaHdHbUhLTnJldjBqeVlsTmx3RmpMZEJYazAtTWZ0YnBuRHlrWEwzbzdEM3I2cTlCcXpZQTJsSHZEOEFPR0UzZ1MwNU1MelJOM0hvcGRjRXVCazVhZTBzbVNfN3JtOVlNNmFwX1Y2eTlSQmdueko0M2RDaWdhN2c0SWJMejUzSmpYN1FsNFc1eVh6TTRDZWt2c1ZyRlQ4UQ?oc=5",
-    "source": "Metrópoles",
-    "date": "2026-12-25T12:59:00.000Z"
    }
   ],
   "mumbai": [
+   {
+    "title": "RF Young Champs: próximos jogos e resultados",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhdGZuZlFxZnY3eDBEc0FXNWdrckY3SmtJN29BS01sMnVmbzFScUxNcEc0OFZqTDhLdVI0MXppY1NjQlB1OUVEYXZoUVdockJBWE9yY3Bna0k1bFhwTDFZcDluTmg0X0N5dkE?oc=5",
+    "source": "Footboom",
+    "date": "2026-12-26T07:40:05.000Z"
+   },
    {
     "title": "Air India Prepara 10 Voos Semanais para Nova Iorque",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWU8xUkpvRFlGdWItOWthdGZzbzJOTGdsSW1LMkZHZldkLWt2d3phYVg5QzNaZUl1dHg1d3l2VTVYVDhlVm9DLWRUelAzRm9MVzAwLURiYk1Obi0zTWw4R1l2dnFud19rN3ZyVDVzOEhrbFlhY1RHQ2FLOGdKQ1lNcWI0WU1zYjNfZ0s0WVJacnFySkZrUnpMbTNpOA?oc=5",
@@ -1159,15 +1177,27 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZkFtLTJENnkyZ0hmQUZZLVZyelF0WDJnQmM1Zk9nam5IOGZXVE5jbWFkdmhLWUVhWEM3Ym9lel9nbnd3bWc4SERZUGpEVjBicjhlYXY2WjQtc25rd3JGa1hfYUpENVRxTnFVV0tIbGxvWGp1bjBnSWZYNVhSV0xoVE4tX2s?oc=5",
     "source": "Live Marketing News",
     "date": "2026-12-24T14:00:00.000Z"
-   },
-   {
-    "title": "Futebol: AIFF Mumbai Academy U19 - transferencias",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1hfN3ZLUGItd1ZTMS1uYUVhOHAyb3Z6ZFpyeG15RHBqeTJraDh2ckZUVjF4c0FkV3lNU3VTLTJ2X0RWZjRibllYR2tqZGVQZnR0dFJ5bmhGWmxaUzRQZUsyM05fV0FadERjcFcyblU0Uk5wVm9zSlp2MTFvVVlnTFRuVQ?oc=5",
-    "source": "Flashscore.pt",
-    "date": "2026-12-24T12:43:06.000Z"
    }
   ],
   "nova-deli": [
+   {
+    "title": "Preços do feno-grego caem no Egito FOB, 26 dez 2026: EUR 1.15/kg FOB",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQck9GR1FxdkR5UHoyWTNqbjlBYWQySFAtUmR5aWVibkYwUTg4NTNETTYwelJyanBwS29wWHpMaHk1Q3RhNXdlaFNkbGU5WGkzVG5sYUJhbmxsbnhvWGl6a3d0b3ktYkdCZjRMSUpyWEotbjZBejVOWEpNVzdxN204SnZnSUlnb0JLdkFKaTQtUjZHZk53bUxtemxjaGtwTmNnX0wxcjFzNi1jby0wYVI1UGxJYy1qdw?oc=5",
+    "source": "CMB News",
+    "date": "2026-12-26T02:00:09.000Z"
+   },
+   {
+    "title": "Ex-premiê de Bangladesh planeja retornar ao país na 2ª-feira, apesar de sentença de morte",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUHYwMndNS3ZSelNYc21YVHN1WWI3a1FyY2JSQ0QtLVRZZXlzclUzNFBrb21LOER1UFdUSlRhWVFmdVV6VWxJbDdRTTBha0NGRmVzamRWdUZhY0dPT2tJRW43VlJCbDY3X2hMU19oRXlFcjZTMkJKUGU5Ukh5WXU4R3dYcnAzU1dGcVgyaUJlT1B6dnRJWkE2ZmxkSXJuVHFHRFRVNzJlY2cwTWw2V2NGaExYaVFSRUN0ZUhzTmdqQ0tkay1FeUxyUnJtYjhhOFk3QUZoRHd3SjNPTHha?oc=5",
+    "source": "Portal do Holanda",
+    "date": "2026-12-25T11:39:00.000Z"
+   },
+   {
+    "title": "Preços do cominho caem na Índia, 25 dez 2026: EUR 2.48/kg FOB",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmp2RDgya1UtZldUMDFYLVpzeGFadm1hUzNDV1hFR1k0X2lqWS1VX25KejBkemdHemk3UlB6UjBnV0RxcFBuZTdTcXROcnBNMFVhSjVBd3BORlZIWnhGeUhmWjZYMEVoSGJlU3NvSl9zb216WFdHeWRuekU3Yno2VXVYMHhMa3pUOHRLaTViQWN0MG9LVGhvdWhR?oc=5",
+    "source": "CMB News",
+    "date": "2026-12-25T05:54:37.000Z"
+   },
    {
     "title": "Preços da noz-moscada caem na Índia, 25 dez. 2026: EUR 6.75/kg FOB",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTJyRXZuZUZrUWhhcl9ETk5Jc29LVVV6R1I5b3hWTk5tLVJWNGNnX2ttdWNZUGFLV19OU1ZGR2lJOWw4SklpNTdLbTJpOWlJQnZBTG53bEo3M0U1eFBMS2RLZXRJWnduR0N6ckRNZkJ2MFJsb1JqdS16cGNXaTVLb0VGSW9kZFR3VDVUNlp1bUZnYjdFSHdxVWg4M3ZXcHp1X0s0?oc=5",
@@ -1181,31 +1211,25 @@
     "date": "2026-12-25T05:42:21.000Z"
    },
    {
-    "title": "A ONU está instando a Índia e Bangladesh a concordarem mutuamente em planos para devolver Sheikh Hasina",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOVpjSDl5TURjS256RXRrVDcxTGF2eFZfNVZiVUJsUjJDZ3BoWjkweVlJSW5LNzY4OUlwYkMyaWJLVWhiY2hlN1NBdUdINHNmSUNObThtVkgza0xfOGFweldLMGxkeVhkN1JQcmhkaUxhZS12ck91elBIa1hkeTRTLU5lSTlrX1hSbm9TWkc1U3RtU2xzVTY1T0NtVGEteVptTHRMakhMUkxfX1gyMThVSzBUOWdtS3JRc3lFNG5XUmFNU2VnTlVlV1htSGt1X0RqemxLdlRGT1lGSVN1NDFVREpR?oc=5",
-    "source": "Segunda Base",
-    "date": "2026-12-24T09:49:45.000Z"
-   },
-   {
-    "title": "Preços do cardamomo fracos na Índia, 24 dez 2026: EUR 32.5/kg FOB",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFY2cUt2eEJoV2oyS01kME5iWnZ5SUYwSi1kb2ljeHo4MFVuc3R4WWN3UkJGOGwzOGtxYWN6UEZKTEJZaFcyV2xkX2ZGRDctNE5SOHp6MG9BY2FLNXpwTnp3cnkySFB5eXI3NGJ2aWk1WTNGeUlxN0xTdkMwblZnQXBoOEJ0Uk9NNldmY0JZYWFqUTN2TDc1OWFpU20wdw?oc=5",
+    "title": "Preços da chilli recuam na Índia, 25 Dec 2026: EUR 2.27/kg FOB",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHc0Tl9qQy1Mc1poYzlxTE9XcGJuMzVRNkFNOGFfTkpyTXNXVE8xRW8zS3UyUzRQaElRWDhTYWNVU1FCRjBUYnVyOFdtcmxSeDBqbUxEUGZfeE5FdllCNklURk00VVhPcHZZUU4zR2d6Ulk3OGdzR1ZWOGFJTEw5YTJYVmNiVmswRWdtTV8xVk5UcXNFSVdWQVRSZnVGSnVSRGc?oc=5",
     "source": "CMB News",
-    "date": "2026-12-24T07:44:44.000Z"
-   },
-   {
-    "title": "Preços do macis caem na Índia, 24 dez. 2026",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRnhRWnUxNG1lbTV1TFkwaVVkbkhpTkR0MkxBUXR5alZxYkxZbEZIV0RxeHpwUjcxX3BQT2I0cXZUMkRDbDJ6czBMN2hlakd5dGF3M042M3ZmbHRfbG00OVo3SzNSRngxd2paNTA5OVhBTWIyYm93aGpzXzdZN3pJMjdJS2xVYWc1dVVSY2RTOA?oc=5",
-    "source": "CMB News",
-    "date": "2026-12-24T07:44:11.000Z"
-   },
-   {
-    "title": "Preços da noz-moscada caem na Índia, 24 dez 2026: EUR 6.75/kg FOB",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0tEN1FhRDRwNFpwQ1FoT0FfV2dqR0NPNDItZUJIZjM1UE9jUDQ4Uk5ncWNNd3ZHd29veEF6d296WUxLb0ZyX0gzdTROeVhGdklXS3M0YUplb2JodnJxU1JTbnRFVjhERUVVa25hcnVPd3RmT29FU19vSS1waTFsVlI0RjZPWmVGVHZTZ2liS1ZDbEdGei1OcEZRODJxZ2t1bm41bFZydUR0bE44?oc=5",
-    "source": "CMB News",
-    "date": "2026-12-24T07:38:50.000Z"
+    "date": "2026-12-25T05:41:19.000Z"
    }
   ],
   "singapura": [
+   {
+    "title": "Da infraestrutura digital à otimização do valor humano em cidades inteligentes em Singapura.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZi0xNGUxOVVYVDlJcFJnWFRnbDYwYXdmTzdwMzNTd2NXbzZVWlpELUxkOV9obGdDaXpQVjRkX0ZLcFMxYUVjODZLbFJPOFNxWVNXUXNiOFE3ZkMwMkVNYm9mOEtFdXRhcTVQYkFQS1VaSkVodk9hQXp5OWJOUDdxTmZsLUpCTjdQNXJXRTVEa0QzR3hjcGdnQWVRRjdhXzdlZFBqcmJMdzdFWnhjMjZB?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-26T07:49:56.000Z"
+   },
+   {
+    "title": "Tether ajuda polícia de Singapura a recuperar US$ 3,84 milhões",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVZYalBrbkVSMHNFcHh2MWxaVHUzTWNqcjFVcWt0VzRrc2tKZjIzMVByQ1QxWWUtZXVXelFqV2UyRG5GNXFqSTctWXg5ei0tc3FfVDhjc3FzLVUyaTkyUU5Jd0VQMnRuS2dfUzZibFFWTHpkRGFKRXQyZTh6d09rYjVJX0dtaUNKZUdlU0dyTQ?oc=5",
+    "source": "Webitcoin",
+    "date": "2026-12-26T01:01:33.000Z"
+   },
    {
     "title": "Faturamento com itens do Major de Singapura foi de apenas R$37 milhões, aponta jornalista",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGcyVWlmdHZPU1lrY1NlSEhvT0gxZF9tZG13S3NlQmEyUDVvUGdQT2s5bG1URlBlSnAwTmQ2ZkVIZDQ5dmJ5VnhZS0w4N0RsMnh2VmV5VmVhRGd3eXFZT1hOak93Zkhpd19NSloyVjJGZ0QzdGZZMmlBVXpTZDdEb1hBdDNIVTBieVhvTjBTTG1VUjFHSkhWSXV6Z2E2amVXNEYtcE8wdk1EWjl5NlJJYl9aQQ?oc=5",
@@ -1229,21 +1253,15 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1h4WWtTb0ZkMGNpMHBaSHlBdjVhUWtNS1AwcVZLb3ZtYUZ4OHBrZUVTSWhRWEx2dEcyMnY3Z2gxS2JkRFotUzNpZGlXSHM3ZTZfOGJQQkVoeVN3dGhQa2tkM0lybHlmWHBiYlhNOWQ3UzU1RnVUdGhjTlNxVEsxTUU3YlpLcE9BRWtDWlNQTG9sV0R5QVF2S0FkYlVJOTJFM1FpODdFUmZJcE02TFREaHFXam1GajhVUEUxeTVsQlBpNXdiem5idTgyc21HbGpKNDVnREl5RWFYRnFF?oc=5",
     "source": "TIKR.com",
     "date": "2026-12-25T20:54:28.000Z"
-   },
-   {
-    "title": "Singapore Airlines oferece 30% de desconto em trechos selecionados no KrisFlyer",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmMwbGRIWnZCNnJoZncxeUJ4QlZ6Q0k1YVRyZ0xBRndLY2lxdXNJbmZTS3pCMDZHQ1dia1ZsbkFxN1JJSnJGNXpocnE0YXZNXzQ5OVRYVS1aQTFiWWtxR1dlSTRvMVBEZVRNTmxydFVPakJBcWFqY3dUMmJTTHo5blNSbS1aU1EzUElSV0xLRjEwT2V2N2JYLXpZUXZUUXdZaFd1cU1B?oc=5",
-    "source": "Passageiro de Primeira",
-    "date": "2026-12-25T19:30:13.000Z"
-   },
-   {
-    "title": "Singapura, dados de 1,1 milhão de pessoas expostos na saúde pública por uma pesquisa online",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ2tsZ0ZVVHc1MVdhSFhDMVVDTlV6U1FCVEgwSER5VFVoQjM5UjkzY2pXZVdSWEpaQmM4S0xrckR1a3p0Q1FNeWVDTFM5dU8tQWJaMnVwWHZTalJ6WF9XV3JtdVBIOWRaRlptUDBIdWh1M1dic3dRLXR2Sm5YMGZJb2N0YU56QQ?oc=5",
-    "source": "Pasquale Pillitteri",
-    "date": "2026-12-25T19:08:28.000Z"
    }
   ],
   "jacarta": [
+   {
+    "title": "A contribuição do Vietnã para a trajetória de parceria e desenvolvimento da VECONAC.",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUZnNmYyNUVVazJwNFZuMkxRMVUtajdMaGdhRlR4SVpSbXZYU0RQSWpHMlBhcGROeXVlSVRLbkgyVEFoaTR6LUF4NW9HajBZR09tSVFYSTMtUXNVTGVURkRjRzVCaHB4M005Z2d2WDJ1cWVzRW80cWNGRHNBX09pVHdPclJTRERBWm02NlU1eXZxYVZaNU0xNkFR?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-25T12:10:15.000Z"
+   },
    {
     "title": "Indonésia isenta de imposto de exportação 1,9 milhões de toneladas de óleo de palma para a União Europeia",
     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMWtTN29PUTZqTXFEdTlXU2FsV3BEbmZjRVNSeWZ0amI5VVU4RUpEVnlmUkU4bVJHQW9LM0hkYmctMlFucFZicXpTSEF6UXJVM3NRdjJNSkRIT3A2WEk2UkZEc0h2ZU9SWXRaWUZCdzhscXNtdG5CMXU1OVlVdl8yN0hnQlVNM0doN2x5Uld0UGJicVBybDNKUmEtY1pYeFE2LURXYTFCQ2xIRW5EOTN6alZvZlRTRzg0bUdVRUQzWWlXT0ZKa3AzdWdtRDNITm94cWtURElQazhXYlFQSXVCSXpZcC14UEhoandydktrc0NsaXBNVkZwc21ldUN4MnZobFBNWnFkQW5ySVU?oc=5",
@@ -1273,26 +1291,26 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORS1LUmNuMWg0UmxFdlQ1XzhnR3ZMNldGUGxzcjQ4UmNEa1FNbElZbnJ0RnNVNDZFV1Y4WVI0MmtqSVBhb2Q4TDlvdWtLbEtSV244TFNsVERFSTF2MjFtM3VEd3RQLS1MMXJkRVZNWUxEV2daVEg1MlNkVXJfWXU1WDZaMDVOc1VDNVJFdllLR2NRVXdQMmdUVTFqVGVnZWRWMzl6dExuYnJOTUE0ZWlFaDJXUW8tclUwTWZBZlhET1A3aHBGZnVzaU9uT03SAdsBQVVfeXFMUFUwSEk4X20zcG1nNkJpNnRHTmhEb0g2bFpqY1d2VkxldG9MYnljcWJzWjNxMFF0cm5nQlBzWlhDN1F2VjlLbkM2OW1fNlRmYktLd1EyRURSMlFvZUVMMmZpUWVuTTZCczlNU3BKSGVaYzhDSWF1VG9QVlBDbVEtNGpLTU92bGFQRmFScS11V1B4emt6QkNacEd1X3VlXzJkbTBuWEE2SlcyQkRDajhfV0ZOTXVaVmJ4bUg3OFo0N3Vtdi14eVJYMDJsTWU0b1lJRjlMd29LWUFKbHk4?oc=5",
     "source": "O GLOBO",
     "date": "2026-12-24T18:20:28.000Z"
-   },
-   {
-    "title": "Filme-concerto do BTS e comédia com Jade Picon chegam aos cinemas; veja as estreias da semana",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkVZZk5rS3l3OGEyT0hLeWtuZENXNm1pNlRGOWhJNDhaRUFQN0dwOGJPaXdCMlJLdjNyLUowcFZiTTNHS2xPLVhIbGpVY1VwSnlyVlAxRHY0MWVRdWczbTFfSjc2OW5JYThXMGFpaTBQd2M3el80bFU0X2FmRmVEZ0d5Q0RlNnZxQnhLTmZzUGdXenBtcTNENnlxeUVSR2Q3WFFPZG5TS0UxWU5ENkxqcjI2QU1NYjR2VzdhYzlGWThibGpiSWprLUFKbWJhVHhjNTJZYmRnSFlZdFE?oc=5",
-    "source": "Guia Folha",
-    "date": "2026-12-24T02:00:00.000Z"
    }
   ],
   "pequim": [
+   {
+    "title": "China, Myanmar e Tailândia detêm 478 suspeitos de burlas informáticas",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUVmMlF0SzR0UXFxblFsTFNGX3lyQ3NySFEwWW5VNmw3WkR4d091WWxqZzFPd1JkZEcyVWNjOW5tT05SOHlHOHhpUjVITGFGcnd4X0VKWHIzZXNydlNxM3RWRDYwX2RaRDYwelZGTXZBcGw4R1M1YVZlX1czalJ5bXZqNFRzcXIxVzJIbzBvRXRvREtwMExfWlZ6cVZoRGhEM3NhR2FrNmxTQQ?oc=5",
+    "source": "Correio da Manhã Canadá",
+    "date": "2026-12-26T03:14:43.000Z"
+   },
+   {
+    "title": "Economia: China anuncia mais estímulos para 2027 Ministério das Finanças promete ampliar gastos públicos para reanimar consumo e investimento privado, sob pressão da disputa comercial e tecnológica com os EUA",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYlhEOU54TktRbUNvYkg1RkI4Rm92Q0syMkhOV2hwQ3M4bWh1TE5QMGRVd1BpVXp5WkFZMHZnX09WTzZ3TThhQVdUTHAyUG9pRDYtaVJDWmhwWFdiR3NlRE1DNi1tR1VXbnctYlljblVNR2dtR1RxVFNSd1ViZzVYbFpCMjh2U1Zrbl9mcVV6ZTZtUXdtMWZwNkdicUw3Mzg?oc=5",
+    "source": "Portal Terra da Luz",
+    "date": "2026-12-26T00:38:55.000Z"
+   },
    {
     "title": "O fogo que ilumina Pequim: a China e a aposta brutal de transformar lixo em energia",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oN0xTU0YyeHJFZ09RSmR6WmlSRmdzYURPcDBiVEdNNzJpeDZKdnFqX1pOYWZSQjBCaFdXMUM2VzJyRXBiTEVxX1JfT3JCaTFWM1d6Ti1Tdjc1QWF6OVJzdXFXY01MUFpqUi1IeQ?oc=5",
     "source": "pravdapt.com",
     "date": "2026-12-26T00:34:00.000Z"
-   },
-   {
-    "title": "Economia: China anuncia mais estímulos para 2027",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdnJvbE5tVm10NGtWQ3ExNW1hc2c0aE1RWmFNX05iYVRQX1N5a2VTY1RORlhuUk1sRUdqMkdyeGt1c0d4eElhc191MUpFQ2RMQWdBOVQ2UGJqTTFhenJNY1dlTWZuZWxJV0k2ZWV1elZtS3hkVmZZRlNSMjJsQWVjM1R5bFpnYld2bXU2ZUdqZjY3ZDVq?oc=5",
-    "source": "Portal Terra da Luz",
-    "date": "2026-12-26T00:18:55.000Z"
    },
    {
     "title": "Trump diz que vai sancionar lei que restringe exportação de chips de IA para a China; Pequim ameaça retaliar",
@@ -1311,15 +1329,15 @@
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTFItdW12Z3d0ajhwY1JUWHRpQmh2cF9rMkFjR1ExSGYzWmozT3NpN0NNck1QUHFGd1BfaHFwWEVGNE1McllfRUlBcmNGTHFKNkVZM0o3R0pJOEdzajZFNjlQUnppZGE0OU5fbk1VVmRyUHZhaFFnT05wQjByU05wUUplb3JDUHR0Y09yVHl0OHhBSzltbjBOMFVHcEh2SkFnU040c2RxSHNrZFdEckhlMzQ1YlRiS19DLWU2U2x4VDlGYWNLM2lZRWx2WHdJM0VIcG9TUw?oc=5",
     "source": "Tribuna do Sertão",
     "date": "2026-12-25T15:53:00.000Z"
-   },
-   {
-    "title": "Trump diz que sancionará lei contra acesso da China a chips de IA, e Pequim promete reagir",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVjlDUGg4SFQ0ZFM0dzFXNUp1WVNRRElYYVpMQ09uTmJreTdoTjA4eTdTWVJJODcxaGFJRHlRLXV2SHBsUmFDMi16WFJpaEZnRldhcDlrMEwwQnh4dmZtdDRTc0RpTHBxU1BEM2tucXJvOGdSc0ZWd1Q1QXJkOEJhd0l4Z3QweW54T2Z2Z2czeEJoMExaRGQ5aW1XSkl0c0JWekhwTTN3aGVqNUNCdmVfc0ZjSEZZcGhSdzI0SUIwQUU1STFEZlE?oc=5",
-    "source": "Jornal GGN",
-    "date": "2026-12-25T15:18:00.000Z"
    }
   ],
   "xangai": [
+   {
+    "title": "Estátua de 7 metros de Cristiano Ronaldo é desmontada durante a madrugada em Xangai",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPeGFSSFJXY3Z0TWgzVnYtWEdJYXNPQXh5S3VGLW1jeV9zaHZuVW5BamVtcUR0NkJFQWY2b1dLbkxpSzZ4aU5yRDVpWDFaWUlPcmh1NXBrVQ?oc=5",
+    "source": "懂球帝",
+    "date": "2026-12-26T03:20:25.000Z"
+   },
    {
     "title": "Bolsas de Tóquio e Xangai caem no Natal apesar da trégua comercial",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUU1BdFdCdVNyM2QxUWprUTRaZGdzbTFpbndmNV9aVmY2S1RJYVhfU25tbENmTHBHdVB5VTM3Nm5nUVZJTVZMbUQ3eHhmSTlJQXZyb1hrU2lVTkV4VWZfRU5tNjNaeVhodmprT0VkYTE2Z0JfWFliWml4ZDJaVGo0THlNdVZWWlJmSHZLZ3RLalJyc1VBdmFNSzd0akNGa3NiNUtqY2VtRDPSAa4BQVVfeXFMT19POURqNkVUa2tyNjZfVHpLa2R2cy1pMFZ1RTJMa09XMFdNLVhFbW9INk5Dano2SlFSWXJpWThCaDliYXppLU8xdjl5MVlyOEdRc0hTbEJmdlVXaFJHbVp2ek51NFJ6UnFDbjZZdmpZYnVONUdCOVhoanFxczlzRUtuNi1sLTZ2dXJETllLYVVlVXRpM2tUQ3RscGhXSWFLQUE3OUROWFBRU1FZYVh3?oc=5",
@@ -1349,15 +1367,21 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFBJVWVreTJ2dl9ITHZjOVJTblVWcy1zM3BIdWNCRjhTX3hEVENsWE1PZy14MXZKcTJydnJqRHZkU1ZFRUR4ckZNTUhaME5lNHJBM1QtbmJieGdSVGdHM0pxRVlwMWFocURXaHpmWUJmeHdGYmxPSkYyRUltTDRtWldHdmNNTWZhUmlscFlpZ3BIaWpFNWZiSnZkRzg5VWhnZ0J1akZXU01zZHMtbjBORQ?oc=5",
     "source": "Tribuna do Agreste",
     "date": "2026-12-25T13:54:00.000Z"
-   },
-   {
-    "title": "CGTN: Resultados para a população: Como a China coloca o desempenho da governança à prova",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTHFNaVN3aHN6TGFTb05vaHJUWFFHVGlXQjZvVlhPRmF5WTZMN1ZrVTRveGg1T0hMWnB5TmtlNmI0RXVRTmlETTdNdm80RmRLWW9CVWNUMko2MEFGMkFpRm5paTRMR3liNlNYNVlXTlplNWwwRy0xMjhhbmVNMWp6VHhqRWZPMHJhTUprYThxWVVKQ2ViNGduZzdJOWxPSWF3VXNKNDJ6b0lfdlFwRzRqWVpISWpWV3k1ZW5KNnFlSGgyQ0pEXzFwaXRVS1BURDBTVndCWGVBTGRGXzFqclpGSVZUWmhKaTQxYlNqS2V6ai1EUmttYl9oTXMtRUh5UQ?oc=5",
-    "source": "Estadão Blue Studio",
-    "date": "2026-12-25T08:06:18.000Z"
    }
   ],
   "hong-kong": [
+   {
+    "title": "Pequim já desenha o modelo para Taiwan após a unificação, diz ex-deputada taiwanesa",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzAyQ1pHTGNhaEw1QmtyQ3hDTEdZd3puaWQ1MGlIa081SW52bzlvRGtSUlJfeEE2TU1neFNsODJ0SmhCV1VyblpoMnIzbXdraks3U2Jma0ZFTko2LXAwNnVLRm1CZDVkMFdFOHRTOTF2YXhQWE8xdjhwaUFETkR0cDRxSk91VnRyS3Z3TWsxbjNRaHEtVndRWHB6U2Z3NlVycXlwcDJYWFdGaXpWY0VuZ3V30gG3AUFVX3lxTFBkUDBmTFBwa0w2ME9zSmhPYTk0aHFQZGpkcGZscXpKemhEaTdWTWxSRlZ3azU5UUx1dXRyTm1MdVVqb3NkVy1YUFN1aWtlX1ptSzlfUEVQNW9HTHNyVnhndWdtQVBZUUxFZ2dIN1hfdkVGdXNCZGtFaDNUMnhxeER3aUtFNTJiQlRZZWtaY3JXYlFaNkNyT1hLNHRoY2gtWnRhV3RmWF9OXzJ2bTFYeU1OZGhoLW1OQQ?oc=5",
+    "source": "O Cafezinho",
+    "date": "2026-12-26T02:20:00.000Z"
+   },
+   {
+    "title": "Maior empresa de energia elétrica do Japão vende operação de mineração de bitcoin, e uma fonte termal pode dar novo fôlego ao negócio",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXJGX182UVJoazh6ZlJEcDVnb1oyamFGcG1TRldrdTZNdzdacTJ2OWNRUDV0bDBJaUF6SmpxLVZGbDJlZHJiOFA2NWk3ZGFJakRGUDIySlotQmdJZFBfdkQ1czhIZDJFRHZqYmpQOFFIUlhrZGNYbFFUamJzb3Fla2FXeWI3TXJvWmJOaDlMS010eDVMVzJQZm1RX1VvSGxkZzk5SXc0eWdCMmI3T05TV29Mc0NnTzJieGVkRDZHSEN2aWtlaVUySno0Q0Y5UW9fSUZ3ZlNwSkpEeTg?oc=5",
+    "source": "CoinDesk",
+    "date": "2026-12-26T02:00:00.000Z"
+   },
    {
     "title": "China celebra o Natal com espetáculo de mais de 10 mil drones",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUdMOGU5TXEwR1NOMnVRSURMbHZVdnozQ1g3SE9KV0N5eXNsNm00OVVYdUIwU3BENnFUbW54T1pMWXpEVnRWZTdtdDEwM0JGS0pJZU5CbmFieGNKTTF2TzRSTUdMMGM4MDFFM2pSRy1UN2JhVk9oeGZKZ2ZTcTBUcGJnalZFcmVPNF9vY0dMME5uVXpjR1E?oc=5",
@@ -1365,34 +1389,22 @@
     "date": "2026-12-25T23:34:00.000Z"
    },
    {
+    "title": "Ao ganhar quase 4 bilhões de VND na loteria, o homem ficou estupefato com o resultado.",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekZnX1N2MVFLTnlJU2oxa3FZNjVTUXh6N0tnbDUybXlvWUpZWHM5OVVrVDlfS3dyVnRzeWxoTDB6UUlCeVZ1Z084dXl6MklMMGxLRlQ4UHhtbDJITkRKODVvR3pJeDdDNlQzM0lLVlBiQU83WWtaWXByTFJIcDUyS1luVzBfQURoNGxBRlVtUEk0bHc?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-25T21:51:00.000Z"
+   },
+   {
+    "title": "Veja onde os 20 melhores da ATP e WTA vão iniciar a temporada 2027",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUlFcFpzNlNfelhOdXlyMGdsYUl3cVY4VjAtbGprS2FQYkpkVzFjX2JfblBGYXNmZ2lnTGdzc05xYUZSTFJKcmRYWlA4WFM5ZzNpYWp0ZnZFYjl5UEpQVmIxVHpHVHFEVGh5Z0h0ajZhOHdJQUt0b2F2NlhGSkxZaXlKM2dPTmp4c0RKZTJzaHlUU1dreFRSbHJjbXo0eHFyZkxyNQ?oc=5",
+    "source": "TenisBrasil",
+    "date": "2026-12-25T21:33:00.000Z"
+   },
+   {
     "title": "Hong Kong Exige Qualificações para Licenças de Cripto em Seis Meses",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2dMejI3NFAtT3FNNFdnWmEzc2hocTI1YzhMS05QYl9sQk4xVFA1SUxJNmJXRmRhRnFuS1lxWWpSSXl5eHhSbmtvTUJYUGZkLVo3VG9JbVE3Wk4wcWJlWHpvM1VrWlQ1dlV0NUdid19EQV92Y056X3gxLUkzVEhRSXBnVElqUGVRYjZ4TkxrMHFPWF8tNWNuX0RhcU9oR2JP?oc=5",
     "source": "FinanceFeeds",
     "date": "2026-12-25T20:40:12.000Z"
-   },
-   {
-    "title": "Hong Kong ilumina o céu com 2 mil drones em espetáculo de Natal",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NZkQzOVA2N2IzQWh5YndhR3V0SlFWMlVxTVotLW9tWjBEQU40SWcyeG5JSW9vQUNXMk1QQ2o3OEQzbnZZSHRmdi1aVUxYM3R5UFJkTjR5Rk1pRGxmWnJ6SnNiNFE0S1BMU3VUVTU2a0l2Z1RxRGVCMl91TmdCeVU?oc=5",
-    "source": "GPS Brasília",
-    "date": "2026-12-25T20:00:30.000Z"
-   },
-   {
-    "title": "Estes são os países com mais bilionários do mundo e Brasil fica perto do top 10",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXZmYUMwc2Z3QU1TLXdwd0duVjBtaUItSXltMU1TeFBCRm9fUzFwdlVoanRSMDZPZnRkX1p5SG5EVjBkRzhoM3pxeVJ0NlR6eHRnNTlCU0psN3kxeDltZVFHSUtsdVhkQlM5dVR6ZEstOEhTdG9HTWYzQ0RRT1ljdS1NYXRWdjE4d1NoR0ppY0F0bmQwdTF1SzFOc3hfMTh4dWFlMkdnanJDWHZFN05VTEdXSUNTVFJJ?oc=5",
-    "source": "NSC Total",
-    "date": "2026-12-25T19:11:49.000Z"
-   },
-   {
-    "title": "Homem voa do México para Hong Kong com 26 das menores tartarugas do mundo na bagagem, e a alfândega de Amsterdã encontra todas vivas",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPek0zai1zR1FUOTlvZTdKRzNIS3pLcXRJc1JYT290bExGbWdRVDJDLUpQb2VhOEdlaVJrRmIxTU1MTEhhRi1Ra0RhSEltZldwcmtjQ0JHYTc3bngwYXpqcjYxYWs4V08xQnJRRmQxNkRkaTBRc2JncGM3REgtaGN5S0RB?oc=5",
-    "source": "Super Rádio Tupi",
-    "date": "2026-12-25T18:10:11.000Z"
-   },
-   {
-    "title": "Restaurantes de Hong Kong esperam aumento de cerca de 10% nas vendas de Natal",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFJuZW1YVUhLcTZvSDBpMTVmRlRnNmtPQmhZRHl5ZHNOSXZIUlY4TDFuYU1Bbk53VkszaHlxN0hwblRTMnZJUlh5dFQ5VHhTaWZQM3ZUYmlRanQ1US1xQURZU1hta1IwdkNWbE9EVGZRZUZVWVVCaGgydHRvNC1VV2RpME1EVUlCcjhkeEhwdnRmLTA2OGRHZHlReUNVM2dtSGk5LUk0NllSMHNB0gGyAUFVX3lxTE5QaVItUFlyeHpKYTh2YmR1STA2aXMzalFWSTJ2U2pIVEZNdEZVa2o0S0hNLU1YNUlUV2x4WjlSYmMxX0lTLTFEU3lFcDlXRGN6SWxuTjhEWXFMWHN0QVZNOW04Mm1nNGd3MGlzRnNabDVvZ0VCRkFWNW5LSV9iTGRtVWNoem55WnY1X3k4VXdWWEM4RFZEa2xMSFEyRlpxUTFKVmJnZmg2SUxiZmV5aGludkE?oc=5",
-    "source": "Vinetur",
-    "date": "2026-12-25T17:38:49.000Z"
    }
   ],
   "seul": [
@@ -1401,12 +1413,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEVwV0owVDJTc2FrYkd5Si1pN2xvcnNlWTJyLTc5d0JXYkxrQXRaRUlLcms3Q0VmYXdRUmtlOFBZNF9OZHBGRGN1c0tIRzk1R2pzbElGM01XT2loWEZVVU93MGtGOTNnUkcxVXd1aElVc2pweVp3WlpsZWdtTElJV0RnTk04MXJqSjJvNG1VVWo5MlZjLXdsenFXdHg1bDN1clZPRTFjUjJLbGZwZjM5VjNNMUZhNVZoLXI4VmZZMWZPUmlqcU54d0hpdw?oc=5",
     "source": "Agência Brasil",
     "date": "2026-12-25T18:41:00.000Z"
-   },
-   {
-    "title": "Coreia do Sul diz que suposto ataque com IA expôs dados de 860 mil viajantes",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUtuLW9zZ1hSWEk3aThSbFkyNmlNd3Vmdm1aUkdOeFhiUkdOOXpMa1pVQTNRbkJlMDlDM0pWcjAtdzRnbVFjdXptRlpyNzVhTVh2WGd4TzNoMVd3QlJNYVVEbzM4Z1lMa1dxNzI2Vk1DbWJYUFZBM3c5THJhcmxUMkJfc19fZzkwbnZwcjJzeGZ0cm90TFFrSk1oVlE3ZG0tLW04WWJBb29aZDR1aHp6ZmR5dlBwUzRPZktxWmcxLXdGWTFiU1BaaWFFX2VPd9IBzgFBVV95cUxNVUtuLW9zZ1hSWEk3aThSbFkyNmlNd3Vmdm1aUkdOeFhiUkdOOXpMa1pVQTNRbkJlMDlDM0pWcjAtdzRnbVFjdXptRlpyNzVhTVh2WGd4TzNoMVd3QlJNYVVEbzM4Z1lMa1dxNzI2Vk1DbWJYUFZBM3c5THJhcmxUMkJfc19fZzkwbnZwcjJzeGZ0cm90TFFrSk1oVlE3ZG0tLW04WWJBb29aZDR1aHp6ZmR5dlBwUzRPZktxWmcxLXdGWTFiU1BaaWFFX2VPdw?oc=5",
-    "source": "BOL",
-    "date": "2026-12-25T14:17:26.000Z"
    },
    {
     "title": "Enquanto Goiás enfrenta onda de calor, capital da Coreia do Sul terá sensação térmica de -20°C",
@@ -1431,9 +1437,21 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGZ6SnNfZEVmaEN5VC1pZ1ZRekJjVUJBUHR4VEFIZ0NzXy1XQ2ZKVWRnR2ZUME9Odk1LZklySW5PUWdpaVgxU2c0TS1LU1hLM1ZNSnp5MENZVWpycXk3LUZUczNLeXRyX1p3OHJOVnhaX0JqYllrYk1MQlRsV3hsNGdlRQ?oc=5",
     "source": "Portal A12",
     "date": "2026-12-25T10:43:31.000Z"
+   },
+   {
+    "title": "O astro de \"Reply 1988\" está sendo processado por dirigir embriagado.",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjZvbzdBcm1FRlBjOG9ER0dJYkh6UHZPazl6YVBjU2l1U2VQYkppUXNJRnJPbTJ4QjVaRGpGbl9MbDRORkZiYnZCMTZ4RHB0TDhHY0gxYUM0TEZsbTdrdERGYVlrc1FSeEt1OHdGYktJOEtJR3NzN3FqUzluU3p1Y0xqaVphTnRGX2N2cDJB?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-25T05:58:13.000Z"
    }
   ],
   "toquio": [
+   {
+    "title": "Nagoia e Gifu registram primeira neve da temporada",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGp1TG9xTXNQUkhVd05fUWx0eVVKWnUzblR0aDR6NXk2dFBUazdSblNQdHVxXzFjdlM0MXpuamczdl90R0dJbzVCd3B4aWpwOVhiZVo2OHk3X2xadE4xbkh4bUJ2RTJEMlZxb0w2S3FMaVhQX21tSEtOb2NkZDlaRE94Tzd2SjFQWHloZ0ZESVV5Y1hyMTJ1OGdSZ0JoNnFE?oc=5",
+    "source": "Alternativa Online",
+    "date": "2026-12-26T05:45:37.000Z"
+   },
    {
     "title": "O Japão aumenta seu apoio às forças armadas dos EUA para um nível recorde e planeja modernizar os novos quartéis-generais das forças aliadas.",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFJ0VXZ4TGxSZVRSSFhBMGZnbV9yUV9sWHpoWEtlQ1hUbW5oZkNKZUx6Q2Jyekc4MVBlWjlFbHJHeG85YmJaQUdpeGdoTlVKbVhoTUdWM29FbzN0dndXTmF4R0F3ZWhSOGF6Zl9nanNvM2RYT0cxQy1sYlJMb1ZFWmtUSHBqX3hGeXR4YTRLQkRpcGxsZzlXRnJUNzhVWVVXNXNvV0FKdUxzd1FraFU3ZjR0SDJ5b3lWeU9GU0pOQnNmbTQ?oc=5",
@@ -1463,15 +1481,27 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUU1BdFdCdVNyM2QxUWprUTRaZGdzbTFpbndmNV9aVmY2S1RJYVhfU25tbENmTHBHdVB5VTM3Nm5nUVZJTVZMbUQ3eHhmSTlJQXZyb1hrU2lVTkV4VWZfRU5tNjNaeVhodmprT0VkYTE2Z0JfWFliWml4ZDJaVGo0THlNdVZWWlJmSHZLZ3RLalJyc1VBdmFNSzd0akNGa3NiNUtqY2VtRDPSAa4BQVVfeXFMT19POURqNkVUa2tyNjZfVHpLa2R2cy1pMFZ1RTJMa09XMFdNLVhFbW9INk5Dano2SlFSWXJpWThCaDliYXppLU8xdjl5MVlyOEdRc0hTbEJmdlVXaFJHbVp2ek51NFJ6UnFDbjZZdmpZYnVONUdCOVhoanFxczlzRUtuNi1sLTZ2dXJETllLYVVlVXRpM2tUQ3RscGhXSWFLQUE3OUROWFBRU1FZYVh3?oc=5",
     "source": "O Cafezinho",
     "date": "2026-12-26T00:10:00.000Z"
-   },
-   {
-    "title": "Moradores de Tóquio processam GLP para impedir oito data centers, caso inédito no Japão",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmg1bHJ4Y2hkTmlXMUE1VHc0eTh3c0JlMmZxSzNXQmJHSm9GbUVjdks4S0pzSUM4NUVUUGdyYThxaXN2OWNqMXlfNVF0OUJmSGtXWkNpN2hFcEZwV3kwazBLb0lHakZyUW9IWmU5aHNWRWM3VXYzeWdWbWhwQWRyODR3?oc=5",
-    "source": "Cryptopolitan",
-    "date": "2026-12-25T23:30:21.000Z"
    }
   ],
   "sydney": [
+   {
+    "title": "www.lusa.pt",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NLU5oMXV0THR3T3Z2dG5jMDRlVUdyQUNzOU5FemhnZEhVTENyNGVOdzZEVmRoRHI2YkF6ZUNROVc4Zmp0bGRsOVZEUVJGVVdUUC1IbQ?oc=5",
+    "source": "LUSA",
+    "date": "2026-12-26T03:24:55.000Z"
+   },
+   {
+    "title": "Assistir Sydney x Macarthur, no Campeonato Australiano (28/12)",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHh2V2dzNXlMRGJCZDhDV1M5MFl4UGJSRmY2NnZkbnZDQzhJNVc4dDRYTmlnczh3bE8teUZwU0FJc1dTRGtDN1pCcEt0M29VU3ZmcEo2cUQ4M2RrRGxvMzdwbkQxVm52SnpMbzBmbTlwNzFJREV5NGpKbnNGdXd5ZVZmVTM2cjdZM3FweVR3MFo5NF9yMnJfbEw5ZHRtRGN6dFJ4WlhSVHo?oc=5",
+    "source": "APWin",
+    "date": "2026-12-26T03:13:33.000Z"
+   },
+   {
+    "title": "Wanderers recebe o Canberra United de olho na repetição do 2-0 de novembro",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MF9JVzRVQUxUcWxDbGlNdXg3ekEtR2FUR2NXakFqU0VEYXd4ZVVpaUsya1ZGZG85Q093ZXpkSkVTanNMRHZJY2V0N3ZVT1E?oc=5",
+    "source": "懂球帝",
+    "date": "2026-12-26T02:11:34.000Z"
+   },
    {
     "title": "Austrália continental regista primeiro \"Natal branco\" em 20 anos",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1l4VENlckxudHFnNzhGa0Vabnp2b285MmJiUFNBbURhaWtxOWt4eU9iQi1NOFc5b2FWWnVBcFJVUDlGY0Q4a29KQU5wVkwxNzNZNTlZbXNDbXg5TFVreVdwTWwyMU95ZzQ2ZTV6OFZrUWU0RHhvdVd5ci1oOUR6Y2p6QXNaOE9FcER1Nkh6NmpMME9kWXpjdw?oc=5",
@@ -1479,34 +1509,16 @@
     "date": "2026-12-25T18:26:26.000Z"
    },
    {
-    "title": "Frio extremo não afasta tradições natalícias na Alemanha e Austrália",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXBvenM0UTlCM3IxT0xGU2FUN3JpQlZ3dU5CRFhrZkhWaUw4ZjZPcEx1Vk84QmFCN1VMWDZROFBqMno1SkJ4X0M0TUNoNklsZENGWUlYMnB1WDM4LWdqN1U2UlZLMEdHSUk2NzlYbE9LbE9LZHBlSDh2Rnc0NjE3WnJTRlYtR2VQcTNsalJMMm1weDFvUzQzemlTckVrazA3R1pwRmNB?oc=5",
-    "source": "Euronews.com",
-    "date": "2026-12-25T17:47:46.000Z"
+    "title": "Western Sydney Wanderers x Newcastle Jets palpite | A-League | 26/12/2026",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmw0M3RFUVVMXzB3azBKNWFqelpEYTFjUEE1ZnpBLWxOeDBzNnJpdWlQdEFEeFBDUzRDMUNHTEwtd3JyZmMwbUs1aHlER29ReE9jUW1fRDV3ZUhFYUoyYzFBNWxmN1RZX2V3WmFUMDdmVkllc0R0aVk2VTlVT2dnM0poNUE1SUJJajZhQTd0aTg5T3hzOGc?oc=5",
+    "source": "ApostaganhaBR",
+    "date": "2026-12-25T14:52:52.000Z"
    },
    {
     "title": "A Austrália vive um de seus Natais mais frios em décadas com ventos de 117 km/h em Sydney",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1h0b2dmMnFqTWp0QmotQzl1X1pYSFBHNlQxNVJwNDR1TXhTN19SbWc5N2JwMjU3TUFaOHBreHRqOVloOHVRR1B3WFJTSll3N0hDd2JoLXdNT3NYSGJYdXUxNy1nUUgxazVQakduNmlTV3lpdU9aUW5tbi10VzkwSjVjbDFFVUJyS0pzWmtkcWRrN20yYlpBX3lGTG1Sb0xlSHFlUV9zYk56SVNhaEtkS2R1Vm5oYk5abW1pVjZ3NTQxNGtOLU9QTNIBzgFBVV95cUxNVHVFRkhNTF9KVWlyaVVNTlgzMGZ5dnFXbXd6TTgyRDdwcWZ0OUQ1Z0dSR2NoeF9nenpCeVJXLUxtLUFQYzVzWFFiQ1lpVmJmbWg3WE13bVFXME1uU3QyM0NpaG9vQTRwSGJDYU9kSWVzckRMSTNaWGwzRUlPVTZJQUxOX3BpRTNjdUFOMGFQa3B5cTJlaDlYbmV6aXRDRlkzTDNJWDdKN0IycFVnRW5ZRm42UzMzRUhTQ3pIYlI5VDU4TXZ5MTRucVlyYVZpQQ?oc=5",
     "source": "Demócrata",
     "date": "2026-12-25T10:13:51.000Z"
-   },
-   {
-    "title": "Ópera de Sydney levou 14 anos para ficar pronta e tem cobertura em conchas que virou símbolo da Austrália",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdFhMQW94V2JlV3puWENHOG5YeG9rVHc1NEtlQU5vS01jTkM5Umx0VFk1cm5SR0pod1RWR0dGMEJYMDM3YjJpYWZZdUVEelhCWW1RWmhmSUZYeC1RXzNTTTBWejhlMS1zaHVZOGktQVlseTB0MUgzVEsyRXVGRXVVZ19FTkU5Tjc0ek9EMXhZTHJDXzFJTWZhOE9GaWx6OGt3ZFNHaXdpcmVJWXRQSkFRbjBOZ0o5ZmN6SzV2OWVYbGd4QUg5cWlvdVVvY0ZLY2c0dzc3NVRVLUpXdjN3VEJQeEIyM3BKNU9sYW9PQw?oc=5",
-    "source": "O Antagonista",
-    "date": "2026-12-25T07:03:00.000Z"
-   },
-   {
-    "title": "Palpite Western Sydney Wanderers x Newcastle Jets: análise, odds e apostas",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVVIZG5iVVNhZC05bnlFd09FcVNpa0lJQ0toNml2U3l4dklPcWhDNmYtV3hNTm92YWN1bVBkMFZPSTJDZnV6UnN2OWFOX2xvYlB6YkZEeEgwajhTeThzb2I3SkZkRHJjdzc1bVdkcUgyei0xVkl2dnA4Z082Q040Nkp4N09HWTNvdi1USGRYM04yb0J1dGVCdGx0aVNqNWFIN3pxMmJpSHNJQzl2dHRDM1JtblJNeTRiRzlfTUt5TlRVS1VVNGNBelZwSHRxeWxYR21Teg?oc=5",
-    "source": "BetMines",
-    "date": "2026-12-25T01:37:34.000Z"
-   },
-   {
-    "title": "Novo recorde de calor na Austrália com média nacional de 41,9 graus",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjJDenBGTHlpOElYdHMtR2tXMW5kN2wxcnlQREcyU25KYl9sWHNMUlYyQ0dSOVhTdXEwTlpQTHd4ZC1KeVpONzNWM3luMnJBb1daMzl0REhlVmw1Rm5TR3Y3N3B1dFptQ2NLUXRmV3ZhR2t3eGdrUkdpcHVLd0VoRVlWMUQ3Q2NYQ0RpVDZpZnVTbkFDUVZJOW9xYk5BaXdLQ3YyWjFsc3puU2hZWk9N?oc=5",
-    "source": "RTP",
-    "date": "2026-12-24T20:45:20.000Z"
    }
   ]
  }
